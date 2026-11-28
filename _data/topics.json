@@ -55,7 +55,7 @@
           "qcat": "Applied Mathematics"
         }
       ],
-      "count": 13527
+      "count": 13585
     },
     {
       "topic": "gABM",
@@ -104,14 +104,14 @@
           "venue": "EPJ Data Science",
           "url": "https://doi.org/10.1140/epjds/s13688-025-00593-3",
           "cites": 8,
-          "fwci": 5.5,
+          "fwci": 5.46,
           "pct": 10,
           "q": "Q2",
           "sjr": 0.65,
           "qcat": "Computational Mathematics"
         }
       ],
-      "count": 71367
+      "count": 71675
     },
     {
       "topic": "Graph database",
@@ -160,7 +160,7 @@
           "nr": "na"
         }
       ],
-      "count": 156546
+      "count": 157029
     },
     {
       "topic": "Memory in Agentic AI",
@@ -192,19 +192,19 @@
         },
         {
           "title": "MemIndex: Agentic Event-based Distributed Memory Management for Multi-agent Systems",
-          "authors": "Saleh, A., Tarkoma, S., Lindgren, A., Donta, P. K., Dustdar, S., Pirttikangas, S., et al.",
+          "authors": "Saleh, A., Tarkoma, S., Lindgren, A. X., Donta, P. K., Dustdar, S., Pirttikangas, S., et al.",
           "year": 2025,
           "venue": "ACM Transactions on Autonomous and Adaptive Systems",
           "url": "https://doi.org/10.1145/3774946",
           "cites": 20,
-          "fwci": 7.69,
+          "fwci": 7.66,
           "pct": 10,
           "q": "Q2",
           "sjr": 0.72,
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 91486
+      "count": 91738
     },
     {
       "topic": "LLM inference serving",
@@ -230,7 +230,7 @@
           "venue": "Proceedings of the ACM on Management of Data",
           "url": "https://doi.org/10.1145/3725394",
           "cites": 33,
-          "fwci": 11.38,
+          "fwci": 11.34,
           "pct": 1,
           "nr": "na"
         },
@@ -254,14 +254,14 @@
           "venue": "IEEE Transactions on Services Computing",
           "url": "https://doi.org/10.1109/tsc.2026.3732701",
           "cites": 2,
-          "fwci": 4.26,
+          "fwci": 4.21,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.6,
           "qcat": "Computer Networks and Communications"
         }
       ],
-      "count": 10036
+      "count": 10100
     },
     {
       "topic": "Ethereum Layer-2",
@@ -315,7 +315,7 @@
           "qcat": "Computer Networks and Communications"
         }
       ],
-      "count": 769
+      "count": 777
     },
     {
       "topic": "Zero-knowledge proofs (ZKP)",
@@ -371,7 +371,7 @@
           "qcat": "Information Systems"
         }
       ],
-      "count": 68065
+      "count": 68415
     },
     {
       "topic": "Graph neural networks (GNN)",
@@ -384,7 +384,7 @@
           "venue": "IEEE Transactions on Knowledge and Data Engineering",
           "url": "https://doi.org/10.1109/tkde.2026.3680353",
           "cites": 331,
-          "fwci": 96.36,
+          "fwci": 95.9,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.02,
@@ -396,8 +396,8 @@
           "year": 2024,
           "venue": "Artificial Intelligence Review",
           "url": "https://doi.org/10.1007/s10462-024-10808-0",
-          "cites": 135,
-          "fwci": 10.37,
+          "cites": 138,
+          "fwci": 10.58,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.64,
@@ -409,28 +409,28 @@
           "year": 2024,
           "venue": "Frontiers of Computer Science",
           "url": "https://doi.org/10.1007/s11704-024-3853-2",
-          "cites": 253,
-          "fwci": 19.72,
+          "cites": 255,
+          "fwci": 19.84,
           "pct": 1,
           "q": "Q1",
           "sjr": 1.2,
           "qcat": "Computer Science (miscellaneous)"
         },
         {
-          "title": "Survey on Graph Neural Networks",
-          "authors": "Gkarmpounis, G., Vranis, C., Vretos, N., & Daras, P.",
+          "title": "A Survey of Graph Neural Networks for Social Recommender Systems",
+          "authors": "Sharma, K., Lee, Y., Nambi, S., Salian, A., Shah, S., Kim, S., et al.",
           "year": 2024,
-          "venue": "IEEE Access",
-          "url": "https://doi.org/10.1109/access.2024.3456913",
-          "cites": 57,
-          "fwci": 4.44,
-          "pct": 10,
+          "venue": "ACM Computing Surveys",
+          "url": "https://doi.org/10.1145/3661821",
+          "cites": 408,
+          "fwci": 71.84,
+          "pct": 1,
           "q": "Q1",
-          "sjr": 0.88,
+          "sjr": 5.99,
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 257666
+      "count": 258191
     },
     {
       "topic": "Ontology",
@@ -479,7 +479,7 @@
           "qcat": "Linguistics and Language"
         }
       ],
-      "count": 31955
+      "count": 32041
     },
     {
       "topic": "AI governance",
@@ -492,7 +492,7 @@
           "venue": "Transactions on machine learning research",
           "url": "https://doi.org/10.48550/arxiv.2407.14981",
           "cites": 192,
-          "fwci": 29.77,
+          "fwci": 29.67,
           "pct": 1,
           "q": "Q2",
           "sjr": 0.74,
@@ -505,7 +505,7 @@
           "venue": "Scientific Reports",
           "url": "https://doi.org/10.1038/s41598-024-71761-0",
           "cites": 135,
-          "fwci": 10.52,
+          "fwci": 10.5,
           "pct": 1,
           "q": "Q1",
           "sjr": 0.89,
@@ -530,15 +530,15 @@
           "year": 2024,
           "venue": "Communication Research and Practice",
           "url": "https://doi.org/10.1080/22041451.2024.2391204",
-          "cites": 67,
-          "fwci": 46.01,
+          "cites": 68,
+          "fwci": 46.52,
           "pct": 1,
           "q": "Q2",
           "sjr": 0.55,
           "qcat": "Communication"
         }
       ],
-      "count": 132384
+      "count": 132779
     },
     {
       "topic": "NeurIPS",
@@ -929,11 +929,11 @@
           "year": 2025,
           "venue": "IEEE International Conference on Computer Vision",
           "url": "https://doi.org/10.1109/ICCV51701.2025.00602",
-          "cites": 9,
+          "cites": 10,
           "crank": "A*"
         }
       ],
-      "count": 4640
+      "count": 4639
     },
     {
       "topic": "ECCV",
