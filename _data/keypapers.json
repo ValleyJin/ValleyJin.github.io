@@ -110,7 +110,7 @@
           "venue": "arXiv",
           "topic": "Deep persona",
           "arxiv": "2509.10127",
-          "cites": 40,
+          "cites": 41,
           "key": true,
           "nr": "na"
         },
@@ -140,6 +140,20 @@
         }
       ],
       "citing": [
+        {
+          "title": "LogToPersona: New Benchmark and Efficient Persona Prediction through Semantic Log Filtering",
+          "authors": "A Alajrami, O Bohdal, S Song, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.33510",
+          "cites": 0,
+          "pubdate": "2026-11-24",
+          "arxiv": "2611.33510",
+          "doi": null,
+          "cited_key": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
+          "first_seen": "2026-11-28",
+          "nr": "na"
+        },
         {
           "title": "Doc-to-LoRA Analysis: Query Conditioning, Wrong Facts, and Distractor Interference",
           "authors": "J Derehag",
@@ -193,6 +207,20 @@
           "arxiv": "2611.31610",
           "doi": null,
           "cited_key": "Persona Features Control Emergent Misalignment",
+          "first_seen": "2026-11-28",
+          "nr": "na"
+        },
+        {
+          "title": "Reproducible Social Structure Emerges From Free-Form Interaction Among LLM Agents",
+          "authors": "T Alisch, S Murthy, R Hawkins, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.31543",
+          "cites": 0,
+          "pubdate": "2026-11-23",
+          "arxiv": "2611.31543",
+          "doi": null,
+          "cited_key": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
           "first_seen": "2026-11-28",
           "nr": "na"
         },
@@ -267,6 +295,20 @@
           "nr": "na"
         },
         {
+          "title": "Necessary for What? Auditing Demographic Disclosure to LLM Synthetic Respondents",
+          "authors": "A Wang, Y Shan, L Ku",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.20606",
+          "cites": 0,
+          "pubdate": "2026-11-16",
+          "arxiv": "2611.20606",
+          "doi": null,
+          "cited_key": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
+          "first_seen": "2026-11-28",
+          "nr": "na"
+        },
+        {
           "title": "Personalized Language Models for One-to-Many Private Communications",
           "authors": "Z Hong, X Li",
           "year": 2026,
@@ -291,6 +333,20 @@
           "arxiv": "2611.11204",
           "doi": null,
           "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
+          "first_seen": "2026-11-28",
+          "nr": "na"
+        },
+        {
+          "title": "THEATRON: A Benchmark for Evaluating Persona Persistence in Long-Horizon LLM Decision-Making",
+          "authors": "Y Wang, Y Jiang, Z Liu, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.11487",
+          "cites": 0,
+          "pubdate": "2026-11-08",
+          "arxiv": "2611.11487",
+          "doi": null,
+          "cited_key": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
           "first_seen": "2026-11-28",
           "nr": "na"
         },
@@ -464,6 +520,20 @@
           "nr": "na"
         },
         {
+          "title": "A Contextual Measure of Ambiguity in Prescriptive Texts",
+          "authors": "S Dong, L Thorburn, A Konya, et al.",
+          "year": 2026,
+          "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+          "url": "https://arxiv.org/abs/2610.35461",
+          "cites": 0,
+          "pubdate": "2026-10-26",
+          "arxiv": "2610.35461",
+          "doi": "10.18653/2026.emnlp-main.2483",
+          "cited_key": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
+          "first_seen": "2026-11-28",
+          "crank": "A*"
+        },
+        {
           "title": "Memory Tax: Dissecting the Net Value of Agent Memory",
           "authors": "X He, S Zhoubian, R Yang, et al.",
           "year": 2026,
@@ -502,6 +572,20 @@
           "arxiv": "2610.30582",
           "doi": null,
           "cited_key": "Persona Features Control Emergent Misalignment",
+          "first_seen": "2026-11-28",
+          "nr": "na"
+        },
+        {
+          "title": "Where Do LLMs Learn to Recommend AI?",
+          "authors": "B Trabelsi, J Shaki, S Kraus",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.29785",
+          "cites": 0,
+          "pubdate": "2026-10-21",
+          "arxiv": "2610.29785",
+          "doi": null,
+          "cited_key": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
           "first_seen": "2026-11-28",
           "nr": "na"
         },
@@ -548,6 +632,20 @@
           "nr": "na"
         },
         {
+          "title": "Pluralistic Alignment in Large Language Models: Objectives, Human References, and Preference Representations",
+          "authors": "M Wu, U Bodhwani",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.24471",
+          "cites": 0,
+          "pubdate": "2026-10-17",
+          "arxiv": "2610.24471",
+          "doi": null,
+          "cited_key": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
+          "first_seen": "2026-11-28",
+          "nr": "na"
+        },
+        {
           "title": "Compression Precedes, Content Decides: Emergent Misalignment in Reward Models",
           "authors": "D Puri, N Prakash",
           "year": 2026,
@@ -590,119 +688,21 @@
           "nr": "na"
         },
         {
-          "title": "Do Personalized LLMs Need the Whole Conversation? Matching the Full History with Only 5% of Its Text via Relevance-Filtered Context",
-          "authors": "E Hayashi, A Shin",
+          "title": "Who Do Perspectivist Models Predict Well? Annotator Agreement, Sparsity, and Performance",
+          "authors": "L Lowmanstone, V Sivakumar, A Samaddar, et al.",
           "year": 2026,
           "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.14952",
+          "url": "https://arxiv.org/abs/2610.22567",
           "cites": 0,
-          "pubdate": "2026-10-10",
-          "arxiv": "2610.14952",
+          "pubdate": "2026-10-15",
+          "arxiv": "2610.22567",
           "doi": null,
-          "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
-          "first_seen": "2026-11-28",
-          "nr": "na"
-        },
-        {
-          "title": "DPPM: Dual-Path Parametric Memory for Personalized Language Models",
-          "authors": "Y Chen, S Liu, J Shi, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.11776",
-          "cites": 1,
-          "pubdate": "2026-10-08",
-          "arxiv": "2610.11776",
-          "doi": null,
-          "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
-          "first_seen": "2026-11-28",
-          "nr": "na"
-        },
-        {
-          "title": "Memory Type Varies: Empowering LLM Agents for Long-Term Memory with Diverse Strategies",
-          "authors": "Y Wen, D Xu, P Jia, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.11573",
-          "cites": 1,
-          "pubdate": "2026-10-08",
-          "arxiv": "2610.11573",
-          "doi": null,
-          "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
-          "first_seen": "2026-11-28",
-          "nr": "na"
-        },
-        {
-          "title": "An Investigation of Model Coherence: Narrow Finetunes Contradict Themselves Under Resampling",
-          "authors": "R Graham, Y Barsheshat, P Blandfort, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.12129",
-          "cites": 0,
-          "pubdate": "2026-10-08",
-          "arxiv": "2610.12129",
-          "doi": null,
-          "cited_key": "Persona Features Control Emergent Misalignment",
-          "first_seen": "2026-11-28",
-          "nr": "na"
-        },
-        {
-          "title": "The Persona Hierarchy Model: Understanding Contextual Generalization in Fine-Tuning LLMs",
-          "authors": "J Zhao, Z Wu, D Bau, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.09384",
-          "cites": 1,
-          "pubdate": "2026-10-07",
-          "arxiv": "2610.09384",
-          "doi": null,
-          "cited_key": "Persona Features Control Emergent Misalignment",
-          "first_seen": "2026-11-28",
-          "nr": "na"
-        },
-        {
-          "title": "Socio-Foundation: A Model for Generalizable Individual Behavior Simulation via Hierarchical Capability Distillation",
-          "authors": "L Wang, W Xie, X Mou, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.08967",
-          "cites": 0,
-          "pubdate": "2026-10-06",
-          "arxiv": "2610.08967",
-          "doi": null,
-          "cited_key": "From 1,000,000 Users to Every User: Scaling Up Personalized ",
-          "first_seen": "2026-11-28",
-          "nr": "na"
-        },
-        {
-          "title": "MASC: A Multi-Agent Self-Calibration Framework with Latent Construct Alignment for Consistent Client Role-Playing in Psychological Counseling",
-          "authors": "S Peng, K Jiang, J Zheng, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.08250",
-          "cites": 0,
-          "pubdate": "2026-10-06",
-          "arxiv": "2610.08250",
-          "doi": null,
-          "cited_key": "Enhancing Persona Consistency for LLMs' Role-Playing using P",
-          "first_seen": "2026-11-28",
-          "nr": "na"
-        },
-        {
-          "title": "Extracting Persona Subspaces Through Iterative Nullspace Projection For Modulation",
-          "authors": "A Malik, M Elsherief",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.04676",
-          "cites": 0,
-          "pubdate": "2026-10-03",
-          "arxiv": "2610.04676",
-          "doi": null,
-          "cited_key": "From 1,000,000 Users to Every User: Scaling Up Personalized ",
+          "cited_key": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
           "first_seen": "2026-11-28",
           "nr": "na"
         }
       ],
-      "n_citing": 332,
+      "n_citing": 425,
       "query": "persona generation"
     },
     "gABM": {
@@ -1099,7 +1099,7 @@
           "doi": "10.1038/s43588-026-01080-z",
           "cited_key": "Generative Agent-Based Modeling: Unveiling Social System Dyn",
           "first_seen": "2026-11-19",
-          "fwci": 0.97,
+          "fwci": 0.96,
           "q": "Q1",
           "sjr": 4.25,
           "qcat": "Computer Networks and Communications"
@@ -1290,7 +1290,7 @@
           "doi": "10.1038/s41562-026-02539-9",
           "cited_key": "Generative agent-based modeling with actions grounded in phy",
           "first_seen": "2026-11-19",
-          "fwci": 0.9,
+          "fwci": 0.88,
           "q": "Q1",
           "sjr": 4.9,
           "qcat": "Behavioral Neuroscience"
@@ -1450,7 +1450,7 @@
           "doi": "10.1073/pnas.2531748123",
           "cited_key": "Can Generative Agent-Based Modeling Replicate the Friendship",
           "first_seen": "2026-11-01",
-          "fwci": 12.53,
+          "fwci": 12.47,
           "pct": 10,
           "q": "Q1",
           "sjr": 3.28,
@@ -1541,7 +1541,7 @@
           "nr": "na"
         }
       ],
-      "n_citing": 543,
+      "n_citing": 545,
       "query": "agent-based modeling"
     }
   }
