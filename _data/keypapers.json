@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-30",
   "source": "arXiv + OpenAlex + Semantic Scholar",
   "topics": {
     "Deep persona": {
@@ -702,7 +702,7 @@
           "nr": "na"
         }
       ],
-      "n_citing": 425,
+      "n_citing": 400,
       "query": "persona generation"
     },
     "gABM": {
@@ -982,6 +982,23 @@
           "q": "Q1",
           "sjr": 1.24,
           "qcat": "Control and Systems Engineering"
+        },
+        {
+          "title": "DataCenterSim: A Generative Agent-Based Modeling Platform for User Simulation in Earth Observation Data Centers",
+          "authors": "Y Lu, L Zhao, G Li",
+          "year": 2026,
+          "venue": "Remote Sensing",
+          "url": "https://doi.org/10.3390/rs18234059",
+          "cites": 0,
+          "pubdate": "2026-11-25",
+          "arxiv": null,
+          "doi": "10.3390/rs18234059",
+          "cited_key": "Generative Agent-Based Modeling: Unveiling Social System Dyn",
+          "first_seen": "2026-11-30",
+          "fwci": 0.0,
+          "q": "Q1",
+          "sjr": 1.01,
+          "qcat": "Earth and Planetary Sciences (miscellaneous)"
         },
         {
           "title": "E2SIM: Long-Horizon Simulation of Everyday Human Behavior with Evolving States",
@@ -1290,7 +1307,7 @@
           "doi": "10.1038/s41562-026-02539-9",
           "cited_key": "Generative agent-based modeling with actions grounded in phy",
           "first_seen": "2026-11-19",
-          "fwci": 0.88,
+          "fwci": 0.91,
           "q": "Q1",
           "sjr": 4.9,
           "qcat": "Behavioral Neuroscience"
@@ -1525,23 +1542,9 @@
           "cited_key": "Generative agent-based modeling with actions grounded in phy",
           "first_seen": "2026-11-12",
           "nr": "na"
-        },
-        {
-          "title": "Disentangling Models from Personas in Heterogeneous LLM Simulations",
-          "authors": "D Roytburg, D Ippolito",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.07535",
-          "cites": 0,
-          "pubdate": "2026-10-06",
-          "arxiv": "2610.07535",
-          "doi": null,
-          "cited_key": "Generative agent-based modeling with actions grounded in phy",
-          "first_seen": "2026-11-12",
-          "nr": "na"
         }
       ],
-      "n_citing": 545,
+      "n_citing": 514,
       "query": "agent-based modeling"
     }
   }
