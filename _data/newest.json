@@ -29788,7 +29788,68 @@
         "crank": "A*"
       }
     ],
-    "ICLR": [],
+    "ICLR": [
+      {
+        "title": "DAB-DETR: Dynamic Anchor Boxes are Better Queries for DETR",
+        "authors": "Liu, S., Li, F., Zhang, H., Yang, X., Qi, X., Su, H., et al.",
+        "year": 2022,
+        "venue": "International Conference on Learning Representations",
+        "url": "https://doi.org/10.48550/arXiv.2201.12329",
+        "cites": 1562,
+        "topic": "ICLR",
+        "crank": "A*"
+      },
+      {
+        "title": "A DIRT-T Approach to Unsupervised Domain Adaptation",
+        "authors": "Shu, R., Hung, H., Narui, H., & Ermon, S.",
+        "year": 2018,
+        "venue": "International Conference on Learning Representations",
+        "url": "https://doi.org/10.48550/arXiv.1802.08735",
+        "cites": 685,
+        "topic": "ICLR",
+        "crank": "A*"
+      },
+      {
+        "title": "NaturalSpeech 2: Latent Diffusion Models are Natural and Zero-Shot Speech and Singing Synthesizers",
+        "authors": "Shen, K., Ju, Z., Tan, X., Liu, E., Leng, Y., He, L., et al.",
+        "year": 2023,
+        "venue": "International Conference on Learning Representations",
+        "url": "https://doi.org/10.48550/arXiv.2304.09116",
+        "cites": 453,
+        "topic": "ICLR",
+        "crank": "A*"
+      },
+      {
+        "title": "Open-World Semi-Supervised Learning",
+        "authors": "Cao, K., Brbic, M., & Leskovec, J.",
+        "year": 2021,
+        "venue": "International Conference on Learning Representations",
+        "url": "https://doi.org/10.48550/arXiv.2102.03526",
+        "cites": 294,
+        "topic": "ICLR",
+        "crank": "A*"
+      },
+      {
+        "title": "An Exponential Learning Rate Schedule for Deep Learning",
+        "authors": "Li, Z., & Arora, S.",
+        "year": 2019,
+        "venue": "International Conference on Learning Representations",
+        "url": "https://doi.org/10.48550/arXiv.1910.07454",
+        "cites": 287,
+        "topic": "ICLR",
+        "crank": "A*"
+      },
+      {
+        "title": "On the Reliability of Watermarks for Large Language Models",
+        "authors": "Kirchenbauer, J., Geiping, J., Wen, Y., Shu, M., Saifullah, K., Kong, K., et al.",
+        "year": 2023,
+        "venue": "International Conference on Learning Representations",
+        "url": "https://doi.org/10.48550/arXiv.2306.04634",
+        "cites": 268,
+        "topic": "ICLR",
+        "crank": "A*"
+      }
+    ],
     "CVPR": [
       {
         "title": "2017 IEEE Conference on Computer Vision and Pattern Recognition, CVPR 2017, Honolulu, HI, USA, July 21-26, 2017",
@@ -29815,7 +29876,18 @@
         "qcat": "Computer Science (miscellaneous)"
       }
     ],
-    "AAAI": [],
+    "AAAI": [
+      {
+        "title": "Proceedings of the Twenty-Eighth AAAI Conference on Artificial Intelligence, July 27 -31, 2014, Québec City, Québec, Canada.",
+        "authors": "Muise, C., Belle, V., & McIlraith, S. A.",
+        "year": 2014,
+        "venue": "AAAI Conference on Artificial Intelligence",
+        "url": "https://www.semanticscholar.org/paper/00a885b63bbf98db8ccb5226928b91c23415c7cd",
+        "cites": 1,
+        "topic": "AAAI",
+        "crank": "A*"
+      }
+    ],
     "IJCAI": [
       {
         "title": "Attributed Graph Clustering via Adaptive Graph Convolution",
@@ -29879,18 +29951,7 @@
       }
     ],
     "ACL": [],
-    "EMNLP": [
-      {
-        "title": "EMNLP versus ACL: Analyzing NLP research over time",
-        "authors": "Gollapalli, S. D., & Li, X.",
-        "year": 2015,
-        "venue": "Conference on Empirical Methods in Natural Language Processing",
-        "url": "https://doi.org/10.18653/v1/D15-1235",
-        "cites": 15,
-        "topic": "EMNLP",
-        "crank": "A*"
-      }
-    ],
+    "EMNLP": [],
     "ICCV": [
       {
         "title": "The Many Faces of Robustness: A Critical Analysis of Out-of-Distribution Generalization",
@@ -29953,20 +30014,7 @@
         "crank": "A*"
       }
     ],
-    "ECCV": [
-      {
-        "title": "Computer Vision – ECCV 2026: 19th European Conference, Malmö, Sweden, September 8–12, 2026, Proceedings, Part XXXVIII",
-        "authors": "Anon.",
-        "year": 2026,
-        "venue": "European Conference on Computer Vision",
-        "url": "https://doi.org/10.1007/978-3-032-37447-9",
-        "cites": 0,
-        "topic": "ECCV",
-        "q": "Q4",
-        "sjr": 0.1,
-        "qcat": "Literature and Literary Theory"
-      }
-    ],
+    "ECCV": [],
     "KDD": [
       {
         "title": "Constructing and mining web-scale knowledge graphs: KDD 2014 tutorial",

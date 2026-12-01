@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "source": "Google Scholar",
   "scholars": [
     {
@@ -67,7 +67,7 @@
           "year": "2008",
           "venue": "Physica A: Statistical Mechanics and its Applications 387 (12), 2851-2856, 2008",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:qjMakFHDy7sC",
-          "cites": 123,
+          "cites": 124,
           "q": "Q2",
           "sjr": 0.65,
           "qcat": "Condensed Matter Physics"
@@ -1597,7 +1597,7 @@
           "year": "2013",
           "venue": "Proceedings of the 19th ACM SIGKDD international conference on Knowledge …, 2013",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:W7OEmFMy1HYC",
-          "cites": 314,
+          "cites": 315,
           "nr": "na"
         },
         {
@@ -1628,7 +1628,7 @@
           "year": "2022",
           "venue": "Energy & Environmental Science 15 (1), 123-135, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:ZqE1mSdD_DYC",
-          "cites": 183,
+          "cites": 184,
           "q": "Q1",
           "sjr": 9.24,
           "qcat": "Environmental Chemistry"
@@ -1661,7 +1661,7 @@
           "year": "2024",
           "venue": "Advanced Materials 36 (12), 2301080, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:QoJ_w57xiyAC",
-          "cites": 126,
+          "cites": 127,
           "q": "Q1",
           "sjr": 8.27,
           "qcat": "Materials Science (miscellaneous)"
@@ -1714,7 +1714,7 @@
           "year": "2014",
           "venue": "The Journal of Supercritical Fluids 90, 53-59, 2014",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:NDuN12AVoxsC",
-          "cites": 98,
+          "cites": 99,
           "nr": "na"
         },
         {
@@ -1765,7 +1765,7 @@
           "year": "2016",
           "venue": "Proceedings of the 2016 International Conference on Management of Data, 447-461, 2016",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:IjCSPb-OGe4C",
-          "cites": 84,
+          "cites": 85,
           "crank": "A*"
         },
         {
@@ -1803,7 +1803,7 @@
           "year": "2006",
           "venue": "Journal of microencapsulation 23 (7), 741-749, 2006",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:oPLKW5k6eA4C",
-          "cites": 63,
+          "cites": 64,
           "q": "Q2",
           "sjr": 0.5,
           "qcat": "Organic Chemistry"
@@ -2349,17 +2349,6 @@
           "qcat": "Electrical and Electronic Engineering"
         },
         {
-          "title": "Cortisol awakening response and nighttime salivary cortisol levels in healthy working Korean subjects",
-          "authors": "I Shin, R Ahn, S Chun, Y Lee, M Kim, C Lee, S Sung",
-          "year": "2011",
-          "venue": "Yonsei medical journal 52 (3), 435, 2011",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:SGW5VrABaM0C",
-          "cites": 25,
-          "q": "Q2",
-          "sjr": 0.72,
-          "qcat": "Medicine (miscellaneous)"
-        },
-        {
           "title": "Preparation of CoMo/Al2O3, CoMo/CeO2, CoMo/TiO2 catalysts using ultrasonic spray pyrolysis for the hydro-desulfurization of 4, 6-dimethyldibenzothiophene for fuel cell applications",
           "authors": "HK Kim, CW Lee, M Kim, JH Oh, SA Song, SC Jang, CW Yoon, J Han, ...",
           "year": "2016",
@@ -2380,6 +2369,17 @@
           "q": "Q1",
           "sjr": 8.11,
           "qcat": "Genetics"
+        },
+        {
+          "title": "Cortisol awakening response and nighttime salivary cortisol levels in healthy working Korean subjects",
+          "authors": "I Shin, R Ahn, S Chun, Y Lee, M Kim, C Lee, S Sung",
+          "year": "2011",
+          "venue": "Yonsei medical journal 52 (3), 435, 2011",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:SGW5VrABaM0C",
+          "cites": 24,
+          "q": "Q2",
+          "sjr": 0.72,
+          "qcat": "Medicine (miscellaneous)"
         },
         {
           "title": "Multiplication-based method for stitching results of predicate evaluation in column stores",
@@ -4961,7 +4961,7 @@
           "year": "2021",
           "venue": "arXiv preprint arXiv:2108.07258, 2021",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:LkGwnXOMwfcC",
-          "cites": 14696,
+          "cites": 14712,
           "nr": "na"
         },
         {
@@ -4970,7 +4970,7 @@
           "year": "2023",
           "venue": "Proceedings of the 36th Annual ACM Symposium on User Interface Software and …, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:Wp0gIr-vW9MC",
-          "cites": 10116,
+          "cites": 10137,
           "crank": "A*"
         },
         {
@@ -4979,7 +4979,7 @@
           "year": "2024",
           "venue": "arXiv preprint arXiv:2411.10109, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:YFjsv_pBGBYC",
-          "cites": 954,
+          "cites": 955,
           "nr": "na"
         },
         {
@@ -4988,7 +4988,7 @@
           "year": "2022",
           "venue": "Proceedings of the 35th Annual ACM Symposium on User Interface Software and …, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:YOwf2qJgpHMC",
-          "cites": 713,
+          "cites": 715,
           "crank": "A*"
         },
         {
@@ -5097,7 +5097,7 @@
           "year": "2020",
           "venue": "Proceedings of the ACM on Human-Computer Interaction 4 (CSCW1), 1-19, 2020",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:qjMakFHDy7sC",
-          "cites": 91,
+          "cites": 92,
           "q": "Q2",
           "sjr": 0.5,
           "qcat": "Computer Networks and Communications"
@@ -5296,7 +5296,7 @@
           "year": "2024",
           "venue": "arXiv preprint arXiv:2411.10109, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:YFjsv_pBGBYC",
-          "cites": 954,
+          "cites": 955,
           "nr": "na"
         },
         {
@@ -5332,7 +5332,7 @@
           "year": "2023",
           "venue": "Proceedings of the 36th Annual ACM Symposium on User Interface Software and …, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:Wp0gIr-vW9MC",
-          "cites": 10116,
+          "cites": 10137,
           "crank": "A*"
         },
         {
@@ -5394,7 +5394,7 @@
           "year": "2022",
           "venue": "Proceedings of the 35th Annual ACM Symposium on User Interface Software and …, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:YOwf2qJgpHMC",
-          "cites": 713,
+          "cites": 715,
           "crank": "A*"
         },
         {
@@ -5443,7 +5443,7 @@
           "year": "2021",
           "venue": "arXiv preprint arXiv:2108.07258, 2021",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:LkGwnXOMwfcC",
-          "cites": 14696,
+          "cites": 14712,
           "nr": "na"
         },
         {
@@ -5479,7 +5479,7 @@
           "year": "2020",
           "venue": "Proceedings of the ACM on Human-Computer Interaction 4 (CSCW1), 1-19, 2020",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:qjMakFHDy7sC",
-          "cites": 91,
+          "cites": 92,
           "q": "Q2",
           "sjr": 0.5,
           "qcat": "Computer Networks and Communications"
