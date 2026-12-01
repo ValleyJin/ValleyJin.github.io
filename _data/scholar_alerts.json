@@ -1,7 +1,137 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "source": "Google Scholar alerts (email)",
   "items": [
+    {
+      "title": "Self-Evolving LLM Framework for Drift-Adaptive Feature Learning with Theoretical Guarantees in Data Streams",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0957417426039837",
+      "authors": "N Hussain, A Hussain, MZ Iqbal, M Khan - Expert Systems with Applications, 2026",
+      "snippet": "In most real-world applications, data arrives as high-velocity data streams and therefore exhibits concept drift. To address the concept drift problem in data streams, feature learning has been widely studied. In varying environments, although acquiring data points is easy, creating a static model is challenging. A self-evolving framework, our proposed Self-Evolving LLM-driven Framework (SELF), aims to resolve this challenge autonomously without sacrificing the effectiveness of the …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-01",
+      "q": "Q1",
+      "sjr": 1.94,
+      "qcat": "Artificial Intelligence"
+    },
+    {
+      "title": "A comprehensive review of pedestrian modeling and simulation: taxonomies, methods, and prospects",
+      "url": "https://link.springer.com/article/10.1007/s11432-026-5240-7",
+      "authors": "R Guo, Z Zhu, C Ai, B Chen, S Tan, Y Hu, C Gao, Y Li… - Science China Information …, 2026",
+      "snippet": "As characterized by its profound value in solving real-world challenges across traffic management, urban planning, and emergency evacuation, the analysis of crowd dynamics has garnered widespread attention, evolving into a prominent and indispensable modeling branch within the domain of complex systems. Despite substantial advancements, seamlessly integrating mechanistic priors with data-driven learning for the intelligent characterization and robust modeling of the …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-01",
+      "q": "Q1",
+      "sjr": 10.95,
+      "qcat": "History and Philosophy of Science"
+    },
+    {
+      "title": "Does explicit episode–trace binding help? An exploratory study with informafion-matched, competence-audited controls",
+      "url": "https://danionici-creator.github.io/papers/episode-trace-binding/Ionici_2026_Does_Explicit_Episode-Trace_Binding_Help_v1.3.pdf",
+      "authors": "ID Ionici - Preprint, version, 2026",
+      "snippet": "We study a narrow association benchmark: whether a model attributes the source of an episode (own, imported, or inferred) better when its record is explicitly bound to a summary of the internal change it produced (D) than when an information-matched control receives the same streams without the binding and must learn the pairing (F). Motivated by provenance in persistent agents, the pilots are small, synthetic, open-loop, and offline, and their contribution is methodological: a decoding ceiling, a …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-01",
+      "nr": "na"
+    },
+    {
+      "title": "P 3 GPT: A Dynamic Penetration Path Planning Framework for Cybersecurity Assessment Driven by LLMs",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11816022/",
+      "authors": "Z Yu, J Zhang, W Han, Y Mei, F Zhang - IEEE Transactions on Dependable and …, 2026",
+      "snippet": "With the growing scale and complexity of modern network systems, ensuring cybersecurity has become an increasingly formidable challenge. Penetration testing path planning is a core component of penetration testing, which is the most widely adopted approach for proactively identifying threats and assessing system security. However, traditional methods suffer from limited adaptability, poor interpretability, and weak generalization, restricting their practical applicability. We propose P 3 GPT …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-01",
+      "q": "Q1",
+      "sjr": 1.76,
+      "qcat": "Computer Science (miscellaneous)"
+    },
+    {
+      "title": "EvoMM: Reinforced Self-Evolving Multimodal Agentic Memory",
+      "url": "https://openreview.net/pdf?id=vfFhl0Fozp",
+      "authors": "T Zhao, C Zhang, Y Tian, Y Hu, Y Zhu, Z Dou - The Fortieth Annual Conference on Neural …",
+      "snippet": "Multimodal large language model (MLLM) agents increasingly operate over long histories of dialogues, images, and evolving facts, yet finite context windows and weak persistent memory cause forgetting, temporal inconsistency, and loss of precise past evidence. Existing multimodal memory agents either discard visual evidence by reducing images to captions or treat memory as a static store that is built once and never revised during reasoning; self-evolving agents further accumulate …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-01",
+      "nr": "na"
+    },
+    {
+      "title": "Excelentíssima Senhora IA: Desafios Democráticos e Institucionais de Julgamentos Não Humanos",
+      "url": "https://books.google.com/books?hl=ko&lr=&id=O8EzEgAAQBAJ&oi=fnd&pg=PT26&ots=Fflq_MNFTv&sig=ZquNUcaHAIPn5__jHHu1zw2Pt84",
+      "authors": "I De Lazari - 2026",
+      "snippet": "Com o avanço acelerado da tecnologia, o Direito enfrenta uma das perguntas mais urgentes do nosso tempo: até que ponto algoritmos podem julgar conflitos humanos sem comprometer a justiça e as garantias fundamentais? Superando o falso dilema entre a substituição total dos juízes por robôs e a rejeição completa da tecnologia nas cortes, Excelentíssima Senhora\" IA\": Desafios Democráticos e Institucionais de Decisões Judiciais Não Humanas propõe um caminho equilibrado e realista. A obra …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-01",
+      "nr": "na"
+    },
+    {
+      "title": "Policy Intelligence in the Era of Artificial Intelligence Sovereignty: A Conceptual Framework and Reference Architecture",
+      "url": "https://koreascience.kr/article/JAKO202672972038842.pdf",
+      "authors": "YH Lee, HJ Kang, YM Kim, HJ Kim, TW Yoo, HS Lee… - Electronics and …, 2026",
+      "snippet": "The rapid advancement of generative artificial intelligence (AI) shifts global competition from individual model performance toward full-stack capabilities spanning semiconductors, computing infrastructure, data, foundation models, platforms, and services. Although public-sector AI supports administration, information retrieval, document generation, and citizen services, national policymaking requires integrated analysis of heterogeneous policy data and …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-01",
+      "nr": "na"
+    },
+    {
+      "title": "MemContract: Contract-Sensitive Evaluation for Mutable Agent Memory",
+      "url": "https://openreview.net/pdf?id=BT1m6pIA81",
+      "authors": "C Li, A Cao - The Fortieth Annual Conference on Neural Information …",
+      "snippet": "A memory system can retrieve a fact accurately and still apply it after correction, deletion, or deprecation. MemContract makes these state-management failures observable through six executable contracts and 1,080 multi-session tasks with distractor sessions, alias rotation, and controlled memory interventions. Across twelve systems, the ten structured memory systems span only 3.7 and 3.9 percentage points on store and retrieve, but 33.2 points on complete provenance; …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-01",
+      "nr": "na"
+    },
+    {
+      "title": "Foundations Of A Society Of Human And AI Agent Communities: Towards Shared Labour Among Heterogeneous Subjects",
+      "url": "https://philarchive.org/archive/HUAFOA",
+      "authors": "W Huang",
+      "snippet": "Persons, organisations and agents built on language models of many providers will work together in communities that govern themselves, cooperate across their boundaries and keep account of what passes between them, as peers. This paper states the foundations on which Noetarium builds such a society, within a research programme on policy for an era in which labour ceases to be the measure of entitlement, on money and its dissolution, on authority without a centre, and on …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-01",
+      "nr": "na"
+    },
+    {
+      "title": "WEDepth: Parameter-Efficient Adaptation of Vision Foundation Models for Monocular Depth Estimation",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0893608026014280",
+      "authors": "G Wang, Z Wang, K Yang - Neural Networks, 2026",
+      "snippet": "Monocular depth estimation (MDE) is widely applicable but inherently ill-posed because a single 2D image can correspond to multiple 3D scenes. Modern Vision Foundation Models (VFMs), pretrained on large and diverse image collections, exhibit transferable visual prior that benefit various vision tasks. Recent studies have demonstrated significant improvements in MDE through fine-tuning these VFMs. Inspired by these developments, we propose WEDepth, a task-conditioned …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-01",
+      "q": "Q1",
+      "sjr": 1.54,
+      "qcat": "Artificial Intelligence"
+    },
+    {
+      "title": "Beyond Mechanistic Plausibility: A Transferable Framework for Evaluating Transport and Energy Constraints Across Evaporation-Driven Hydrovoltaic Systems",
+      "url": "https://www.preprints.org/frontend/manuscript/a9139f57b35c2700ac677bdf335097df/download_pub",
+      "authors": "W Zhang, RT Liu, Y Huang - 2026",
+      "snippet": "Evaporation-driven hydrovoltaic mechanisms remain difficult to evaluate quantitatively because evidence of mechanistic participation does not establish that a proposed pathway can sustain the reported operating state. We formulate a transferable framework that distinguishes mechanistic participation from quantitative sufficiency through two independent necessary tests: transport feasibility and energetic closure. Transport feasibility asks whether the proposed pathway can …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-01",
+      "nr": "na"
+    },
+    {
+      "title": "Materials and Architectural Engineering of Soft Power Sources for Implantable Bioelectronics",
+      "url": "https://link.springer.com/article/10.1007/s11814-026-00883-0",
+      "authors": "M Kim, M Kim, S Kim, J Lee, S Park, SH Sunwoo - Korean Journal of Chemical …, 2026",
+      "snippet": "Reliable power sources are essential for the continuous operation of implantable bioelectronics for physiological monitoring and therapeutic interventions. However, conventional power sources often exhibit mechanical mismatch with soft biological tissues and face limitations associated with long-term biocompatibility and device replacement. Soft power sources are considered promising candidates for overcoming these limitations, as they can provide reliable energy while adapting to …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-01",
+      "q": "Q2",
+      "sjr": 0.57,
+      "qcat": "Chemical Engineering (miscellaneous)"
+    },
     {
       "title": "AI Persona Dialogue Pipeline; From Survey Report to Conversational Personas, Evaluated by LLMs and Experts",
       "url": "https://arxiv.org/pdf/2611.33736",
@@ -311,140 +441,6 @@
       "q": "Q1",
       "sjr": 3.43,
       "qcat": "Psychology (miscellaneous)"
-    },
-    {
-      "title": "Evaluating Autonomous Online Survey Completion Using a Locally Deployed LLM Agent on Consumer-Grade Hardware",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2949882126001878",
-      "authors": "PDNC Ohalete - Computers in Human Behavior: Artificial Humans, 2026",
-      "snippet": "Autonomous large language model (LLM) agents present opportunities for survey research and risks to data integrity, yet the mechanisms enabling independent survey completion remain poorly documented. This study investigates whether an autonomous LLM agent can complete multi-page surveys containing diverse question types, how effectively generated responses can be matched to structured response options, and whether platform validation errors can be corrected …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-27",
-      "q": "Q1",
-      "sjr": 3.07,
-      "qcat": "Arts and Humanities (miscellaneous)"
-    },
-    {
-      "title": "Beyond Surface Style: Aligning Multi-Turn User Simulators with Behavioral Consistency",
-      "url": "https://openreview.net/pdf?id=SNwinJOUVi",
-      "authors": "G Chen, R Pan, Z Yang, J Chen, B Cao, Z Li, C Chen… - 2026",
-      "snippet": "Faithful user simulation is fundamental to building, evaluating, and improving interactive AI at scale. However, existing simulators rely on superficial linguistic mimicry and single-turn optimization, failing to capture users' decision processes and multi-turn coherence. To address this, we propose TRACER, a multi-turn user simulator that aligns with real users at both linguistic and decision-making levels by introducing intent states that capture users' decision tendencies and their evolution …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-27",
-      "nr": "na"
-    },
-    {
-      "title": "OSINT Research Platform as Accountability Infrastructure for Collaborative Sensemaking",
-      "url": "https://anmukhop.github.io/uploads/CSCW_26_Accountability_Infrastructure_Workshop.pdf",
-      "authors": "A Mukhopadhyay, K Eze, K Luther - 2026",
-      "snippet": "As AI agents move from answering questions to observing teams, calling tools, and proposing next steps, it becomes difficult to say what the agent contributed, and how the team leveraged those contributions in their final result. Here, we present the OSINT Research Platform (ORP) as a design provocation for accountability infrastructure. ORP is a shared workspace for small teams conducting Open-Source Intelligence (OSINT) vulnerability assessments. A browser extension provides …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-27",
-      "nr": "na"
-    },
-    {
-      "title": "Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation",
-      "url": "https://arxiv.org/pdf/2611.27689",
-      "authors": "Z Fan, Z Wang, Y Yuan, W Zhang, J Li, J Xiao, S Tang… - arXiv preprint arXiv …, 2026",
-      "snippet": "Vision-language model (VLM)-based agents offer a promising approach to robotic manipulation, yet remain limited by inadequate memory organization, uncertain failure attribution, and limited reuse of execution experience. We propose Embodied-Harness, a dual-agent framework that improves manipulation by refining the execution harness without updating model parameters. The Actor interacts with the environment through a robot-control interface, while the Reflector converts execution …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-27",
-      "nr": "na"
-    },
-    {
-      "title": "Calibrated reliance on generative-AI health advice: a perspective on correctness, risk, and escalation",
-      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1974040/pdf",
-      "authors": "Q Liu, F Cao, R Deng - Frontiers in Public Health, 2026",
-      "snippet": "Members of the public increasingly consult generative artificial intelligence (AI) for health advice, and research has largely asked whether they trust it. Trust is the wrong yardstick. Reliance on health advice is appropriate only when it tracks whether the advice is correct and what an error would cost. We argue for an outcome standard, calibrated reliance, under which four actions (adopt, verify, reject, and escalate to professional care) are judged jointly against advice correctness and the cost of error …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-27",
-      "q": "Q1",
-      "sjr": 1.1,
-      "qcat": "Public Health, Environmental and Occupational Health"
-    },
-    {
-      "title": "Synthetic Travelers: Using LLMs to Generate Realistic Mobility Behaviours: How well can a pre-trained LLM simulate realistic travel diaries from socio-demographic …",
-      "url": "https://run.unl.pt/bitstreams/d2dfa37c-59a0-40ec-8b22-6b32c2e0799d/download",
-      "authors": "APM Caleiro - 2026",
-      "snippet": "Resumo (s) Understanding how individuals move through space and time is fundamental to urban planning and quality of life yet collecting the travel data needed to model mobility remains costly and geographically uneven. Classical activity-based models and deep generative approaches often oversimplify individual behaviour and require extensive recalibration when applied to new contexts. This thesis introduces SynTrav, an LLMagent framework that generates synthetic …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-27",
-      "nr": "na"
-    },
-    {
-      "title": "Digital Twins and Large Language Models for Wind Turbine Drivetrain Monitoring: A Critical Review of Semantic Interfaces and Validation Gaps",
-      "url": "https://www.mdpi.com/2076-3417/16/23/11582/pdf",
-      "authors": "H Habbouche, M Benbouzid - Applied Sciences, 2026",
-      "snippet": "Wind turbine condition monitoring is central to ensuring availability and reducing operation and maintenance costs. Digital twins and artificial intelligence have transformed fault diagnosis and prognosis, and large language models (LLMs) are now emerging to interpret monitoring results, explain diagnoses, and support maintenance decisions. Combining them raises a new question: how the physical outputs of a digital twin, such as fault signatures, health indicators, and remaining …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-27",
-      "q": "Q4",
-      "sjr": 0.15,
-      "qcat": "Applied Mathematics"
-    },
-    {
-      "title": "CMIR: detecting cross-modal inconsistency and privacy risks in multimodal inputs for large language model systems",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0306457326006898",
-      "authors": "HE Jang, J Park, W Kang, D Niewelt, JH Oh - Information Processing & Management, 2027",
-      "snippet": "Online marketplaces increasingly rely on multimodal reviews combining numerical ratings, textual narratives, and user-generated images. Although such reviews inform consumer decisions, inconsistencies across modalities and privacy-sensitive visual content may pose input-level risks in large language model (LLM)-mediated systems. This study introduces Cross-Modal Inconsistency Risk (CMIR), an interpretable review-level framework integrating rating–text inconsistency, rating–image …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-27",
-      "q": "Q1",
-      "sjr": 1.84,
-      "qcat": "Computer Science Applications"
-    },
-    {
-      "title": "Is the Optimiser Needed? Auditing a Digital Decision Support System for Necessity, Decision Stability and Input Fragility Under Turbulence",
-      "url": "https://www.mdpi.com/2079-8954/14/12/1509/pdf",
-      "authors": "V Stantchev, P Rabiei, D Arias-Aranda - Systems, 2026",
-      "snippet": "Optimisation-based decision support systems are adopted under turbulence on two untested assumptions: that the problem needs their stochastic optimiser, and that their committed decision is stable. We audit both, and input fragility, with a five-step protocol on our own published fuzzy relief-allocation system on synthetic instances. Its model is separable: a deterministic rule computes the exact optimum, which dominates 97–100% of the published front points; the check also shows that its …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-27",
-      "q": "Q2",
-      "sjr": 0.64,
-      "qcat": "Computer Networks and Communications"
-    },
-    {
-      "title": "DEPENDENCY-STRUCTURED GENERATION WITH MASKED DIFFUSION LANGUAGE MODELS",
-      "url": "https://ilikevegetable.github.io/paper/Dependency-Structured-Generation.pdf",
-      "authors": "H Zeng, D Hu, D Cai, J Feng, Y Zhang, Y Xia, Y Zhang…",
-      "snippet": "Autoregressive language models generate along a fixed left-to-right chain, whereas standard masked diffusion language models (MDLMs) train on randomly masked contexts, assigning equal training weight to all possible token reveal orders. Between these endpoints lies a structured regime: several tokens may be ready concurrently, while others should wait for specific evidence. We formalize this regime as dependency-structured generation, in which a model's reveal behavior is …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-11-27",
-      "nr": "na"
-    },
-    {
-      "title": "Dynamic anion competition induced charge reconstruction toward accelerated ion migration and sulfur conversion kinetics in solid-state Lithium-sulfur batteries",
-      "url": "https://www.sciencedirect.com/science/article/pii/S1385894726120919",
-      "authors": "H Shang, R Yang, Y Wang, Z Mu, X Dong, R Yang… - Chemical Engineering …, 2026",
-      "snippet": "In solid-state lithium‑sulfur batteries (SSLSBs), the dynamically evolving interfacial anion environment makes it challenging for static active sites to simultaneously optimize Li+ migration and sulfur conversion. Herein, an anion competition-induced Lewis acid charge reconstruction strategy is proposed to dynamic coordination regulation. A polyacrylonitrile/UiO-66 nanofiber network reinforced poly (ethylene oxide)/lithium bis (trifluoromethanesulfonyl) imide (LiTFSI) composite electrolyte …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-11-27",
-      "q": "Q1",
-      "sjr": 6.51,
-      "qcat": "Biochemistry"
-    },
-    {
-      "title": "Recent Advancements in Tungsten Oxide-based Nanomaterials for Gas Sensing Applications",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0360319926053784",
-      "authors": "GC Mosisa, CM Wu, YC Chiu, KG Motora - International Journal of Hydrogen Energy, 2026",
-      "snippet": "This review focuses on tungsten oxide-based nanomaterials WO 3-x and M x WO 3 in gas sensing, emphasizing synthesis, performance enhancement, and underlying mechanisms. Non-stochiometric WO 3-x features intrinsic defects that boost electrical conductivity, while morphological tuning, crystal facet engineering, and elemental doping further optimize detection capabilities. One-dimensional structures such as nanowires and nanoforest offer high surface-to-volume ratios, enabling faster …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-11-27",
-      "q": "Q1",
-      "sjr": 1.66,
-      "qcat": "Condensed Matter Physics"
     }
   ]
 }
