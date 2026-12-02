@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "source": "Google Scholar",
   "scholars": [
     {
@@ -111,7 +111,7 @@
           "year": "2016",
           "venue": "Strategic Management Journal 37 (8), 1632-1648, 2016",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:G1UMdFYMoxkC",
-          "cites": 64,
+          "cites": 65,
           "q": "Q1",
           "sjr": 10.15,
           "qcat": "Business and International Management"
@@ -1794,7 +1794,7 @@
           "year": "2017",
           "venue": "Proceedings of the 2017 ACM International conference on management of data …, 2017",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:3s1wT3WcHBgC",
-          "cites": 65,
+          "cites": 66,
           "crank": "A*"
         },
         {
@@ -1803,7 +1803,7 @@
           "year": "2006",
           "venue": "Journal of microencapsulation 23 (7), 741-749, 2006",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:oPLKW5k6eA4C",
-          "cites": 64,
+          "cites": 63,
           "q": "Q2",
           "sjr": 0.5,
           "qcat": "Organic Chemistry"
@@ -2456,7 +2456,7 @@
           "year": "2007",
           "venue": "Archives of pharmacal research 30 (8), 1008-1013, 2007",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:mel-f30kHHgC",
-          "cites": 21,
+          "cites": 20,
           "q": "Q1",
           "sjr": 1.84,
           "qcat": "Drug Discovery"
@@ -2565,7 +2565,7 @@
         },
         {
           "title": "Characteristic test of the electro mechanical brake actuator for urban railway vehicles",
-          "authors": "MS Kim, SC Oh, SJ Kwon",
+          "authors": "김민수， 오세찬， 권석진",
           "year": "2016",
           "venue": "Journal of the Korean Society for Precision Engineering 33 (7), 535-540, 2016",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:7BrZ7Jt4UNcC",
@@ -2684,17 +2684,6 @@
           "qcat": "Animal Science and Zoology"
         },
         {
-          "title": "The preparation of non-aqueous supercapacitors with lithium transition-metal oxide/activated carbon composite positive electrodes",
-          "authors": "K Kim, MS Kim, T Yeu",
-          "year": "2010",
-          "venue": "Bulletin of the Korean Chemical Society 31 (11), 3183-3189, 2010",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:DBa1UEJaJKAC",
-          "cites": 15,
-          "q": "Q2",
-          "sjr": 0.55,
-          "qcat": "Chemistry (miscellaneous)"
-        },
-        {
           "title": "Studies on the steady state and dynamic characteristics of a carbon dioxide air-conditioning system for vehicles",
           "authors": "M Park, SC Kim, MS Kim",
           "year": "2007",
@@ -2759,6 +2748,17 @@
           "qcat": "Geography, Planning and Development"
         },
         {
+          "title": "The preparation of non-aqueous supercapacitors with lithium transition-metal oxide/activated carbon composite positive electrodes",
+          "authors": "K Kim, MS Kim, T Yeu",
+          "year": "2010",
+          "venue": "Bulletin of the Korean Chemical Society 31 (11), 3183-3189, 2010",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:DBa1UEJaJKAC",
+          "cites": 14,
+          "q": "Q2",
+          "sjr": 0.55,
+          "qcat": "Chemistry (miscellaneous)"
+        },
+        {
           "title": "Parallel-structure fuzzy system for time series prediction",
           "authors": "MS Kim, SG Kong",
           "year": "2001",
@@ -2806,6 +2806,15 @@
           "year": "2018",
           "venue": "2018 IEEE 34th International Conference on Data Engineering (ICDE), 1025-1036, 2018",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:V3AGJWp-ZtQC",
+          "cites": 13,
+          "nr": "na"
+        },
+        {
+          "title": "Linear-time top-k sort method",
+          "authors": "KY Whang, MS Kim, JH Lee",
+          "year": "2012",
+          "venue": "US Patent 8,296,306, 2012",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:ZeXyd9-uunAC",
           "cites": 13,
           "nr": "na"
         },
@@ -2985,15 +2994,6 @@
           "q": "Q2",
           "sjr": 0.56,
           "qcat": "Computer Science Applications"
-        },
-        {
-          "title": "Linear-time top-k sort method",
-          "authors": "KY Whang, MS Kim, JH Lee",
-          "year": "2012",
-          "venue": "US Patent 8,296,306, 2012",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:ZeXyd9-uunAC",
-          "cites": 11,
-          "nr": "na"
         },
         {
           "title": "Gain scheduling control of levitation system in electromagnetic suspension vehicle.",
@@ -3263,6 +3263,15 @@
           "nr": "na"
         },
         {
+          "title": "Graph generating method and apparatus",
+          "authors": "MS Kim, P Himchan",
+          "year": "2020",
+          "venue": "US Patent 10,593,080, 2020",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:J-pR_7NvFogC",
+          "cites": 7,
+          "nr": "na"
+        },
+        {
           "title": "Intra-block partitioning for database management",
           "authors": "RJ Barber, MS Kim, SS Lightstone, GM Lohman, L Qiao, V Raman, ...",
           "year": "2017",
@@ -3345,15 +3354,6 @@
           "q": "Q2",
           "sjr": 0.57,
           "qcat": "Chemical Engineering (miscellaneous)"
-        },
-        {
-          "title": "Graph generating method and apparatus",
-          "authors": "MS Kim, P Himchan",
-          "year": "2020",
-          "venue": "US Patent 10,593,080, 2020",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:J-pR_7NvFogC",
-          "cites": 6,
-          "nr": "na"
         },
         {
           "title": "A novel sample preparation method on CeO2 nanoparticles with TEM grid embedded liquid CO2 displacement and supercritical CO2 drying for microscopic analysis",
@@ -3510,19 +3510,19 @@
           "crank": "B"
         },
         {
-          "title": "Application of geographical and temporal weighted regression model to the determination of house price",
+          "title": "Application of geographical and temporal weighted regression model to the determination of house price†",
           "authors": "S Park, M Kim, J Baek",
           "year": "2017",
-          "venue": "Journal of the Korean Data and Information Science Society 28 (1), 173-183, 2017",
+          "venue": "The Korean Data & Information Science Society 28 (1), 172-183, 2017",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:Xz60mAmATU4C",
           "cites": 5,
           "nr": "na"
         },
         {
           "title": "The impact of forest therapy on neuro-cognitive, psychosocial, and physiological aspects of adolescent internet addiction risk group",
-          "authors": "SW Choi, JY Mok, MS Kim, AS Chung, JW Han, JM Woo, KW Kim, BJ Park",
+          "authors": "SW Choi, JY Mok, MS Kim, AS Chung, JW Han, JM Woo, BJ Park, KW Kim",
           "year": "2015",
-          "venue": "Journal of Korean Society of Forest Science 104 (2), 277-284, 2015",
+          "venue": "Journal of Korean Forestry Society 104 (2), 2015",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:jU7OWUQzBzMC",
           "cites": 5,
           "nr": "na"
@@ -3606,11 +3606,20 @@
           "nr": "na"
         },
         {
+          "title": "Fuzzy Control System Design by Data Clustering in the Input-Output Subspaces",
+          "authors": "MS Kim, SG Kong",
+          "year": "1997",
+          "venue": "Journal of the Korean Institute of Telematics and Electronics, Von. S 34, 30-40, 1997",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:7H_MAutzIkAC",
+          "cites": 5,
+          "nr": "na"
+        },
+        {
           "title": "Synchronous climbing fiber activity enables instructive signaling for cerebellar learning through modulation of disinhibitory circuits",
           "authors": "C Park, Z Yang, A Nashef, J Gim, S Bahn, GH Kim, K Zhang, L Cathala, ...",
           "year": "2026",
           "venue": "Nature Neuroscience, 1-14, 2026",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:8VtEwCQfWZkC",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=200&pagesize=100&citation_for_view=1wZVw8QAAAAJ:8VtEwCQfWZkC",
           "cites": 4,
           "q": "Q1",
           "sjr": 11.04,
@@ -3781,15 +3790,6 @@
           "year": "2001",
           "venue": "Proceedings of the SAREK Winter Conference, 218-221, 2001",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=200&pagesize=100&citation_for_view=1wZVw8QAAAAJ:ji7lAbPyDbYC",
-          "cites": 4,
-          "nr": "na"
-        },
-        {
-          "title": "Fuzzy Control System Design by Data Clustering in the Input-Output Subspaces",
-          "authors": "MS Kim, SG Kong",
-          "year": "1997",
-          "venue": "Journal of the Korean Institute of Telematics and Electronics, Von. S 34, 30-40, 1997",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=200&pagesize=100&citation_for_view=1wZVw8QAAAAJ:7H_MAutzIkAC",
           "cites": 4,
           "nr": "na"
         },
@@ -4961,7 +4961,7 @@
           "year": "2021",
           "venue": "arXiv preprint arXiv:2108.07258, 2021",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:LkGwnXOMwfcC",
-          "cites": 14712,
+          "cites": 14735,
           "nr": "na"
         },
         {
@@ -4970,7 +4970,7 @@
           "year": "2023",
           "venue": "Proceedings of the 36th Annual ACM Symposium on User Interface Software and …, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:Wp0gIr-vW9MC",
-          "cites": 10137,
+          "cites": 10143,
           "crank": "A*"
         },
         {
@@ -4979,7 +4979,7 @@
           "year": "2024",
           "venue": "arXiv preprint arXiv:2411.10109, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:YFjsv_pBGBYC",
-          "cites": 955,
+          "cites": 959,
           "nr": "na"
         },
         {
@@ -4997,7 +4997,7 @@
           "year": "2022",
           "venue": "Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems …, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:Se3iqnhoufwC",
-          "cites": 405,
+          "cites": 404,
           "crank": "A*"
         },
         {
@@ -5006,7 +5006,7 @@
           "year": "2023",
           "venue": "Proceedings of the ACM on Human-Computer Interaction (CSCW), 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:4DMP91E08xMC",
-          "cites": 382,
+          "cites": 383,
           "q": "Q2",
           "sjr": 0.5,
           "qcat": "Computer Networks and Communications"
@@ -5296,7 +5296,7 @@
           "year": "2024",
           "venue": "arXiv preprint arXiv:2411.10109, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:YFjsv_pBGBYC",
-          "cites": 955,
+          "cites": 959,
           "nr": "na"
         },
         {
@@ -5332,7 +5332,7 @@
           "year": "2023",
           "venue": "Proceedings of the 36th Annual ACM Symposium on User Interface Software and …, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:Wp0gIr-vW9MC",
-          "cites": 10137,
+          "cites": 10143,
           "crank": "A*"
         },
         {
@@ -5361,7 +5361,7 @@
           "year": "2023",
           "venue": "Proceedings of the ACM on Human-Computer Interaction (CSCW), 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:4DMP91E08xMC",
-          "cites": 382,
+          "cites": 383,
           "q": "Q2",
           "sjr": 0.5,
           "qcat": "Computer Networks and Communications"
@@ -5403,7 +5403,7 @@
           "year": "2022",
           "venue": "Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems …, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:Se3iqnhoufwC",
-          "cites": 405,
+          "cites": 404,
           "crank": "A*"
         },
         {
@@ -5443,7 +5443,7 @@
           "year": "2021",
           "venue": "arXiv preprint arXiv:2108.07258, 2021",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:LkGwnXOMwfcC",
-          "cites": 14712,
+          "cites": 14735,
           "nr": "na"
         },
         {

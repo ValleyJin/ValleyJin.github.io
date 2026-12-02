@@ -29196,88 +29196,88 @@
     ],
     "gABM": [
       {
-        "title": "Agent-based modeling: Methods and techniques for simulating human systems",
-        "authors": "Bonabeau, E. W.",
-        "year": 2002,
-        "venue": "Proceedings of the National Academy of Sciences",
-        "url": "https://doi.org/10.1073/pnas.082080899",
-        "cites": 5932,
+        "title": "Generative adversarial networks",
+        "authors": "Goodfellow, I., Pouget-Abadie, J., Mirza, M., Xu, B., Warde-Farley, D., Ozair, S., et al.",
+        "year": 2020,
+        "venue": "Communications of the ACM",
+        "url": "https://doi.org/10.1145/3422622",
+        "cites": 22825,
         "topic": "gABM",
-        "fwci": 28.06,
+        "fwci": 612.18,
         "pct": 1,
         "q": "Q1",
-        "sjr": 3.28,
-        "qcat": "Multidisciplinary"
-      },
-      {
-        "title": "Large language models empowered agent-based modeling and simulation: a survey and perspectives",
-        "authors": "Gao, C., Lan, X., Li, N., Yuan, Y., Ding, J., Zhou, Z., et al.",
-        "year": 2024,
-        "venue": "Humanities and Social Sciences Communications",
-        "url": "https://doi.org/10.1057/s41599-024-03611-3",
-        "cites": 821,
-        "topic": "gABM",
-        "fwci": 64.24,
-        "pct": 1,
-        "q": "Q1",
-        "sjr": 0.9,
-        "qcat": "Arts and Humanities (miscellaneous)"
-      },
-      {
-        "title": "Agent-based modeling in marketing: Guidelines for rigor",
-        "authors": "Rand, W. M., & Rust, R. T.",
-        "year": 2011,
-        "venue": "International Journal of Research in Marketing",
-        "url": "https://doi.org/10.1016/j.ijresmar.2011.04.002",
-        "cites": 650,
-        "topic": "gABM",
-        "fwci": 34.88,
-        "pct": 1,
-        "q": "Q1",
-        "sjr": 3.73,
-        "qcat": "Marketing"
-      },
-      {
-        "title": "The Complexities of Agent-Based Modeling Output Analysis",
-        "authors": "Lee, J., Filatova, T., Ligmann-Zielińska, A., Hassani‐Mahmooei, B., Stonedahl, F., Lorscheid, I., et al.",
-        "year": 2015,
-        "venue": "Journal of Artificial Societies and Social Simulation",
-        "url": "https://doi.org/10.18564/jasss.2897",
-        "cites": 404,
-        "topic": "gABM",
-        "fwci": 24.41,
-        "pct": 1,
-        "q": "Q1",
-        "sjr": 0.87,
+        "sjr": 1.54,
         "qcat": "Computer Science (miscellaneous)"
       },
       {
-        "title": "Agent-based modeling of the diffusion of environmental innovations — An empirical approach",
-        "authors": "Schwarz, N., & Ernst, A. M.",
-        "year": 2008,
-        "venue": "Technological Forecasting and Social Change",
-        "url": "https://doi.org/10.1016/j.techfore.2008.03.024",
-        "cites": 375,
+        "title": "Generative Adversarial Networks: An Overview",
+        "authors": "Creswell, A., White, T., Dumoulin, V., Arulkumaran, K., Sengupta, B., & Bharath, A. A.",
+        "year": 2018,
+        "venue": "IEEE Signal Processing Magazine",
+        "url": "https://doi.org/10.1109/msp.2017.2765202",
+        "cites": 5564,
         "topic": "gABM",
-        "fwci": 14.66,
+        "fwci": 80.71,
         "pct": 1,
         "q": "Q1",
-        "sjr": 3.48,
-        "qcat": "Applied Psychology"
+        "sjr": 2.1,
+        "qcat": "Applied Mathematics"
       },
       {
-        "title": "Agent-based modeling: A revolution?",
-        "authors": "Bankes, S. C.",
-        "year": 2002,
-        "venue": "Proceedings of the National Academy of Sciences",
-        "url": "https://doi.org/10.1073/pnas.072081299",
-        "cites": 361,
+        "title": "Generative AI",
+        "authors": "Feuerriegel, S., Hartmann, J., Janiesch, C., & Zschech, P.",
+        "year": 2023,
+        "venue": "Business & Information Systems Engineering",
+        "url": "https://doi.org/10.1007/s12599-023-00834-7",
+        "cites": 2985,
         "topic": "gABM",
-        "fwci": 6.26,
-        "pct": 10,
+        "fwci": 163.76,
+        "pct": 1,
         "q": "Q1",
-        "sjr": 3.28,
-        "qcat": "Multidisciplinary"
+        "sjr": 2.34,
+        "qcat": "Information Systems"
+      },
+      {
+        "title": "Self-supervised Learning: Generative or Contrastive",
+        "authors": "Liu, X., Zhang, F., Hou, Z., Mian, L., Wang, Z., Zhang, J., et al.",
+        "year": 2021,
+        "venue": "IEEE Transactions on Knowledge and Data Engineering",
+        "url": "https://doi.org/10.1109/tkde.2021.3090866",
+        "cites": 2798,
+        "topic": "gABM",
+        "fwci": 103.51,
+        "pct": 1,
+        "q": "Q1",
+        "sjr": 3.02,
+        "qcat": "Computational Theory and Mathematics"
+      },
+      {
+        "title": "Generative AI at Work",
+        "authors": "Brynjolfsson, E., Li, D., & Raymond, L.",
+        "year": 2025,
+        "venue": "The Quarterly Journal of Economics",
+        "url": "https://doi.org/10.1093/qje/qjae044",
+        "cites": 2730,
+        "topic": "gABM",
+        "fwci": 1282.42,
+        "pct": 1,
+        "q": "Q1",
+        "sjr": 33.07,
+        "qcat": "Economics and Econometrics"
+      },
+      {
+        "title": "Generative communication in Linda",
+        "authors": "Gelernter, D. H.",
+        "year": 1985,
+        "venue": "ACM Transactions on Programming Languages and Systems",
+        "url": "https://doi.org/10.1145/2363.2433",
+        "cites": 2534,
+        "topic": "gABM",
+        "fwci": 8.83,
+        "pct": 10,
+        "q": "Q2",
+        "sjr": 0.62,
+        "qcat": "Software"
       }
     ],
     "Graph database": [
@@ -30018,32 +30018,7 @@
         "crank": "A*"
       }
     ],
-    "CVPR": [
-      {
-        "title": "2017 IEEE Conference on Computer Vision and Pattern Recognition, CVPR 2017, Honolulu, HI, USA, July 21-26, 2017",
-        "authors": "Anon.",
-        "year": 2017,
-        "venue": "Computer Vision and Pattern Recognition",
-        "url": "https://doi.org/10.1109/cvpr35066.2017",
-        "cites": 44,
-        "topic": "CVPR",
-        "q": "Q2",
-        "sjr": 0.54,
-        "qcat": "Computer Science (miscellaneous)"
-      },
-      {
-        "title": "1998 Conference on Computer Vision and Pattern Recognition (CVPR '98), June 23-25, 1998, Santa Barbara, CA, USA",
-        "authors": "Anon.",
-        "year": 1998,
-        "venue": "Computer Vision and Pattern Recognition",
-        "url": "https://www.semanticscholar.org/paper/0073595eae6b195af3951afbd62050e9a70df48f",
-        "cites": 0,
-        "topic": "CVPR",
-        "q": "Q2",
-        "sjr": 0.54,
-        "qcat": "Computer Science (miscellaneous)"
-      }
-    ],
+    "CVPR": [],
     "AAAI": [
       {
         "title": "Proceedings of the Twenty-Eighth AAAI Conference on Artificial Intelligence, July 27 -31, 2014, Québec City, Québec, Canada.",
@@ -30180,18 +30155,7 @@
         "crank": "A*"
       }
     ],
-    "EMNLP": [
-      {
-        "title": "EMNLP versus ACL: Analyzing NLP research over time",
-        "authors": "Gollapalli, S. D., & Li, X.",
-        "year": 2015,
-        "venue": "Conference on Empirical Methods in Natural Language Processing",
-        "url": "https://doi.org/10.18653/v1/D15-1235",
-        "cites": 15,
-        "topic": "EMNLP",
-        "crank": "A*"
-      }
-    ],
+    "EMNLP": [],
     "ICCV": [
       {
         "title": "The Many Faces of Robustness: A Critical Analysis of Out-of-Distribution Generalization",
