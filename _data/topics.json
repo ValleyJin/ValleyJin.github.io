@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "field": "Computer Science · AI & databases",
   "topics": [
     {
@@ -13,7 +13,7 @@
           "venue": "Applied Sciences",
           "url": "https://doi.org/10.3390/app14031014",
           "cites": 11,
-          "fwci": 1.97,
+          "fwci": 1.99,
           "q": "Q2",
           "sjr": 0.56,
           "qcat": "Computer Science Applications"
@@ -25,7 +25,7 @@
           "venue": "Computer Networks",
           "url": "https://doi.org/10.1016/j.comnet.2025.111784",
           "cites": 2,
-          "fwci": 0.44,
+          "fwci": 0.45,
           "q": "Q1",
           "sjr": 1.14,
           "qcat": "Computer Networks and Communications"
@@ -55,7 +55,7 @@
           "qcat": "Applied Mathematics"
         }
       ],
-      "count": 13552
+      "count": 13364
     },
     {
       "topic": "gABM",
@@ -68,7 +68,7 @@
           "venue": "System Dynamics Review",
           "url": "https://doi.org/10.1002/sdr.1761",
           "cites": 155,
-          "fwci": 11.87,
+          "fwci": 12.0,
           "pct": 1,
           "q": "Q1",
           "sjr": 1.1,
@@ -90,8 +90,8 @@
           "year": 2025,
           "venue": "Engineering Applications of Artificial Intelligence",
           "url": "https://doi.org/10.1016/j.engappai.2025.111343",
-          "cites": 24,
-          "fwci": 5.32,
+          "cites": 25,
+          "fwci": 5.61,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.78,
@@ -104,14 +104,14 @@
           "venue": "EPJ Data Science",
           "url": "https://doi.org/10.1140/epjds/s13688-025-00593-3",
           "cites": 8,
-          "fwci": 5.4,
+          "fwci": 5.41,
           "pct": 10,
           "q": "Q2",
           "sjr": 0.65,
           "qcat": "Computational Mathematics"
         }
       ],
-      "count": 71930
+      "count": 69892
     },
     {
       "topic": "Graph database",
@@ -134,7 +134,7 @@
           "venue": "Proceedings of the VLDB Endowment",
           "url": "https://doi.org/10.14778/3749646.3749671",
           "cites": 6,
-          "fwci": 1.03,
+          "fwci": 1.04,
           "q": "Q1",
           "sjr": 1.77,
           "qcat": "Computer Science (miscellaneous)"
@@ -146,7 +146,7 @@
           "venue": "Current Journal of Applied Science and Technology",
           "url": "https://doi.org/10.9734/cjast/2024/v43i114443",
           "cites": 7,
-          "fwci": 1.39,
+          "fwci": 1.4,
           "nr": "na"
         },
         {
@@ -160,7 +160,7 @@
           "nr": "na"
         }
       ],
-      "count": 156669
+      "count": 153409
     },
     {
       "topic": "Memory in Agentic AI",
@@ -197,14 +197,14 @@
           "venue": "ACM Transactions on Autonomous and Adaptive Systems",
           "url": "https://doi.org/10.1145/3774946",
           "cites": 20,
-          "fwci": 7.59,
+          "fwci": 7.65,
           "pct": 10,
           "q": "Q2",
           "sjr": 0.72,
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 91828
+      "count": 89521
     },
     {
       "topic": "LLM inference serving",
@@ -217,7 +217,7 @@
           "venue": "IEEE Computer Architecture Letters",
           "url": "https://doi.org/10.1109/lca.2024.3406038",
           "cites": 67,
-          "fwci": 12.45,
+          "fwci": 12.6,
           "pct": 1,
           "q": "Q2",
           "sjr": 0.54,
@@ -230,7 +230,7 @@
           "venue": "Proceedings of the ACM on Management of Data",
           "url": "https://doi.org/10.1145/3725394",
           "cites": 33,
-          "fwci": 11.29,
+          "fwci": 11.4,
           "pct": 1,
           "nr": "na"
         },
@@ -241,7 +241,7 @@
           "venue": "IEEE Transactions on Services Computing",
           "url": "https://doi.org/10.1109/tsc.2026.3670011",
           "cites": 15,
-          "fwci": 29.38,
+          "fwci": 29.64,
           "pct": 1,
           "q": "Q1",
           "sjr": 1.6,
@@ -254,14 +254,14 @@
           "venue": "IEEE Transactions on Services Computing",
           "url": "https://doi.org/10.1109/tsc.2026.3732701",
           "cites": 2,
-          "fwci": 3.92,
+          "fwci": 3.95,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.6,
           "qcat": "Computer Networks and Communications"
         }
       ],
-      "count": 10175
+      "count": 9965
     },
     {
       "topic": "Ethereum Layer-2",
@@ -274,7 +274,7 @@
           "venue": "Future Generation Computer Systems",
           "url": "https://doi.org/10.1016/j.future.2025.108316",
           "cites": 6,
-          "fwci": 2.28,
+          "fwci": 2.3,
           "q": "Q1",
           "sjr": 1.48,
           "qcat": "Computer Networks and Communications"
@@ -312,7 +312,7 @@
           "nr": "na"
         }
       ],
-      "count": 781
+      "count": 764
     },
     {
       "topic": "Zero-knowledge proofs (ZKP)",
@@ -334,8 +334,8 @@
           "year": 2024,
           "venue": "IEEE Transactions on Information Forensics and Security",
           "url": "https://doi.org/10.1109/tifs.2024.3520863",
-          "cites": 73,
-          "fwci": 7.49,
+          "cites": 74,
+          "fwci": 7.7,
           "pct": 10,
           "q": "Q1",
           "sjr": 2.19,
@@ -348,7 +348,7 @@
           "venue": "Artificial Intelligence Review",
           "url": "https://doi.org/10.1007/s10462-026-11557-y",
           "cites": 91,
-          "fwci": 94.42,
+          "fwci": 95.19,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.64,
@@ -361,14 +361,14 @@
           "venue": "IEEE Transactions on Big Data",
           "url": "https://doi.org/10.1109/tbdata.2024.3403370",
           "cites": 94,
-          "fwci": 7.29,
+          "fwci": 7.37,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.53,
           "qcat": "Information Systems"
         }
       ],
-      "count": 68478
+      "count": 67663
     },
     {
       "topic": "Graph neural networks (GNN)",
@@ -381,7 +381,7 @@
           "venue": "IEEE Transactions on Knowledge and Data Engineering",
           "url": "https://doi.org/10.1109/tkde.2026.3680353",
           "cites": 341,
-          "fwci": 96.59,
+          "fwci": 99.63,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.02,
@@ -393,8 +393,8 @@
           "year": 2024,
           "venue": "Artificial Intelligence Review",
           "url": "https://doi.org/10.1007/s10462-024-10808-0",
-          "cites": 138,
-          "fwci": 10.55,
+          "cites": 139,
+          "fwci": 10.75,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.64,
@@ -407,7 +407,7 @@
           "venue": "Frontiers of Computer Science",
           "url": "https://doi.org/10.1007/s11704-024-3853-2",
           "cites": 258,
-          "fwci": 20.02,
+          "fwci": 20.24,
           "pct": 1,
           "q": "Q1",
           "sjr": 1.2,
@@ -420,14 +420,14 @@
           "venue": "IEEE Access",
           "url": "https://doi.org/10.1109/access.2024.3456913",
           "cites": 57,
-          "fwci": 4.42,
+          "fwci": 4.47,
           "pct": 10,
           "q": "Q1",
           "sjr": 0.88,
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 257855
+      "count": 253941
     },
     {
       "topic": "Ontology",
@@ -440,7 +440,7 @@
           "venue": "Ontology of Designing",
           "url": "https://doi.org/10.18287/2223-9537-2025-15-4-509-522",
           "cites": 5,
-          "fwci": 0.86,
+          "fwci": 0.87,
           "nr": "na"
         },
         {
@@ -454,16 +454,6 @@
           "nr": "na"
         },
         {
-          "title": "KNOWLEDGE REPRESENTATION USING ONTOLOGY MODELING SYSTEMS",
-          "authors": "Shamsutdinova, T. M.",
-          "year": 2025,
-          "venue": "RUSSIAN ELECTRONIC SCIENTIFIC JOURNAL",
-          "url": "https://doi.org/10.31563/2308-9644-2025-58-4-386-393",
-          "cites": 2,
-          "fwci": 0.34,
-          "nr": "na"
-        },
-        {
           "title": "An Ontology of Exceptions for Knowledge Representation",
           "authors": "Sacco, G., Bozzato, L., & Kutz, O.",
           "year": 2025,
@@ -474,9 +464,19 @@
           "q": "Q1",
           "sjr": 0.67,
           "qcat": "Linguistics and Language"
+        },
+        {
+          "title": "KNOWLEDGE REPRESENTATION USING ONTOLOGY MODELING SYSTEMS",
+          "authors": "Shamsutdinova, T. M.",
+          "year": 2025,
+          "venue": "RUSSIAN ELECTRONIC SCIENTIFIC JOURNAL",
+          "url": "https://doi.org/10.31563/2308-9644-2025-58-4-386-393",
+          "cites": 2,
+          "fwci": 0.35,
+          "nr": "na"
         }
       ],
-      "count": 31994
+      "count": 31500
     },
     {
       "topic": "AI governance",
@@ -489,7 +489,7 @@
           "venue": "Transactions on machine learning research",
           "url": "https://doi.org/10.48550/arxiv.2407.14981",
           "cites": 193,
-          "fwci": 29.57,
+          "fwci": 29.92,
           "pct": 1,
           "q": "Q2",
           "sjr": 0.74,
@@ -501,8 +501,8 @@
           "year": 2024,
           "venue": "Scientific Reports",
           "url": "https://doi.org/10.1038/s41598-024-71761-0",
-          "cites": 136,
-          "fwci": 10.55,
+          "cites": 137,
+          "fwci": 10.75,
           "pct": 1,
           "q": "Q1",
           "sjr": 0.89,
@@ -514,9 +514,9 @@
           "year": 2025,
           "venue": "IEEE Access",
           "url": "https://doi.org/10.1109/access.2025.3598023",
-          "cites": 65,
-          "fwci": 11.0,
-          "pct": 10,
+          "cites": 66,
+          "fwci": 11.31,
+          "pct": 1,
           "q": "Q1",
           "sjr": 0.88,
           "qcat": "Computer Science (miscellaneous)"
@@ -527,15 +527,15 @@
           "year": 2024,
           "venue": "Communication Research and Practice",
           "url": "https://doi.org/10.1080/22041451.2024.2391204",
-          "cites": 68,
-          "fwci": 46.69,
+          "cites": 70,
+          "fwci": 47.95,
           "pct": 1,
           "q": "Q2",
           "sjr": 0.55,
           "qcat": "Communication"
         }
       ],
-      "count": 133188
+      "count": 129718
     },
     {
       "topic": "NeurIPS",
@@ -664,7 +664,7 @@
           "crank": "A*"
         }
       ],
-      "count": 12036
+      "count": 12038
     },
     {
       "topic": "CVPR",
@@ -715,50 +715,12 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 11417
+      "count": 11416
     },
     {
       "topic": "AAAI",
       "query": "s2:AAAI",
-      "papers": [
-        {
-          "title": "Designing Ambiguity Sets for Distributionally Robust Optimization Using Structural Causal Optimal Transport",
-          "authors": "Ehyaei, A., Farnadi, G., & Samadi, S.",
-          "year": 2025,
-          "venue": "AAAI Conference on Artificial Intelligence",
-          "url": "https://doi.org/10.1609/aaai.v39i16.33808",
-          "cites": 2,
-          "crank": "A*"
-        },
-        {
-          "title": "When Are Two Lists Better than One?: Benefits and Harms in Joint Decision-making",
-          "authors": "Donahue, K., Gollapudi, S., & Kollias, K.",
-          "year": 2023,
-          "venue": "AAAI Conference on Artificial Intelligence",
-          "url": "https://doi.org/10.48550/arXiv.2308.11721",
-          "cites": 10,
-          "crank": "A*"
-        },
-        {
-          "title": "Automating the Expansion of Instrument Typicals in Piping and Instrumentation Diagrams (P&IDs)",
-          "authors": "Shteriyanov, V., Dzhusupova, R., Bosch, J., & Olsson, H.",
-          "year": 2025,
-          "venue": "AAAI Conference on Artificial Intelligence",
-          "url": "https://doi.org/10.1609/aaai.v39i28.35155",
-          "cites": 5,
-          "crank": "A*"
-        },
-        {
-          "title": "Object Attribute Matters in Visual Question Answering",
-          "authors": "Li, P., Si, Q., Fu, P., Lin, Z., & Wang, Y.",
-          "year": 2023,
-          "venue": "AAAI Conference on Artificial Intelligence",
-          "url": "https://doi.org/10.48550/arXiv.2401.09442",
-          "cites": 7,
-          "crank": "A*"
-        }
-      ],
-      "count": 12340
+      "papers": []
     },
     {
       "topic": "IJCAI",
@@ -849,88 +811,12 @@
     {
       "topic": "EMNLP",
       "query": "s2:EMNLP",
-      "papers": [
-        {
-          "title": "Solving Hard Analogy Questions with Relation Embedding Chains",
-          "authors": "Kumar, N., & Schockaert, S.",
-          "year": 2023,
-          "venue": "Conference on Empirical Methods in Natural Language Processing",
-          "url": "https://doi.org/10.48550/arXiv.2310.12379",
-          "cites": 1,
-          "crank": "A*"
-        },
-        {
-          "title": "FaST: Feature-aware Sampling and Tuning for Personalized Preference Alignment with Limited Data",
-          "authors": "Thonet, T., Kruszewski, G., Rozen, J., Erbacher, P., & Dymetman, M.",
-          "year": 2025,
-          "venue": "Conference on Empirical Methods in Natural Language Processing",
-          "url": "https://doi.org/10.48550/arXiv.2508.04698",
-          "cites": 7,
-          "crank": "A*"
-        },
-        {
-          "title": "Can LLM be a Personalized Judge?",
-          "authors": "Dong, Y. R., Hu, T., & Collier, N.",
-          "year": 2024,
-          "venue": "Conference on Empirical Methods in Natural Language Processing",
-          "url": "https://doi.org/10.48550/arXiv.2406.11657",
-          "cites": 152,
-          "crank": "A*"
-        },
-        {
-          "title": "CRAB: Assessing the Strength of Causal Relationships Between Real-world Events",
-          "authors": "Romanou, A., Montariol, S., Paul, D., Laugier, L., Aberer, K., & Bosselut, A.",
-          "year": 2023,
-          "venue": "Conference on Empirical Methods in Natural Language Processing",
-          "url": "https://doi.org/10.48550/arXiv.2311.04284",
-          "cites": 53,
-          "crank": "A*"
-        }
-      ],
-      "count": 10632
+      "papers": []
     },
     {
       "topic": "ICCV",
       "query": "s2:ICCV",
-      "papers": [
-        {
-          "title": "On the Complexity-Faithfulness Trade-Off of Gradient-Based Explanations",
-          "authors": "Mehrpanah, A., Gamba, M., Smith, K. A., & Azizpour, H.",
-          "year": 2025,
-          "venue": "IEEE International Conference on Computer Vision",
-          "url": "https://doi.org/10.1109/ICCV51701.2025.00337",
-          "cites": 2,
-          "crank": "A*"
-        },
-        {
-          "title": "Computationally-Efficient Neural Image Compression with Shallow Decoders",
-          "authors": "Yang, Y., & Mandt, S.",
-          "year": 2023,
-          "venue": "IEEE International Conference on Computer Vision",
-          "url": "https://doi.org/10.1109/ICCV51070.2023.00055",
-          "cites": 57,
-          "crank": "A*"
-        },
-        {
-          "title": "Generalized Few-Shot Point Cloud Segmentation Via Geometric Words",
-          "authors": "Xu, Y., Hu, C., Zhao, N., & Lee, G. H.",
-          "year": 2023,
-          "venue": "IEEE International Conference on Computer Vision",
-          "url": "https://doi.org/10.1109/ICCV51070.2023.01966",
-          "cites": 22,
-          "crank": "A*"
-        },
-        {
-          "title": "OVA-Fields: Weakly Supervised Open-Vocabulary Affordance Fields for Robot Operational Part Detection",
-          "authors": "Su, H., Xie, M., Cao, N., Ding, Y., Shao, B., Long, X., et al.",
-          "year": 2025,
-          "venue": "IEEE International Conference on Computer Vision",
-          "url": "https://doi.org/10.1109/ICCV51701.2025.00602",
-          "cites": 10,
-          "crank": "A*"
-        }
-      ],
-      "count": 4639
+      "papers": []
     },
     {
       "topic": "ECCV",
@@ -975,7 +861,7 @@
           "year": 2024,
           "venue": "European Conference on Computer Vision",
           "url": "https://doi.org/10.48550/arXiv.2406.14556",
-          "cites": 71,
+          "cites": 72,
           "q": "Q4",
           "sjr": 0.1,
           "qcat": "Literature and Literary Theory"
