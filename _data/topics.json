@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "field": "Computer Science · AI & databases",
   "topics": [
     {
@@ -55,7 +55,7 @@
           "qcat": "Applied Mathematics"
         }
       ],
-      "count": 13364
+      "count": 14030
     },
     {
       "topic": "gABM",
@@ -67,8 +67,8 @@
           "year": 2024,
           "venue": "System Dynamics Review",
           "url": "https://doi.org/10.1002/sdr.1761",
-          "cites": 155,
-          "fwci": 12.0,
+          "cites": 156,
+          "fwci": 12.23,
           "pct": 1,
           "q": "Q1",
           "sjr": 1.1,
@@ -104,14 +104,14 @@
           "venue": "EPJ Data Science",
           "url": "https://doi.org/10.1140/epjds/s13688-025-00593-3",
           "cites": 8,
-          "fwci": 5.41,
+          "fwci": 5.35,
           "pct": 10,
           "q": "Q2",
           "sjr": 0.65,
           "qcat": "Computational Mathematics"
         }
       ],
-      "count": 69892
+      "count": 73467
     },
     {
       "topic": "Graph database",
@@ -128,13 +128,25 @@
           "nr": "na"
         },
         {
+          "title": "A logical approach to graph databases",
+          "authors": "Pino, E., Orejas, F., Mylonakis, N., & Pasarella, E.",
+          "year": 2024,
+          "venue": "Journal of Logical and Algebraic Methods in Programming",
+          "url": "https://doi.org/10.1016/j.jlamp.2024.100997",
+          "cites": 0,
+          "fwci": 0.0,
+          "q": "Q3",
+          "sjr": 0.31,
+          "qcat": "Computational Theory and Mathematics"
+        },
+        {
           "title": "What If: Causal Analysis with Graph Databases",
           "authors": "Pachera, A., Palmiotto, M., Bonifati, A., & Mauri, A.",
           "year": 2025,
           "venue": "Proceedings of the VLDB Endowment",
           "url": "https://doi.org/10.14778/3749646.3749671",
           "cites": 6,
-          "fwci": 1.04,
+          "fwci": 1.05,
           "q": "Q1",
           "sjr": 1.77,
           "qcat": "Computer Science (miscellaneous)"
@@ -148,19 +160,9 @@
           "cites": 7,
           "fwci": 1.4,
           "nr": "na"
-        },
-        {
-          "title": "Testing Graph Databases with Synthesized Queries",
-          "authors": "Yin, Z., Liu, S., & Basin, D.",
-          "year": 2025,
-          "venue": "Proceedings of the ACM on Management of Data",
-          "url": "https://doi.org/10.1145/3749186",
-          "cites": 4,
-          "fwci": 1.79,
-          "nr": "na"
         }
       ],
-      "count": 153409
+      "count": 156828
     },
     {
       "topic": "Memory in Agentic AI",
@@ -204,7 +206,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 89521
+      "count": 94394
     },
     {
       "topic": "LLM inference serving",
@@ -240,8 +242,8 @@
           "year": 2026,
           "venue": "IEEE Transactions on Services Computing",
           "url": "https://doi.org/10.1109/tsc.2026.3670011",
-          "cites": 15,
-          "fwci": 29.64,
+          "cites": 16,
+          "fwci": 31.35,
           "pct": 1,
           "q": "Q1",
           "sjr": 1.6,
@@ -261,7 +263,7 @@
           "qcat": "Computer Networks and Communications"
         }
       ],
-      "count": 9965
+      "count": 10551
     },
     {
       "topic": "Ethereum Layer-2",
@@ -312,7 +314,7 @@
           "nr": "na"
         }
       ],
-      "count": 764
+      "count": 816
     },
     {
       "topic": "Zero-knowledge proofs (ZKP)",
@@ -334,8 +336,8 @@
           "year": 2024,
           "venue": "IEEE Transactions on Information Forensics and Security",
           "url": "https://doi.org/10.1109/tifs.2024.3520863",
-          "cites": 74,
-          "fwci": 7.7,
+          "cites": 76,
+          "fwci": 7.96,
           "pct": 10,
           "q": "Q1",
           "sjr": 2.19,
@@ -360,15 +362,15 @@
           "year": 2024,
           "venue": "IEEE Transactions on Big Data",
           "url": "https://doi.org/10.1109/tbdata.2024.3403370",
-          "cites": 94,
-          "fwci": 7.37,
+          "cites": 96,
+          "fwci": 7.59,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.53,
           "qcat": "Information Systems"
         }
       ],
-      "count": 67663
+      "count": 70814
     },
     {
       "topic": "Graph neural networks (GNN)",
@@ -380,8 +382,8 @@
           "year": 2026,
           "venue": "IEEE Transactions on Knowledge and Data Engineering",
           "url": "https://doi.org/10.1109/tkde.2026.3680353",
-          "cites": 341,
-          "fwci": 99.63,
+          "cites": 343,
+          "fwci": 100.14,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.02,
@@ -393,25 +395,12 @@
           "year": 2024,
           "venue": "Artificial Intelligence Review",
           "url": "https://doi.org/10.1007/s10462-024-10808-0",
-          "cites": 139,
-          "fwci": 10.75,
+          "cites": 141,
+          "fwci": 11.0,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.64,
           "qcat": "Artificial Intelligence"
-        },
-        {
-          "title": "A survey of dynamic graph neural networks",
-          "authors": "Zheng, Y., Yi, L., & Wei, Z.",
-          "year": 2024,
-          "venue": "Frontiers of Computer Science",
-          "url": "https://doi.org/10.1007/s11704-024-3853-2",
-          "cites": 258,
-          "fwci": 20.24,
-          "pct": 1,
-          "q": "Q1",
-          "sjr": 1.2,
-          "qcat": "Computer Science (miscellaneous)"
         },
         {
           "title": "Survey on Graph Neural Networks",
@@ -420,14 +409,27 @@
           "venue": "IEEE Access",
           "url": "https://doi.org/10.1109/access.2024.3456913",
           "cites": 57,
-          "fwci": 4.47,
+          "fwci": 4.51,
           "pct": 10,
           "q": "Q1",
           "sjr": 0.88,
           "qcat": "Computer Science (miscellaneous)"
+        },
+        {
+          "title": "A Survey of Graph Neural Networks for Social Recommender Systems",
+          "authors": "Sharma, K., Lee, Y., Nambi, S., Salian, A., Shah, S., Kim, S., et al.",
+          "year": 2024,
+          "venue": "ACM Computing Surveys",
+          "url": "https://doi.org/10.1145/3661821",
+          "cites": 411,
+          "fwci": 72.89,
+          "pct": 1,
+          "q": "Q1",
+          "sjr": 5.99,
+          "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 253941
+      "count": 258606
     },
     {
       "topic": "Ontology",
@@ -440,7 +442,7 @@
           "venue": "Ontology of Designing",
           "url": "https://doi.org/10.18287/2223-9537-2025-15-4-509-522",
           "cites": 5,
-          "fwci": 0.87,
+          "fwci": 0.88,
           "nr": "na"
         },
         {
@@ -476,7 +478,7 @@
           "nr": "na"
         }
       ],
-      "count": 31500
+      "count": 33137
     },
     {
       "topic": "AI governance",
@@ -488,8 +490,8 @@
           "year": 2025,
           "venue": "Transactions on machine learning research",
           "url": "https://doi.org/10.48550/arxiv.2407.14981",
-          "cites": 193,
-          "fwci": 29.92,
+          "cites": 194,
+          "fwci": 30.4,
           "pct": 1,
           "q": "Q2",
           "sjr": 0.74,
@@ -501,8 +503,8 @@
           "year": 2024,
           "venue": "Scientific Reports",
           "url": "https://doi.org/10.1038/s41598-024-71761-0",
-          "cites": 137,
-          "fwci": 10.75,
+          "cites": 140,
+          "fwci": 11.08,
           "pct": 1,
           "q": "Q1",
           "sjr": 0.89,
@@ -515,7 +517,7 @@
           "venue": "IEEE Access",
           "url": "https://doi.org/10.1109/access.2025.3598023",
           "cites": 66,
-          "fwci": 11.31,
+          "fwci": 11.42,
           "pct": 1,
           "q": "Q1",
           "sjr": 0.88,
@@ -535,55 +537,55 @@
           "qcat": "Communication"
         }
       ],
-      "count": 129718
+      "count": 138033
     },
     {
       "topic": "NeurIPS",
       "query": "s2:NeurIPS",
-      "papers": [
-        {
-          "title": "Computational Complexity of Learning Neural Networks: Smoothness and Degeneracy",
-          "authors": "Daniely, A., Srebro, N., & Vardi, G.",
-          "year": 2023,
-          "venue": "Neural Information Processing Systems",
-          "url": "https://doi.org/10.52202/075280-3334",
-          "cites": 11,
-          "crank": "A*"
-        },
-        {
-          "title": "Inferring stochastic dynamics with growth from cross-sectional data",
-          "authors": "Zhang, S., Maddu, S., Qiu, X., & Chardès, V.",
-          "year": 2025,
-          "venue": "Neural Information Processing Systems",
-          "url": "https://doi.org/10.48550/arXiv.2505.13197",
-          "cites": 6,
-          "crank": "A*"
-        },
-        {
-          "title": "Information-theoretic Generalization Analysis for Expected Calibration Error",
-          "authors": "Futami, F., & Fujisawa, M.",
-          "year": 2024,
-          "venue": "Neural Information Processing Systems",
-          "url": "https://doi.org/10.48550/arXiv.2405.15709",
-          "cites": 26,
-          "crank": "A*"
-        },
-        {
-          "title": "GREAT Score: Global Robustness Evaluation of Adversarial Perturbation using Generative Models",
-          "authors": "Li, Z., Chen, P., & Ho, T.",
-          "year": 2023,
-          "venue": "Neural Information Processing Systems",
-          "url": "https://doi.org/10.48550/arXiv.2304.09875",
-          "cites": 11,
-          "crank": "A*"
-        }
-      ],
-      "count": 13698
+      "papers": []
     },
     {
       "topic": "ICML",
       "query": "s2:ICML",
-      "papers": []
+      "papers": [
+        {
+          "title": "Balancing Efficiency and Expressiveness: Subgraph GNNs with Walk-Based Centrality",
+          "authors": "Southern, J., Eitan, Y., Bar-Shalom, G., Bronstein, M., Maron, H., & Frasca, F.",
+          "year": 2025,
+          "venue": "International Conference on Machine Learning",
+          "url": "https://doi.org/10.48550/arXiv.2501.03113",
+          "cites": 10,
+          "crank": "A*"
+        },
+        {
+          "title": "High-dimensional Clustering onto Hamiltonian Cycle",
+          "authors": "Huang, T., Cheng, S., Li, S., & Zhang, Z.",
+          "year": 2023,
+          "venue": "International Conference on Machine Learning",
+          "url": "https://doi.org/10.48550/arXiv.2304.14531",
+          "cites": 12,
+          "crank": "A*"
+        },
+        {
+          "title": "High-Dimensional Tensor Regression With Oracle Properties",
+          "authors": "Wang, W., Shi, Y., & Zhao, Z.",
+          "year": 2025,
+          "venue": "International Conference on Machine Learning",
+          "url": "https://www.semanticscholar.org/paper/000e9fb2207f1e40b2195a4d376d8ff46eb54bb7",
+          "cites": 0,
+          "crank": "A*"
+        },
+        {
+          "title": "The Number of Trials Matters in Infinite-Horizon General-Utility Markov Decision Processes",
+          "authors": "Santos, P. P., Sardinha, A., & Melo, F. S.",
+          "year": 2024,
+          "venue": "International Conference on Machine Learning",
+          "url": "https://doi.org/10.48550/arXiv.2409.15128",
+          "cites": 3,
+          "crank": "A*"
+        }
+      ],
+      "count": 7323
     },
     {
       "topic": "ICLR",
@@ -631,96 +633,50 @@
     {
       "topic": "CVPR",
       "query": "s2:CVPR",
-      "papers": [
-        {
-          "title": "Omni-Q: Omni-Directional Scene Understanding for Unsupervised Visual Grounding",
-          "authors": "Wang, S., Lin, Y., & Wu, Y.",
-          "year": 2024,
-          "venue": "Computer Vision and Pattern Recognition",
-          "url": "https://doi.org/10.1109/CVPR52733.2024.01352",
-          "cites": 9,
-          "q": "Q2",
-          "sjr": 0.54,
-          "qcat": "Computer Science (miscellaneous)"
-        },
-        {
-          "title": "ReSpec: Relevance and Specificity Grounded Online Filtering for Learning on Video-Text Data Streams",
-          "authors": "Kim, C. D., Moon, J., Moon, S., Yun, H., Lee, S., Kembhavi, A., et al.",
-          "year": 2025,
-          "venue": "Computer Vision and Pattern Recognition",
-          "url": "https://doi.org/10.1109/CVPR52734.2025.02704",
-          "cites": 3,
-          "q": "Q2",
-          "sjr": 0.54,
-          "qcat": "Computer Science (miscellaneous)"
-        },
-        {
-          "title": "Learning Correlation Structures for Vision Transformers",
-          "authors": "Kim, M., Seo, P. H., Schmid, C., & Cho, M.",
-          "year": 2024,
-          "venue": "Computer Vision and Pattern Recognition",
-          "url": "https://doi.org/10.1109/CVPR52733.2024.01792",
-          "cites": 41,
-          "q": "Q2",
-          "sjr": 0.54,
-          "qcat": "Computer Science (miscellaneous)"
-        },
-        {
-          "title": "RE-VLM: Event-Augmented Vision-Language Model for Scene Understanding",
-          "authors": "Liu, H., Liu, M., Cui, L., Lin, E., Jiang, D., & Zhu, C.",
-          "year": 2026,
-          "venue": "Computer Vision and Pattern Recognition",
-          "url": "https://doi.org/10.48550/arXiv.2605.19329",
-          "cites": 1,
-          "q": "Q2",
-          "sjr": 0.54,
-          "qcat": "Computer Science (miscellaneous)"
-        }
-      ],
-      "count": 11416
+      "papers": []
     },
     {
       "topic": "AAAI",
       "query": "s2:AAAI",
       "papers": [
         {
+          "title": "Designing Ambiguity Sets for Distributionally Robust Optimization Using Structural Causal Optimal Transport",
+          "authors": "Ehyaei, A., Farnadi, G., & Samadi, S.",
+          "year": 2025,
+          "venue": "AAAI Conference on Artificial Intelligence",
+          "url": "https://doi.org/10.1609/aaai.v39i16.33808",
+          "cites": 2,
+          "crank": "A*"
+        },
+        {
+          "title": "When Are Two Lists Better than One?: Benefits and Harms in Joint Decision-making",
+          "authors": "Donahue, K., Gollapudi, S., & Kollias, K.",
+          "year": 2023,
+          "venue": "AAAI Conference on Artificial Intelligence",
+          "url": "https://doi.org/10.48550/arXiv.2308.11721",
+          "cites": 10,
+          "crank": "A*"
+        },
+        {
+          "title": "Automating the Expansion of Instrument Typicals in Piping and Instrumentation Diagrams (P&IDs)",
+          "authors": "Shteriyanov, V., Dzhusupova, R., Bosch, J., & Olsson, H.",
+          "year": 2025,
+          "venue": "AAAI Conference on Artificial Intelligence",
+          "url": "https://doi.org/10.1609/aaai.v39i28.35155",
+          "cites": 6,
+          "crank": "A*"
+        },
+        {
           "title": "Object Attribute Matters in Visual Question Answering",
           "authors": "Li, P., Si, Q., Fu, P., Lin, Z., & Wang, Y.",
           "year": 2023,
           "venue": "AAAI Conference on Artificial Intelligence",
           "url": "https://doi.org/10.48550/arXiv.2401.09442",
-          "cites": 7,
-          "crank": "A*"
-        },
-        {
-          "title": "Symbolic Planning and Multi-Agent Path Finding in Extremely Dense Environments with Unassigned Agents",
-          "authors": "Fu, B., Chen, Z., Chandan, R., Barbosa, A. O. G., Caldara, M., Durham, J. W., et al.",
-          "year": 2025,
-          "venue": "AAAI Conference on Artificial Intelligence",
-          "url": "https://doi.org/10.1609/aaai.v40i35.40183",
-          "cites": 4,
-          "crank": "A*"
-        },
-        {
-          "title": "Exploit Gradient Skewness to Circumvent Byzantine Defenses for Federated Learning",
-          "authors": "Liu, Y., Chen, C., Lyu, L., Jin, Y., & Chen, G.",
-          "year": 2025,
-          "venue": "AAAI Conference on Artificial Intelligence",
-          "url": "https://doi.org/10.48550/arXiv.2502.04890",
-          "cites": 6,
-          "crank": "A*"
-        },
-        {
-          "title": "Boosting Segment Anything Model Towards Open-Vocabulary Learning",
-          "authors": "Han, X., Wei, L., Yu, X., Dou, Z., He, X., Wang, K., et al.",
-          "year": 2025,
-          "venue": "AAAI Conference on Artificial Intelligence",
-          "url": "https://doi.org/10.1609/aaai.v39i3.32347",
-          "cites": 3,
+          "cites": 8,
           "crank": "A*"
         }
       ],
-      "count": 1995
+      "count": 12340
     },
     {
       "topic": "IJCAI",
@@ -811,7 +767,45 @@
     {
       "topic": "EMNLP",
       "query": "s2:EMNLP",
-      "papers": []
+      "papers": [
+        {
+          "title": "Solving Hard Analogy Questions with Relation Embedding Chains",
+          "authors": "Kumar, N., & Schockaert, S.",
+          "year": 2023,
+          "venue": "Conference on Empirical Methods in Natural Language Processing",
+          "url": "https://doi.org/10.48550/arXiv.2310.12379",
+          "cites": 1,
+          "crank": "A*"
+        },
+        {
+          "title": "FaST: Feature-aware Sampling and Tuning for Personalized Preference Alignment with Limited Data",
+          "authors": "Thonet, T., Kruszewski, G., Rozen, J., Erbacher, P., & Dymetman, M.",
+          "year": 2025,
+          "venue": "Conference on Empirical Methods in Natural Language Processing",
+          "url": "https://doi.org/10.48550/arXiv.2508.04698",
+          "cites": 7,
+          "crank": "A*"
+        },
+        {
+          "title": "Can LLM be a Personalized Judge?",
+          "authors": "Dong, Y. R., Hu, T., & Collier, N.",
+          "year": 2024,
+          "venue": "Conference on Empirical Methods in Natural Language Processing",
+          "url": "https://doi.org/10.48550/arXiv.2406.11657",
+          "cites": 152,
+          "crank": "A*"
+        },
+        {
+          "title": "CRAB: Assessing the Strength of Causal Relationships Between Real-world Events",
+          "authors": "Romanou, A., Montariol, S., Paul, D., Laugier, L., Aberer, K., & Bosselut, A.",
+          "year": 2023,
+          "venue": "Conference on Empirical Methods in Natural Language Processing",
+          "url": "https://doi.org/10.48550/arXiv.2311.04284",
+          "cites": 53,
+          "crank": "A*"
+        }
+      ],
+      "count": 10631
     },
     {
       "topic": "ICCV",
@@ -859,7 +853,53 @@
     {
       "topic": "ECCV",
       "query": "s2:ECCV",
-      "papers": []
+      "papers": [
+        {
+          "title": "End-to-End Rate-Distortion Optimized 3D Gaussian Representation",
+          "authors": "Wang, H., Zhu, H., He, T., Feng, R., Deng, J., Bian, J., et al.",
+          "year": 2024,
+          "venue": "European Conference on Computer Vision",
+          "url": "https://doi.org/10.48550/arXiv.2406.01597",
+          "cites": 121,
+          "q": "Q4",
+          "sjr": 0.1,
+          "qcat": "Literature and Literary Theory"
+        },
+        {
+          "title": "High-Throughput Event-Based Feature Detection and Tracking on an Embedded CPU",
+          "authors": "Elms, E., Latif, Y., & Chin, T.",
+          "year": 2026,
+          "venue": "European Conference on Computer Vision",
+          "url": "https://doi.org/10.1007/978-3-032-36969-7_26",
+          "cites": 0,
+          "q": "Q4",
+          "sjr": 0.1,
+          "qcat": "Literature and Literary Theory"
+        },
+        {
+          "title": "Rethinking Detection Calibration: A Coordinate and Direction Perspective",
+          "authors": "Lee, J., Jung, S., Lee, J., Lee, S., & Choi, J.",
+          "year": 2026,
+          "venue": "European Conference on Computer Vision",
+          "url": "https://doi.org/10.48550/arXiv.2607.29040",
+          "cites": 0,
+          "q": "Q4",
+          "sjr": 0.1,
+          "qcat": "Literature and Literary Theory"
+        },
+        {
+          "title": "Asynchronous Large Language Model Enhanced Planner for Autonomous Driving",
+          "authors": "Chen, Y., Ding, Z., Wang, Z., Wang, Y., Zhang, L., & Liu, S.",
+          "year": 2024,
+          "venue": "European Conference on Computer Vision",
+          "url": "https://doi.org/10.48550/arXiv.2406.14556",
+          "cites": 72,
+          "q": "Q4",
+          "sjr": 0.1,
+          "qcat": "Literature and Literary Theory"
+        }
+      ],
+      "count": 4848
     },
     {
       "topic": "KDD",
