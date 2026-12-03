@@ -29524,88 +29524,87 @@
     ],
     "gABM": [
       {
-        "title": "Generative adversarial networks",
-        "authors": "Goodfellow, I., Pouget-Abadie, J., Mirza, M., Xu, B., Warde-Farley, D., Ozair, S., et al.",
-        "year": 2020,
-        "venue": "Communications of the ACM",
-        "url": "https://doi.org/10.1145/3422622",
-        "cites": 22899,
+        "title": "BDI agents in social simulations: a survey",
+        "authors": "Adam, C., & Gaudou, B.",
+        "year": 2016,
+        "venue": "The Knowledge Engineering Review",
+        "url": "https://doi.org/10.1017/s0269888916000096",
+        "cites": 205,
         "topic": "gABM",
-        "fwci": 613.8,
-        "pct": 1,
+        "fwci": 10.04,
+        "pct": 10,
+        "q": "Q3",
+        "sjr": 0.31,
+        "qcat": "Artificial Intelligence"
+      },
+      {
+        "title": "MAIA: a Framework for Developing Agent-Based Social Simulations",
+        "authors": "Ghorbani, A., Bots, P. W. G., Dignum, V., & Dijkema, G. P.",
+        "year": 2013,
+        "venue": "Journal of Artificial Societies and Social Simulation",
+        "url": "https://doi.org/10.18564/jasss.2166",
+        "cites": 138,
+        "topic": "gABM",
+        "fwci": 8.65,
+        "pct": 10,
         "q": "Q1",
-        "sjr": 1.54,
+        "sjr": 0.87,
         "qcat": "Computer Science (miscellaneous)"
       },
       {
-        "title": "Generative Adversarial Networks: An Overview",
-        "authors": "Creswell, A., White, T., Dumoulin, V., Arulkumaran, K., Sengupta, B., & Bharath, A. A.",
-        "year": 2018,
-        "venue": "IEEE Signal Processing Magazine",
-        "url": "https://doi.org/10.1109/msp.2017.2765202",
-        "cites": 5576,
+        "title": "Generation of Synthetic Populations in Social Simulations: A Review of Methods and Practices",
+        "authors": "Chapuis, K., Taillandier, P., & Drogoul, A.",
+        "year": 2022,
+        "venue": "Journal of Artificial Societies and Social Simulation",
+        "url": "https://doi.org/10.18564/jasss.4762",
+        "cites": 98,
         "topic": "gABM",
-        "fwci": 80.72,
+        "fwci": 18.43,
         "pct": 1,
         "q": "Q1",
-        "sjr": 2.1,
-        "qcat": "Applied Mathematics"
+        "sjr": 0.87,
+        "qcat": "Computer Science (miscellaneous)"
       },
       {
-        "title": "Generative AI",
-        "authors": "Feuerriegel, S., Hartmann, J., Janiesch, C., & Zschech, P.",
-        "year": 2023,
-        "venue": "Business & Information Systems Engineering",
-        "url": "https://doi.org/10.1007/s12599-023-00834-7",
-        "cites": 3003,
+        "title": "A Methodology for Complex Social Simulations",
+        "authors": "Cioffi‐Revilla, C. A.",
+        "year": 2010,
+        "venue": "Journal of Artificial Societies and Social Simulation",
+        "url": "https://doi.org/10.18564/jasss.1528",
+        "cites": 78,
         "topic": "gABM",
-        "fwci": 164.91,
-        "pct": 1,
-        "q": "Q1",
-        "sjr": 2.34,
-        "qcat": "Information Systems"
-      },
-      {
-        "title": "Self-supervised Learning: Generative or Contrastive",
-        "authors": "Liu, X., Zhang, F., Hou, Z., Mian, L., Wang, Z., Zhang, J., et al.",
-        "year": 2021,
-        "venue": "IEEE Transactions on Knowledge and Data Engineering",
-        "url": "https://doi.org/10.1109/tkde.2021.3090866",
-        "cites": 2804,
-        "topic": "gABM",
-        "fwci": 103.75,
-        "pct": 1,
-        "q": "Q1",
-        "sjr": 3.02,
-        "qcat": "Computational Theory and Mathematics"
-      },
-      {
-        "title": "Generative AI at Work",
-        "authors": "Brynjolfsson, E., Li, D., & Raymond, L.",
-        "year": 2025,
-        "venue": "The Quarterly Journal of Economics",
-        "url": "https://doi.org/10.1093/qje/qjae044",
-        "cites": 2780,
-        "topic": "gABM",
-        "fwci": 1293.94,
-        "pct": 1,
-        "q": "Q1",
-        "sjr": 33.07,
-        "qcat": "Economics and Econometrics"
-      },
-      {
-        "title": "Generative communication in Linda",
-        "authors": "Gelernter, D. H.",
-        "year": 1985,
-        "venue": "ACM Transactions on Programming Languages and Systems",
-        "url": "https://doi.org/10.1145/2363.2433",
-        "cites": 2537,
-        "topic": "gABM",
-        "fwci": 8.72,
+        "fwci": 7.1,
         "pct": 10,
-        "q": "Q2",
-        "sjr": 0.62,
-        "qcat": "Software"
+        "q": "Q1",
+        "sjr": 0.87,
+        "qcat": "Computer Science (miscellaneous)"
+      },
+      {
+        "title": "Social Simulations: Improving Interdisciplinary Understanding of Scientific Positioning and Validity",
+        "authors": "Rossiter, S., Noble, J., & Bell, K. R. W.",
+        "year": 2010,
+        "venue": "Journal of Artificial Societies and Social Simulation",
+        "url": "https://doi.org/10.18564/jasss.1590",
+        "cites": 40,
+        "topic": "gABM",
+        "fwci": 5.0,
+        "pct": 10,
+        "q": "Q1",
+        "sjr": 0.87,
+        "qcat": "Computer Science (miscellaneous)"
+      },
+      {
+        "title": "Using cognitive agents in social simulations",
+        "authors": "Caballero, A., Botía, J. A., & Skármeta, A.",
+        "year": 2011,
+        "venue": "Engineering Applications of Artificial Intelligence",
+        "url": "https://doi.org/10.1016/j.engappai.2011.06.006",
+        "cites": 36,
+        "topic": "gABM",
+        "fwci": 2.34,
+        "q": "Q1",
+        "sjr": 1.78,
+        "qcat": "Artificial Intelligence"
       }
     ],
     "Graph database": [
@@ -30506,7 +30505,18 @@
         "crank": "A*"
       }
     ],
-    "EMNLP": [],
+    "EMNLP": [
+      {
+        "title": "EMNLP versus ACL: Analyzing NLP research over time",
+        "authors": "Gollapalli, S. D., & Li, X.",
+        "year": 2015,
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "url": "https://doi.org/10.18653/v1/D15-1235",
+        "cites": 15,
+        "topic": "EMNLP",
+        "crank": "A*"
+      }
+    ],
     "ICCV": [
       {
         "title": "The Many Faces of Robustness: A Critical Analysis of Out-of-Distribution Generalization",
@@ -30569,20 +30579,7 @@
         "crank": "A*"
       }
     ],
-    "ECCV": [
-      {
-        "title": "Computer Vision – ECCV 2026: 19th European Conference, Malmö, Sweden, September 8–12, 2026, Proceedings, Part XXXVIII",
-        "authors": "Anon.",
-        "year": 2026,
-        "venue": "European Conference on Computer Vision",
-        "url": "https://doi.org/10.1007/978-3-032-37447-9",
-        "cites": 0,
-        "topic": "ECCV",
-        "q": "Q4",
-        "sjr": 0.1,
-        "qcat": "Literature and Literary Theory"
-      }
-    ],
+    "ECCV": [],
     "KDD": [
       {
         "title": "Constructing and mining web-scale knowledge graphs: KDD 2014 tutorial",
