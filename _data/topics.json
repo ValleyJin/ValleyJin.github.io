@@ -542,50 +542,50 @@
     {
       "topic": "NeurIPS",
       "query": "s2:NeurIPS",
-      "papers": []
+      "papers": [
+        {
+          "title": "Computational Complexity of Learning Neural Networks: Smoothness and Degeneracy",
+          "authors": "Daniely, A., Srebro, N., & Vardi, G.",
+          "year": 2023,
+          "venue": "Neural Information Processing Systems",
+          "url": "https://doi.org/10.52202/075280-3334",
+          "cites": 11,
+          "crank": "A*"
+        },
+        {
+          "title": "Inferring stochastic dynamics with growth from cross-sectional data",
+          "authors": "Zhang, S., Maddu, S., Qiu, X., & Chardès, V.",
+          "year": 2025,
+          "venue": "Neural Information Processing Systems",
+          "url": "https://doi.org/10.48550/arXiv.2505.13197",
+          "cites": 6,
+          "crank": "A*"
+        },
+        {
+          "title": "Information-theoretic Generalization Analysis for Expected Calibration Error",
+          "authors": "Futami, F., & Fujisawa, M.",
+          "year": 2024,
+          "venue": "Neural Information Processing Systems",
+          "url": "https://doi.org/10.48550/arXiv.2405.15709",
+          "cites": 26,
+          "crank": "A*"
+        },
+        {
+          "title": "GREAT Score: Global Robustness Evaluation of Adversarial Perturbation using Generative Models",
+          "authors": "Li, Z., Chen, P., & Ho, T.",
+          "year": 2023,
+          "venue": "Neural Information Processing Systems",
+          "url": "https://doi.org/10.48550/arXiv.2304.09875",
+          "cites": 11,
+          "crank": "A*"
+        }
+      ],
+      "count": 13698
     },
     {
       "topic": "ICML",
       "query": "s2:ICML",
-      "papers": [
-        {
-          "title": "Balancing Efficiency and Expressiveness: Subgraph GNNs with Walk-Based Centrality",
-          "authors": "Southern, J., Eitan, Y., Bar-Shalom, G., Bronstein, M., Maron, H., & Frasca, F.",
-          "year": 2025,
-          "venue": "International Conference on Machine Learning",
-          "url": "https://doi.org/10.48550/arXiv.2501.03113",
-          "cites": 10,
-          "crank": "A*"
-        },
-        {
-          "title": "High-dimensional Clustering onto Hamiltonian Cycle",
-          "authors": "Huang, T., Cheng, S., Li, S., & Zhang, Z.",
-          "year": 2023,
-          "venue": "International Conference on Machine Learning",
-          "url": "https://doi.org/10.48550/arXiv.2304.14531",
-          "cites": 12,
-          "crank": "A*"
-        },
-        {
-          "title": "High-Dimensional Tensor Regression With Oracle Properties",
-          "authors": "Wang, W., Shi, Y., & Zhao, Z.",
-          "year": 2025,
-          "venue": "International Conference on Machine Learning",
-          "url": "https://www.semanticscholar.org/paper/000e9fb2207f1e40b2195a4d376d8ff46eb54bb7",
-          "cites": 0,
-          "crank": "A*"
-        },
-        {
-          "title": "The Number of Trials Matters in Infinite-Horizon General-Utility Markov Decision Processes",
-          "authors": "Santos, P. P., Sardinha, A., & Melo, F. S.",
-          "year": 2024,
-          "venue": "International Conference on Machine Learning",
-          "url": "https://doi.org/10.48550/arXiv.2409.15128",
-          "cites": 3,
-          "crank": "A*"
-        }
-      ],
-      "count": 7323
+      "papers": []
     },
     {
       "topic": "ICLR",
@@ -684,7 +684,45 @@
     {
       "topic": "AAAI",
       "query": "s2:AAAI",
-      "papers": []
+      "papers": [
+        {
+          "title": "Designing Ambiguity Sets for Distributionally Robust Optimization Using Structural Causal Optimal Transport",
+          "authors": "Ehyaei, A., Farnadi, G., & Samadi, S.",
+          "year": 2025,
+          "venue": "AAAI Conference on Artificial Intelligence",
+          "url": "https://doi.org/10.1609/aaai.v39i16.33808",
+          "cites": 2,
+          "crank": "A*"
+        },
+        {
+          "title": "When Are Two Lists Better than One?: Benefits and Harms in Joint Decision-making",
+          "authors": "Donahue, K., Gollapudi, S., & Kollias, K.",
+          "year": 2023,
+          "venue": "AAAI Conference on Artificial Intelligence",
+          "url": "https://doi.org/10.48550/arXiv.2308.11721",
+          "cites": 10,
+          "crank": "A*"
+        },
+        {
+          "title": "Automating the Expansion of Instrument Typicals in Piping and Instrumentation Diagrams (P&IDs)",
+          "authors": "Shteriyanov, V., Dzhusupova, R., Bosch, J., & Olsson, H.",
+          "year": 2025,
+          "venue": "AAAI Conference on Artificial Intelligence",
+          "url": "https://doi.org/10.1609/aaai.v39i28.35155",
+          "cites": 6,
+          "crank": "A*"
+        },
+        {
+          "title": "Object Attribute Matters in Visual Question Answering",
+          "authors": "Li, P., Si, Q., Fu, P., Lin, Z., & Wang, Y.",
+          "year": 2023,
+          "venue": "AAAI Conference on Artificial Intelligence",
+          "url": "https://doi.org/10.48550/arXiv.2401.09442",
+          "cites": 8,
+          "crank": "A*"
+        }
+      ],
+      "count": 12340
     },
     {
       "topic": "IJCAI",
@@ -732,45 +770,7 @@
     {
       "topic": "ACL",
       "query": "s2:ACL",
-      "papers": [
-        {
-          "title": "From Information to Insight: Leveraging LLMs for Open Aspect-Based Educational Summarization",
-          "authors": "Zhong, Y., & Litman, D.",
-          "year": 2025,
-          "venue": "Annual Meeting of the Association for Computational Linguistics",
-          "url": "https://doi.org/10.18653/v1/2025.acl-long.95",
-          "cites": 3,
-          "crank": "A*"
-        },
-        {
-          "title": "QualiSpeech: A Speech Quality Assessment Dataset with Natural Language Reasoning and Descriptions",
-          "authors": "Wang, S., Yu, W., Chen, X., Tian, X., Zhang, J., Lu, L., et al.",
-          "year": 2025,
-          "venue": "Annual Meeting of the Association for Computational Linguistics",
-          "url": "https://doi.org/10.48550/arXiv.2503.20290",
-          "cites": 38,
-          "crank": "A*"
-        },
-        {
-          "title": "AlignMMBench: Evaluating Chinese Multimodal Alignment in Large Vision-Language Models",
-          "authors": "Wu, Y., Yu, W., Cheng, Y., Wang, Y., Zhang, X., Xu, J., et al.",
-          "year": 2024,
-          "venue": "Annual Meeting of the Association for Computational Linguistics",
-          "url": "https://doi.org/10.48550/arXiv.2406.09295",
-          "cites": 10,
-          "crank": "A*"
-        },
-        {
-          "title": "MedScore: Generalizable Factuality Evaluation of Open-ended Long-form Medical Answers by Domain-adapted Claim Decomposition and Verification",
-          "authors": "Huang, H., DeLucia, A., Tiyyala, V. M., & Dredze, M.",
-          "year": 2025,
-          "venue": "Annual Meeting of the Association for Computational Linguistics",
-          "url": "https://doi.org/10.18653/v1/2026.findings-acl.693",
-          "cites": 7,
-          "crank": "A*"
-        }
-      ],
-      "count": 11931
+      "papers": []
     },
     {
       "topic": "EMNLP",
@@ -861,53 +861,7 @@
     {
       "topic": "ECCV",
       "query": "s2:ECCV",
-      "papers": [
-        {
-          "title": "End-to-End Rate-Distortion Optimized 3D Gaussian Representation",
-          "authors": "Wang, H., Zhu, H., He, T., Feng, R., Deng, J., Bian, J., et al.",
-          "year": 2024,
-          "venue": "European Conference on Computer Vision",
-          "url": "https://doi.org/10.48550/arXiv.2406.01597",
-          "cites": 124,
-          "q": "Q4",
-          "sjr": 0.1,
-          "qcat": "Literature and Literary Theory"
-        },
-        {
-          "title": "High-Throughput Event-Based Feature Detection and Tracking on an Embedded CPU",
-          "authors": "Elms, E., Latif, Y., & Chin, T.",
-          "year": 2026,
-          "venue": "European Conference on Computer Vision",
-          "url": "https://doi.org/10.1007/978-3-032-36969-7_26",
-          "cites": 0,
-          "q": "Q4",
-          "sjr": 0.1,
-          "qcat": "Literature and Literary Theory"
-        },
-        {
-          "title": "Rethinking Detection Calibration: A Coordinate and Direction Perspective",
-          "authors": "Lee, J., Jung, S., Lee, J., Lee, S., & Choi, J.",
-          "year": 2026,
-          "venue": "European Conference on Computer Vision",
-          "url": "https://doi.org/10.48550/arXiv.2607.29040",
-          "cites": 0,
-          "q": "Q4",
-          "sjr": 0.1,
-          "qcat": "Literature and Literary Theory"
-        },
-        {
-          "title": "Asynchronous Large Language Model Enhanced Planner for Autonomous Driving",
-          "authors": "Chen, Y., Ding, Z., Wang, Z., Wang, Y., Zhang, L., & Liu, S.",
-          "year": 2024,
-          "venue": "European Conference on Computer Vision",
-          "url": "https://doi.org/10.48550/arXiv.2406.14556",
-          "cites": 72,
-          "q": "Q4",
-          "sjr": 0.1,
-          "qcat": "Literature and Literary Theory"
-        }
-      ],
-      "count": 4848
+      "papers": []
     },
     {
       "topic": "KDD",

@@ -30340,7 +30340,18 @@
         "qcat": "Arts and Humanities (miscellaneous)"
       }
     ],
-    "NeurIPS": [],
+    "NeurIPS": [
+      {
+        "title": "The Machine Reconnaissance Blind Chess Tournament of NeurIPS 2022",
+        "authors": "Gardner, R. W., Perrotta, G., Shah, A., Kalyanakrishnan, S., Wang, K. A., Clark, G., et al.",
+        "year": 2021,
+        "venue": "Neural Information Processing Systems",
+        "url": "https://www.semanticscholar.org/paper/0050e1c2005479bdad9ce5c21d555b05b7027914",
+        "cites": 4,
+        "topic": "NeurIPS",
+        "crank": "A*"
+      }
+    ],
     "ICML": [
       {
         "title": "Improving language models by retrieving from trillions of tokens",
@@ -30358,7 +30369,7 @@
         "year": 2017,
         "venue": "International Conference on Machine Learning",
         "url": "https://doi.org/10.48550/arXiv.1703.00443",
-        "cites": 1487,
+        "cites": 1488,
         "topic": "ICML",
         "crank": "A*"
       },
@@ -30585,7 +30596,7 @@
         "year": 2020,
         "venue": "IEEE International Conference on Computer Vision",
         "url": "https://doi.org/10.1109/ICCV48922.2021.00823",
-        "cites": 2722,
+        "cites": 2725,
         "topic": "ICCV",
         "crank": "A*"
       },
@@ -30640,20 +30651,7 @@
         "crank": "A*"
       }
     ],
-    "ECCV": [
-      {
-        "title": "Computer Vision – ECCV 2026: 19th European Conference, Malmö, Sweden, September 8–12, 2026, Proceedings, Part XXXVIII",
-        "authors": "Anon.",
-        "year": 2026,
-        "venue": "European Conference on Computer Vision",
-        "url": "https://doi.org/10.1007/978-3-032-37447-9",
-        "cites": 0,
-        "topic": "ECCV",
-        "q": "Q4",
-        "sjr": 0.1,
-        "qcat": "Literature and Literary Theory"
-      }
-    ],
+    "ECCV": [],
     "KDD": [
       {
         "title": "Constructing and mining web-scale knowledge graphs: KDD 2014 tutorial",

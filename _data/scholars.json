@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-05",
   "source": "Google Scholar",
   "scholars": [
     {
@@ -12,7 +12,7 @@
           "year": "2011",
           "venue": "Proceedings of the National Academy of Sciences 108 (1), 18-23, 2011",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:17ZO-CJnx_8C",
-          "cites": 316,
+          "cites": 317,
           "q": "Q1",
           "sjr": 3.28,
           "qcat": "Multidisciplinary"
@@ -111,7 +111,7 @@
           "year": "2016",
           "venue": "Strategic Management Journal 37 (8), 1632-1648, 2016",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:G1UMdFYMoxkC",
-          "cites": 65,
+          "cites": 64,
           "q": "Q1",
           "sjr": 10.15,
           "qcat": "Business and International Management"
@@ -250,7 +250,7 @@
           "year": "2024",
           "venue": "Engineering Applications of Artificial Intelligence 135, 108857, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:RJNGbXJAtMsC",
-          "cites": 31,
+          "cites": 32,
           "q": "Q1",
           "sjr": 1.78,
           "qcat": "Artificial Intelligence"
@@ -393,17 +393,6 @@
           "nr": "na"
         },
         {
-          "title": "Why do some firms stop exporting?",
-          "authors": "J Jeong, JS Yang",
-          "year": "2023",
-          "venue": "International Business Review 32, 102141, 2023",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:GHsHDPAyICYC",
-          "cites": 15,
-          "q": "Q1",
-          "sjr": 2.14,
-          "qcat": "Business and International Management"
-        },
-        {
           "title": "The Dynamics of the Global Arms Trade Network: States’ Stability and Instability",
           "authors": "Y Jang, JS Yang",
           "year": "2023",
@@ -413,6 +402,17 @@
           "q": "Q1",
           "sjr": 0.6,
           "qcat": "Social Sciences (miscellaneous)"
+        },
+        {
+          "title": "Why do some firms stop exporting?",
+          "authors": "J Jeong, JS Yang",
+          "year": "2023",
+          "venue": "International Business Review 32, 102141, 2023",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:GHsHDPAyICYC",
+          "cites": 14,
+          "q": "Q1",
+          "sjr": 2.14,
+          "qcat": "Business and International Management"
         },
         {
           "title": "Strategic R&D budget allocation to achieve national energy policy targets: the case of Korea",
@@ -578,6 +578,17 @@
           "qcat": "Anthropology"
         },
         {
+          "title": "The influence of digital strategy on digital transformation of small and medium-sized enterprises in Korea",
+          "authors": "J Sim, H Seo, JS Yang",
+          "year": "2025",
+          "venue": "Industrial Management & Data Systems, 2025",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:1wZ_wKGpLuwC",
+          "cites": 8,
+          "q": "Q1",
+          "sjr": 1.26,
+          "qcat": "Computer Science Applications"
+        },
+        {
           "title": "Two kinds of gravitational forces in transport: An analysis using the gravity model",
           "authors": "C Lee, H Woo, JS Yang",
           "year": "2023",
@@ -609,17 +620,6 @@
           "q": "Q2",
           "sjr": 0.42,
           "qcat": "Physics and Astronomy (miscellaneous)"
-        },
-        {
-          "title": "The influence of digital strategy on digital transformation of small and medium-sized enterprises in Korea",
-          "authors": "J Sim, H Seo, JS Yang",
-          "year": "2025",
-          "venue": "Industrial Management & Data Systems, 2025",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:1wZ_wKGpLuwC",
-          "cites": 7,
-          "q": "Q1",
-          "sjr": 1.26,
-          "qcat": "Computer Science Applications"
         },
         {
           "title": "The portfolio eﬀect in the power sector of economies prioritizing renewable energy",
@@ -1330,7 +1330,7 @@
           "year": "2025",
           "venue": "Industrial Management & Data Systems, 2025",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=gM0qYNUAAAAJ:1wZ_wKGpLuwC",
-          "cites": 7,
+          "cites": 8,
           "q": "Q1",
           "sjr": 1.26,
           "qcat": "Computer Science Applications"
@@ -1341,7 +1341,7 @@
           "year": "2024",
           "venue": "Engineering Applications of Artificial Intelligence 135, 108857, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=gM0qYNUAAAAJ:RJNGbXJAtMsC",
-          "cites": 31,
+          "cites": 32,
           "q": "Q1",
           "sjr": 1.78,
           "qcat": "Artificial Intelligence"
@@ -1471,7 +1471,7 @@
           "year": "2023",
           "venue": "International Business Review 32, 102141, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=gM0qYNUAAAAJ:GHsHDPAyICYC",
-          "cites": 15,
+          "cites": 14,
           "q": "Q1",
           "sjr": 2.14,
           "qcat": "Business and International Management"
