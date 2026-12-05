@@ -1,7 +1,123 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-05",
   "source": "Google Scholar alerts (email)",
   "items": [
+    {
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "url": "https://arxiv.org/pdf/2611.35062",
+      "authors": "Z Team, Z Zhang, X Kong, S Yang, L Huang, M Li… - arXiv preprint arXiv …, 2026",
+      "snippet": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-05",
+      "nr": "na"
+    },
+    {
+      "title": "From the fluency fallacy to the micro-to-macro validity gap: opportunities and pitfalls of LLMs in social simulation",
+      "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1988865/pdf",
+      "authors": "P Taillandier, JD Zucker, A Grignard, B Gaudou… - Frontiers in Artificial …, 2026",
+      "snippet": "The integration of Large Language Models (LLMs) into social simulation has generated considerable enthusiasm, but also raises substantial methodological and epistemological challenges. This critical review examines the use of LLMs as cognitive or decision-making components of simulated agents from a computational social science perspective. Rather than treating the psychological evaluation of LLMs as separate from simulation mechanics, we argue that their behavioral and …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-05",
+      "q": "Q1",
+      "sjr": 1.01,
+      "qcat": "Artificial Intelligence"
+    },
+    {
+      "title": "Why Policy Prompts Are Not Enough: Learning Decision Playbooks for Fair and Auditable LLM Governance",
+      "url": "https://arxiv.org/pdf/2611.36355",
+      "authors": "S Badhe, P Tiwari - arXiv preprint arXiv:2611.36355, 2026",
+      "snippet": "Large language models (LLMs) are widely used to enforce written policies in content moderation, legal compliance, and safety governance. In practice, practitioners place the official policy document directly into the model's Policy Prompt and run a frozen Evaluation Model as a zero-shot classifier. However, high-level policy text leaves real-world edge cases, dialect nuances, and statutory exceptions underspecified, leading to low accuracy and high false-positive rates on protected subgroups and …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-05",
+      "nr": "na"
+    },
+    {
+      "title": "从微观对齐到宏观涌现: 基于大语言模型的智能体信任博弈",
+      "url": "https://www.society.shu.edu.cn/CN/Y2026/V46/I5/141",
+      "authors": "郑彦， 洪岩璧 - 社会杂志, 2026",
+      "snippet": "大语言模型(LLM) 的发展为基于智能体的建模(ABM) 提供了新契机. 本研究基于科尔曼“宏观—微观—宏观” 逻辑链, 以直播带货中的信任博弈为例, 探讨LLM-ABM 的适用性和边界. 研究发现, 首先, 在微观对齐方面, LLM 智能体在特定提示与设定下能呈现相对稳定的决策机制, 但其结果存在跨模型间差异, 且与真实的人类输出存在偏差, 因而直接使用LLM 在方法上存在风险. 其次, 经验校准可使LLM 生成更加符合社会规律的微观机制, 经验数据的微调对LLM 的信度至关重要. 第三, LLM-ABM 与传统ABM …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-05",
+      "nr": "na"
+    },
+    {
+      "title": "Research methods on persuasive technology in human–AI communication",
+      "url": "https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.4324/9781003540335-16&type=chapterpdf",
+      "authors": "CY Song - Persuasive Technology in the Age of Human-AI …",
+      "snippet": "This chapter provides a comprehensive methodological framework for studying persuasive technology in human-AI communication. As artificial intelligence increasingly mediates social interaction, understanding how it shapes attitudes, behaviors, and decision-making requires research approaches that are both rigorous and methodologically diverse—since the choice of method itself shapes what can be known about AI-mediated persuasion. The chapter systematically reviews eight …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-05",
+      "nr": "na"
+    },
+    {
+      "title": "AI Automates Workflows",
+      "url": "https://link.springer.com/chapter/10.1007/979-8-8688-3302-1_6",
+      "authors": "P Parra Pennefather - The Human-in-the-Loop Playbook: Strategies to …, 2026",
+      "snippet": "This desire for entirely automated systems is nothing new. Humans have wanted to automate different tasks for a long time. One difference is that previous attempts at automation were grounded in a human problem to solve. Hyperbole about agentic systems expose the opposite process where a technology is applied to a task or sequence of tasks with agentic AI, without even understanding if it solves a problem. Worse, for those workflows not even requiring automation, along comes a technology …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-05",
+      "nr": "na"
+    },
+    {
+      "title": "Analysing cognitive and social presences in a 3D immersive learning environment: An intelligent multimodal learning analytics approach",
+      "url": "https://bera-journals.onlinelibrary.wiley.com/doi/abs/10.1111/bjet.70102",
+      "authors": "Y Que, L Tao, M Cukurova, Y Song - British Journal of Educational Technology, 2026",
+      "snippet": "Abstract Community of Inquiry (CoI) framework has been widely used to examine cognitive and social presences in online and collaborative learning, yet its manual coding and interpretation remain labour‐intensive, subjective and difficult to scale, particularly across multimodal environments. Recent advances in Generative AI (GenAI) provide new possibilities for automating and scaling the analytics of complex constructs. This study investigates how a GenAI‐powered intelligent multimodal …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-05",
+      "q": "Q1",
+      "sjr": 3.83,
+      "qcat": "Education"
+    },
+    {
+      "title": "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
+      "url": "https://arxiv.org/pdf/2611.37495",
+      "authors": "J Huo, J Pang, K Liao, R Jin, C Wang, Y Wang, X Shi… - arXiv preprint arXiv …, 2026",
+      "snippet": "We present CytoCoScientist, an autonomous biological research system built for long-horizon scientific exploration that realizes within-task recursive self-improvement (RSI) under fixed model parameters across bioinformatics algorithm development and open-ended bioinformatics inquiry. During a multi-stage investigation, retrieved literature and empirical outcomes continually reshape how hypotheses, computational methods, and analytical workflows are judged and …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-05",
+      "nr": "na"
+    },
+    {
+      "title": "Protocolized trust: Rethinking the foundations of trust in the agentic digital society",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/21515581.2026.2764133",
+      "authors": "H Rong, BA Hu - Journal of Trust Research, 2026",
+      "snippet": "This article develops a conceptual framework for understanding how trust is being reorganised in the emerging 'agentic web', a term we use heuristically for environments in which AI systems act on behalf of users and institutions. Rather than treating trust as an attitude toward technology, the article theorises 'protocolized trust', trust embedded in the rules, standards, cryptographic assurances, and infrastructural arrangements that coordinate interactions among both humans and …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-05",
+      "q": "Q1",
+      "sjr": 1.07,
+      "qcat": "Business, Management and Accounting (miscellaneous)"
+    },
+    {
+      "title": "Auditable Machine: AI Auditing for Pre-teens",
+      "url": "https://arxiv.org/pdf/2611.36017",
+      "authors": "L Morales-Navarro, L Connelly, YB Kafai, MG Petersen… - arXiv preprint arXiv …, 2026",
+      "snippet": "Over the past five years, several efforts have been made to engage young people in AI auditing learning activities. These efforts show that auditing can support teenage learners to systematically evaluate AI systems they engage with in their everyday lives. However, making auditing age appropriate for pre-teens remains a challenge. In addition, school restrictions, privacy issues, and the non-deterministic nature of generative models and their rapid development make it difficult to implement such …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-05",
+      "nr": "na"
+    },
+    {
+      "title": "Using Language Models to Predict Group Experiment Results",
+      "url": "https://arxiv.org/pdf/2611.36776",
+      "authors": "Y Zhu, J Hu, Y Lin, Z Tu, X Pang - arXiv preprint arXiv:2611.36776, 2026",
+      "snippet": "Can large language models (LLMs) predict how human groups respond to experimental treatments? We compare how people and simulated participants respond to the same treatments in Kertzer et al.(2022)'s foreign-policy experiments …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-05",
+      "nr": "na"
+    },
     {
       "title": "The White Coat Effect: Specialist Personas Drive Harmful Diagnostic Drift More Than Patient Personas in Clinical LLMs",
       "url": "https://www.worldscientific.com/doi/pdf/10.1142/9789819843022_0002",
@@ -309,134 +425,6 @@
       "scholar": "Joon Sung Park",
       "date": "2026-11-30",
       "nr": "na"
-    },
-    {
-      "title": "Mapping global 10 m annual land-cover dynamics from 2017 to 2024 using AlphaEarth foundation embeddings",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0924271626005861",
-      "authors": "X Zhang, L Liu, T Zhao - ISPRS Journal of Photogrammetry and Remote …, 2027",
-      "snippet": "Annual global land-cover monitoring is fundamental for understanding long-term Earth surface dynamics and supporting studies of global environmental change. However, existing land-cover monitoring approaches primarily rely on dense time-series observation modeling, limiting both computational efficiency and temporal consistency. To address these limitations, this study proposes an AlphaEarth Foundation (AEF)-driven framework for annual global 10 m land-cover monitoring …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-30",
-      "q": "Q1",
-      "sjr": 3.69,
-      "qcat": "Atomic and Molecular Physics, and Optics"
-    },
-    {
-      "title": "Constrained Exploration in Generative AI Services: An Output-Only Audit with Finite-Sample Guarantees",
-      "url": "https://www.mdpi.com/1999-5903/18/12/651/pdf",
-      "authors": "V Matanski, N Kyurkchiev, T Zaevski, A Iliev - Future Internet, 2026",
-      "snippet": "Generative-model evaluations score quality or diversity but rarely decide whether a delivered configuration produces several admissible alternatives, which we call constrained exploration. We propose an output-only audit that, with an evaluator, a partition of outputs and thresholds fixed in advance, confirms constrained exploration, certifies a failure or reports indeterminacy. Its error guarantees hold per configuration for independent draws from a fixed distribution and concern the …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-30",
-      "q": "Q1",
-      "sjr": 0.84,
-      "qcat": "Computer Networks and Communications"
-    },
-    {
-      "title": "Compensatory online aggressive behavior is associated with psychological distress through emotional venting and negative affect duration, moderated by empathy",
-      "url": "https://www.nature.com/articles/s41598-026-79722-5_reference.pdf",
-      "authors": "M Li - Scientific Reports, 2026",
-      "snippet": "Social media surrounding competitive sports events provides a highly emotional context in which aggressive expression may coexist with psychological distress. This cross-sectional study examined the association between compensatory online aggressive behavior (COAB) and psychological distress (PD), focusing on perceived emotional venting (PEV), negative affect duration (NAD), and empathy (EP). Data from 442 adult social media users were analyzed using structural equation modeling …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-30",
-      "q": "Q1",
-      "sjr": 0.89,
-      "qcat": "Multidisciplinary"
-    },
-    {
-      "title": "Laboratory and Field Investigation of Amines in Automotive Brake Wear Particles",
-      "url": "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c10593/5476812",
-      "authors": "B Rojas, AE Thomas, ME Cooke, LM Wingen… - Environmental Science & …",
-      "snippet": "Nonexhaust vehicle emissions (brake wear, tire wear, and road dust) now dominate particulate matter (PM) sources in urban environments as tailpipe emissions continue to decline. Among these, brake wear particles (BWPs) remain under-characterized, particularly their organic composition. This study investigates the formation and atmospheric relevance of amines released during the thermal degradation of phenolic resin, the primary binder in brake pads. Controlled brake …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-11-30",
-      "q": "Q1",
-      "sjr": 3.78,
-      "qcat": "Chemistry (miscellaneous)"
-    },
-    {
-      "title": "Development and Validation of a Machine Learning Model for Predicting Mortality at 1 Year in Patients with Ischemic Stroke",
-      "url": "https://kumel.medlib.dsmc.or.kr/bitstream/2015.oak/46984/2/THESIS-2026-009.pdf",
-      "authors": "구혜현 - 2026",
-      "snippet": "The first year after acute ischemic stroke (AIS) carries a particularly high risk of death, yet precise tools for individualized risk stratification remain limited. This study developed and validated a machine learning model for predicting mortality at 1 year using prospectively collected registry data from 3,213 adults at a single-center, deterministically linked to national death records. Routinely available admission variables were harmonized through a unified preprocessing pipeline. Six algorithms …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-11-30",
-      "nr": "na"
-    },
-    {
-      "title": "ConGO: Consistency-guided Optimization for Parallel Decoding in Discrete Diffusion",
-      "url": "https://openreview.net/pdf?id=Im7njAuE6T",
-      "authors": "J Trisovic, M Hersche, N Menet, A Rahimi",
-      "snippet": "Discrete diffusion is an emerging paradigm for generative AI, in which a sequence of tokens is generated through iterative updates using a learned denoising model. While the standard formulation randomly selects token positions to update in each denoising iteration, common heuristics select the positions with highest marginal confidence or minimum inter-token dependency to increase generation quality. These approaches, however, strictly isolate the position selection from the content …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-11-29",
-      "nr": "na"
-    },
-    {
-      "title": "Beyond Conventional Solar Evaporation: Dual Thermoelectric–Hydrovoltaic Synergy Enables Continuous Day–Night Water–Electricity Cogeneration",
-      "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.79817",
-      "authors": "S Feng, L Kong, Y Wang, W Xia, K Chen - Advanced Functional Materials, 2026",
-      "snippet": "Solar‐driven interfacial evaporation provides an attractive route for sustainable desalination, yet the thermal gradients and water‐transport processes inherently generated during evaporation remain largely underutilized for energy harvesting. Here, we develop a polyaniline‐engineered anisotropic coconut‐fibre evaporator (PCFE) that extends conventional solar evaporation toward continuous water–energy conversion. The anisotropic fibrous framework provides directional pathways …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-11-29",
-      "q": "Q1",
-      "sjr": 5.02,
-      "qcat": "Biomaterials"
-    },
-    {
-      "title": "What to Counter: Fine-Grained Source-Side Structure for Chinese Counterspeech Generation",
-      "url": "https://www.mdpi.com/2079-9292/15/23/5495/pdf",
-      "authors": "Y Jin, Q Wang, C Lin, X Zhang, G Song - Electronics, 2026",
-      "snippet": "Existing counterspeech generation methods primarily emphasize response-side strategies and intermediate reasoning, while the potential of fine-grained structural information in hateful source texts remains insufficiently explored. This study investigates how Target–Argument–Targeted Group (T/A/G) representations can improve Chinese counterspeech generation. Using 4415 hateful and toxic instances derived from STATE ToxiCN, we systematically compare text-only generation with …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-11-29",
-      "q": "Q4",
-      "sjr": 0.14,
-      "qcat": "Electrical and Electronic Engineering"
-    },
-    {
-      "title": "Octahedral Co3+ Spin‐State Regulation in W‐Doped Co3O4 for Accelerated Sulfur Redox Kinetics",
-      "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adma.75624",
-      "authors": "C Huang, T Zhang, Y Yu, J Yu, J Arbiol, S Jiao, A Cabot… - Advanced Materials, 2026",
-      "snippet": "Lithium–sulfur batteries (LSBs) are promising high‐energy storage systems, but their practical application remains limited by the low electronic conductivity of sulfur, sluggish Li–S redox kinetics, and the lithium polysulfide (LiPS) shuttle effect. These challenges require the rational design of cathode catalysts with well‐regulated electronic structures and active sites. Herein, Cu2+ and Al3+ substitution in Co3O4 was first used to identify the catalytic roles of Co sites with different coordination …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-11-29",
-      "q": "Q1",
-      "sjr": 8.27,
-      "qcat": "Materials Science (miscellaneous)"
-    },
-    {
-      "title": "Influence of magnetite–zeolite catalyst loading on the performance of microbial electrosynthesis-assisted anaerobic digestion with different substrate concentrations",
-      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7361641",
-      "authors": "M Lee, S Park, B Min - Biochemical Engineering Journal, 2026",
-      "snippet": "Microbial electrosynthesis (MES) has emerged as a promising next-generation technology for biogas upgrading, offering significant potential to improve energy self-sufficiency and reduce greenhouse gas emissions in wastewater treatment plant. This study investigated the combined effects of glucose concentration (1 and 4 g/L) and magnetite–zeolite (MZ) catalyst loading (0–2.0 mg/cm 2) on methane production in MES-integrated AD systems. Methane production was enhanced under both …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-11-29",
-      "q": "Q2",
-      "sjr": 0.75,
-      "qcat": "Bioengineering"
-    },
-    {
-      "title": "Can large language models predict public acceptance of emerging transport technologies? Evidence from autonomous vehicles and eVTOLs",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005173",
-      "authors": "J Huang, L Huang, A Pervez, T Zhang - Transportation Research Part A: Policy and …, 2027",
-      "snippet": "Early assessment of public acceptance can inform the development of emerging transport technologies, but labeled survey data are often limited at this stage. This study examined whether large language models (LLMs) can predict individual acceptance with few or no labeled examples and how their predictions respond to changes in perceptual constructs. Five LLMs were evaluated using questionnaire datasets on autonomous vehicles (AVs) and electric vertical takeoff and landing …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-29",
-      "q": "Q1",
-      "sjr": 1.84,
-      "qcat": "Aerospace Engineering"
     }
   ]
 }
