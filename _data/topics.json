@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "field": "Computer Science · AI & databases",
   "topics": [
     {
@@ -55,7 +55,7 @@
           "qcat": "Applied Mathematics"
         }
       ],
-      "count": 14582
+      "count": 14574
     },
     {
       "topic": "gABM",
@@ -111,7 +111,7 @@
           "qcat": "Computational Mathematics"
         }
       ],
-      "count": 76638
+      "count": 76617
     },
     {
       "topic": "Graph database",
@@ -162,7 +162,7 @@
           "nr": "na"
         }
       ],
-      "count": 160588
+      "count": 160482
     },
     {
       "topic": "Memory in Agentic AI",
@@ -206,7 +206,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 98783
+      "count": 98728
     },
     {
       "topic": "LLM inference serving",
@@ -314,7 +314,7 @@
           "nr": "na"
         }
       ],
-      "count": 851
+      "count": 849
     },
     {
       "topic": "Zero-knowledge proofs (ZKP)",
@@ -370,7 +370,7 @@
           "qcat": "Information Systems"
         }
       ],
-      "count": 73298
+      "count": 73251
     },
     {
       "topic": "Graph neural networks (GNN)",
@@ -429,7 +429,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 263716
+      "count": 263550
     },
     {
       "topic": "Ontology",
@@ -478,7 +478,7 @@
           "nr": "na"
         }
       ],
-      "count": 34532
+      "count": 34510
     },
     {
       "topic": "AI governance",
@@ -537,7 +537,7 @@
           "qcat": "Communication"
         }
       ],
-      "count": 144595
+      "count": 144560
     },
     {
       "topic": "NeurIPS",
