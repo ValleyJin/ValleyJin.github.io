@@ -1,7 +1,207 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-07",
   "source": "Google Scholar alerts (email)",
   "items": [
+    {
+      "title": "Artificial intelligence and the future of public opinion research",
+      "url": "https://www.nature.com/articles/s41586-026-11396-5",
+      "authors": "DS Hillygus, DM Rothschild, JD Clinton, S Barari… - Nature, 2026",
+      "snippet": "Artificial intelligence (AI) is rapidly transforming survey research, the primary means of measuring public opinion. Although survey research has continually adapted to technological change, generative AI represents an unusually rapid shift that touches every stage of the survey process. Its capacity to generate human-like language has prompted fears that surveys are on the verge of extinction, especially if AI-generated synthetic respondents replace human ones. These concerns reflect genuine risks but …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-06",
+      "q": "Q1",
+      "sjr": 19.71,
+      "qcat": "Multidisciplinary"
+    },
+    {
+      "title": "Synthetic Participants for Real Interventions: The Limits of Augmenting Behavioral RCTs with Fine-Tuned LLMs",
+      "url": "https://arxiv.org/pdf/2611.38608",
+      "authors": "T Batistoni, M Beretta, R Low, A Niccoli, R Duch - arXiv preprint arXiv:2611.38608, 2026",
+      "snippet": "Large language models could help experimentalists anticipate how participants will respond to an intervention before a trial is run, and sharpen the trial's estimates afterward. We evaluate both uses on two field experiments that promoted COVID-19 vaccination, one in rural Ghana and one in Sweden. We simulate each trial's participants with GPT-4o and with four open-weight models, which we use as released and after fine-tuning on (i) a corpus of related trials and surveys,(ii) a pilot …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-06",
+      "nr": "na"
+    },
+    {
+      "title": "What Is a Simulated Respondent Worth? Stretching Survey Budgets with Language Models",
+      "url": "https://arxiv.org/pdf/2611.38214",
+      "authors": "G Bang, D Kim, J Seo, M Min - arXiv preprint arXiv:2611.38214, 2026",
+      "snippet": "High-quality surveys are expensive, and language models are increasingly used as simulators to stretch fieldwork budgets. To determine where they save interviews, we measure any simulator in units of real respondents: a simulator is worth $ r $ respondents if its predictions match the average accuracy of $ r $ random people. Under optimal weighting, pooling $ n $ independent real respondents with a simulator worth $ r $ yields an estimate worth $ n+ r $. Across 961 questions from …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-06",
+      "nr": "na"
+    },
+    {
+      "title": "Decision System Engineering: Managing Bias and Noise",
+      "url": "https://arxiv.org/pdf/2611.40004",
+      "authors": "M Arbuzov - arXiv preprint arXiv:2611.40004, 2026",
+      "snippet": "When a journal, funding agency, or employer makes a poor choice, blaming the judges leaves open whether their replacements would make the same mistake. Decision System Engineering models the procedure those judges inherit. Each score reflects the quality of what is being judged, lasting preferences that judges may share, and chance variation from one judgment to the next. A decision circuit links any number of stages by specifying who judges at each one, how their scores are …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-06",
+      "nr": "na"
+    },
+    {
+      "title": "Toward Foundation Models for Quantum Dynamics with Provable Generalization",
+      "url": "https://arxiv.org/pdf/2611.41625",
+      "authors": "G Duan, C Mo, D Luo - arXiv preprint arXiv:2611.41625, 2026",
+      "snippet": "Understanding quantum many-body dynamics is central to uncovering nonequilibrium phenomena and advancing quantum simulation. However, efficiently characterizing observable evolution across initial states, Hamiltonian parameters, and evolution times remains a major challenge. Here, we develop a foundation model built on physical principles that learns observable dynamics from noisy measurements without requiring knowledge of the microscopic form of the …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-06",
+      "nr": "na"
+    },
+    {
+      "title": "Image Diffusion Models Are Training-Free Pixel Art Generators If Constrained",
+      "url": "https://arxiv.org/pdf/2611.40102",
+      "authors": "A de Senneville, A de Senneville - arXiv preprint arXiv:2611.40102, 2026",
+      "snippet": "Pixel art uses a coarse grid and a limited color palette to depict recognizable objects with very few pixels. It remains widely used in video games, digital icons, embroidery, and bead mosaics. General-purpose diffusion models are, on the surface, good pixel art generators. They can reproduce pixel art conventions such as crisp outlines, simplified shading, and dithering. Also, unlike specialized models trained on narrow pixel art datasets, they can follow a wide range of prompt instructions. However …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-06",
+      "nr": "na"
+    },
+    {
+      "title": "Community-Centered AI is Feasible and Beneficial for Impacted Communities",
+      "url": "https://openreview.net/pdf?id=tkc8ELIzzV",
+      "authors": "TS Kuo, QZ Chen, AX Zhang, K Holstein, H Zhu - The Fortieth Annual Conference on Neural …",
+      "snippet": "AI systems are increasingly used in community contexts, yet they often fail to align with the communities they impact. To address this misalignment, we advocate for community-centered AI—an AI development paradigm that shifts away from simply pursuing general-purpose AI and instead focuses on co-developing tailored AI systems with the specific communities they impact. This position paper argues that community-centered AI is both feasible and beneficial for impacted communities. To …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-06",
+      "nr": "na"
+    },
+    {
+      "title": "Steering While It Speaks: Four Weeks of Changing a Spoken Briefing as I Heard It",
+      "url": "https://arxiv.org/pdf/2611.40253",
+      "authors": "HO Olmos - arXiv preprint arXiv:2611.40253, 2026",
+      "snippet": "This paper reports a preregistered four-week single-case (ABAB) study conducted by Alicia's builder and sole author, from October 18 to November 14, 2026. The study tested three controls on Alicia's spoken morning briefing. Higher and Lower changed the rest from the next sentence, and Again replayed the current one. In\" during\" weeks the controls were available while the briefing played, and in\" after\" weeks only at the end. Every command during playback produced the requested version, 5 of 5 …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-06",
+      "nr": "na"
+    },
+    {
+      "title": "A self-supervised foundation model for robust and generalizable representation learning in STED microscopy",
+      "url": "https://www.nature.com/articles/s41592-026-03358-6",
+      "authors": "B Anthony, B Frédéric, C Julia, T Kamylle… - Nature Methods, 2026",
+      "snippet": "Foundation models (FM) have dramatically increased the potential and power of deep learning algorithms through general capacities over a variety of tasks; however, their application in specialized fields like biomedical imaging and fluorescence microscopy remains difficult due to distribution shifts, dataset size and annotation scarcity. To overcome these challenges, we introduce STED-FM, a foundation model tailored for super-resolution stimulated emission depletion (STED) microscopy …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-06",
+      "q": "Q1",
+      "sjr": 15.62,
+      "qcat": "Biochemistry"
+    },
+    {
+      "title": "Improving Cross-Dataset UAV Wildfire Detection with Vision Foundation Models",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-45367-9_50",
+      "authors": "C Rocha, I Amorim, E Maia, I Praça - … Conference on Intelligent Data Engineering and …, 2026",
+      "snippet": "Accurate wildfire detection from unmanned aerial vehicles (UAVs) is essential for enabling early warning, rapid situational awareness, and timely emergency response. While recent deep learning approaches have demonstrated strong performance on benchmark datasets, real-world deployment remains challenging due to variations in environmental conditions, imaging perspectives, and sensor characteristics. In addition, their ability to generalize across independently collected …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-06",
+      "nr": "na"
+    },
+    {
+      "title": "Advised-RRT*: Autonomous Mobile Robot Trajectory Planning Through an Advised Sampling-Based Model",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11820836/",
+      "authors": "T Lei, P Chintam, C Luo, SX Yang, GE Jan - IEEE Transactions on Automation …, 2026",
+      "snippet": "Trajectory planning for autonomous mobile robots is a necessary aspect of intelligent automation, enabling autonomous systems to navigate safely and efficiently in dynamic environments. An autonomous trajectory planning model must account for real-time obstacles, uncertainty, and computational efficiency while generating collision-free, effective and optimal paths. Traditional sampling-based approaches, Rapidly-exploring Random Tree (RRT), while widely used, often suffer from …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-06",
+      "q": "Q1",
+      "sjr": 2.12,
+      "qcat": "Control and Systems Engineering"
+    },
+    {
+      "title": "Carbon Upcycling for Protein Production via Integrated Microbial Electrosynthesis and Yeast Fermentation",
+      "url": "https://pubs.acs.org/ascecg/article-abstract/doi/10.1021/acssuschemeng.6c07477/5478973",
+      "authors": "CH Lee, DS Kong, E Kim, M Kim, HJ Son, SR Kim… - ACS Sustainable Chemistry …, 2026",
+      "snippet": "Conventional agriculture-based protein production is a major contributor to CO2 emissions, and it faces limitations in meeting future global protein demand. Single-cell protein (SCP) derived from microbial biomass is a promising resource that reduces the heavy dependence on arable land and fossil-based resources. Microbial electrosynthesis (MES) can convert CO2 to acetate using electrical energy and cell biomass that contains a high protein content. A carbon upcycling power-to-protein …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-06",
+      "q": "Q1",
+      "sjr": 1.41,
+      "qcat": "Chemical Engineering (miscellaneous)"
+    },
+    {
+      "title": "Closed-Loop Route Selection and Braking-Distance Safety Filtering for Distributed Formation Tracking",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11816546/",
+      "authors": "ZK Wang, WJ Liu, TF Ding, MF Ge, ZW Liu - IEEE Transactions on Intelligent Vehicles, 2026",
+      "snippet": "This paper studies distributed formation tracking with bounded control inputs in environments where the obstacle configuration may change after offline planning. A certified route graph and smooth quintic B´ ezier segments are first con structed, and Q-learning assigns a fixed value to each admissible state–action pair. During execution, the leader selects reference segments from this graph, while the followers estimate the leader reference and track their prescribed formation positions. Each …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-06",
+      "q": "Q1",
+      "sjr": 2.87,
+      "qcat": "Artificial Intelligence"
+    },
+    {
+      "title": "Digital learning, empowerment, and SMEs performance in Iraq",
+      "url": "https://internext.espm.br/internext/article/view/900",
+      "authors": "MN Zaidan, A Massoudi, AMQ Agha - Internext, 2026",
+      "snippet": "Objetivo: Este estudo investiga o impacto dos programas de aprendizagem digital e aprendizagem ao longo da vida sobre os funcionários eo desempenho organizacional em micro, pequenas e médias empresas (PME) no Iraque. Especificamente, analisa o papel mediador do empoderamento dos funcionários e das práticas de gestão do conhecimento na relação entre iniciativas de aprendizagem digital e os resultados de desempenho. Método: Foi utilizada uma …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-06",
+      "nr": "na"
+    },
+    {
+      "title": "RIVET: Regex-to-Indexable Keys via Neural Translation for Interactive LIMIT-k Retrieval",
+      "url": "https://openreview.net/pdf?id=SU1cZgGHjB",
+      "authors": "D Wang, Y Li, Z Yu, Z Zeng, Z Jiang, Y Zhang, K Zhang… - The Fortieth Annual Conference …",
+      "snippet": "Interactive regex search over large text columns needs exact matches under low latency, but indexes help only when a pattern exposes selective fragments. For LIMIT-k queries, the immediate bottleneck is choosing a few indexable keys that reach match-rich candidate buckets before regex verification. RIVET casts this step as constrained regex-to-key generation: a column-specific translator emits short keys, an existing index retrieves candidates, and the native regex engine verifies every …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-06",
+      "nr": "na"
+    },
+    {
+      "title": "dk okuma Kortizol: Sağlıklı yaşamda en yanlış anlaşılan hormon Herkes kortizolden bahsediyor. Ama nasıl doğru ölçüleceğini çok az kişi biliyor. Sabah yapılan tek bir …",
+      "url": "https://anivahealth.com/tr/blog/cortisol-hormone-wellness",
+      "authors": "R Jakobson",
+      "snippet": "Kortizol, sağlıklı yaşam kültüründeki en ünlü hormon olabilir. Muhtemelen en yanlış anlaşılanı da. Herhangi bir sağlık akışında gezindiğinde kortizolün seni şişmanlattığı, uykunu mahvettiği, bağırsaklarını bozduğu ve yaşlanmayı hızlandırdığı yönünde iddialarla karşılaşırsın. Sunulan çözümler ashwagandha gıda takviyelerinden TikTok'taki kortizol yüzü rutinlerine ve pahalı adrenal yorgunluk protokollerine kadar uzanıyor.Bunun bir kısmı ana hatlarıyla doğru. Bir kısmı saçmalık. Ve neredeyse …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-06",
+      "nr": "na"
+    },
+    {
+      "title": "TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models",
+      "url": "https://arxiv.org/pdf/2611.41328",
+      "authors": "AH Artiles, A Sinha, M Weiss, A Goyal, N Rahaman - arXiv preprint arXiv:2611.41328, 2026",
+      "snippet": "AI agents act in the real world, where decisions require balancing long-term planning against short-term execution, reasoning under uncertainty, and adapting to a changing environment and other agents. Competitive games offer a non-saturating …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-06",
+      "nr": "na"
+    },
+    {
+      "title": "Robust LLM-based User Simulation With Trained Latent-State Dynamics",
+      "url": "https://arxiv.org/pdf/2612.02238",
+      "authors": "M Mladenov, J Jeong, H Pham, A Subbiah, C Boutilier - arXiv preprint arXiv …, 2026",
+      "snippet": "User simulators for training and evaluating LLM-based conversational agents must perform well off-policy (ie, when facing novel agents). Recent work has argued that explicitly modeling user latent state can improve simulator fidelity and off-policy …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-06",
+      "nr": "na"
+    },
+    {
+      "title": "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems",
+      "url": "https://arxiv.org/pdf/2611.12856",
+      "authors": "Z Jiang, F Niu, B Peng, H Qian, W Li, D Hong, M Gao… - arXiv preprint arXiv …, 2026",
+      "snippet": "Large language model agents are increasingly deployed as multi-agent systems rather than as a standalone model operating within a single context. Recent agent harnesses allow the model to instantiate worker agents and to author the executable …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-06",
+      "nr": "na"
+    },
     {
       "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
       "url": "https://arxiv.org/pdf/2611.35062",
@@ -220,210 +420,6 @@
       "kind": "Citation",
       "scholar": "Joon Sung Park",
       "date": "2026-12-03",
-      "nr": "na"
-    },
-    {
-      "title": "Self-Evolving LLM Framework for Drift-Adaptive Feature Learning with Theoretical Guarantees in Data Streams",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0957417426039837",
-      "authors": "N Hussain, A Hussain, MZ Iqbal, M Khan - Expert Systems with Applications, 2026",
-      "snippet": "In most real-world applications, data arrives as high-velocity data streams and therefore exhibits concept drift. To address the concept drift problem in data streams, feature learning has been widely studied. In varying environments, although acquiring data points is easy, creating a static model is challenging. A self-evolving framework, our proposed Self-Evolving LLM-driven Framework (SELF), aims to resolve this challenge autonomously without sacrificing the effectiveness of the …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-01",
-      "q": "Q1",
-      "sjr": 1.94,
-      "qcat": "Artificial Intelligence"
-    },
-    {
-      "title": "A comprehensive review of pedestrian modeling and simulation: taxonomies, methods, and prospects",
-      "url": "https://link.springer.com/article/10.1007/s11432-026-5240-7",
-      "authors": "R Guo, Z Zhu, C Ai, B Chen, S Tan, Y Hu, C Gao, Y Li… - Science China Information …, 2026",
-      "snippet": "As characterized by its profound value in solving real-world challenges across traffic management, urban planning, and emergency evacuation, the analysis of crowd dynamics has garnered widespread attention, evolving into a prominent and indispensable modeling branch within the domain of complex systems. Despite substantial advancements, seamlessly integrating mechanistic priors with data-driven learning for the intelligent characterization and robust modeling of the …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-01",
-      "q": "Q1",
-      "sjr": 10.95,
-      "qcat": "History and Philosophy of Science"
-    },
-    {
-      "title": "Does explicit episode–trace binding help? An exploratory study with informafion-matched, competence-audited controls",
-      "url": "https://danionici-creator.github.io/papers/episode-trace-binding/Ionici_2026_Does_Explicit_Episode-Trace_Binding_Help_v1.3.pdf",
-      "authors": "ID Ionici - Preprint, version, 2026",
-      "snippet": "We study a narrow association benchmark: whether a model attributes the source of an episode (own, imported, or inferred) better when its record is explicitly bound to a summary of the internal change it produced (D) than when an information-matched control receives the same streams without the binding and must learn the pairing (F). Motivated by provenance in persistent agents, the pilots are small, synthetic, open-loop, and offline, and their contribution is methodological: a decoding ceiling, a …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-01",
-      "nr": "na"
-    },
-    {
-      "title": "P 3 GPT: A Dynamic Penetration Path Planning Framework for Cybersecurity Assessment Driven by LLMs",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11816022/",
-      "authors": "Z Yu, J Zhang, W Han, Y Mei, F Zhang - IEEE Transactions on Dependable and …, 2026",
-      "snippet": "With the growing scale and complexity of modern network systems, ensuring cybersecurity has become an increasingly formidable challenge. Penetration testing path planning is a core component of penetration testing, which is the most widely adopted approach for proactively identifying threats and assessing system security. However, traditional methods suffer from limited adaptability, poor interpretability, and weak generalization, restricting their practical applicability. We propose P 3 GPT …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-01",
-      "q": "Q1",
-      "sjr": 1.76,
-      "qcat": "Computer Science (miscellaneous)"
-    },
-    {
-      "title": "EvoMM: Reinforced Self-Evolving Multimodal Agentic Memory",
-      "url": "https://openreview.net/pdf?id=vfFhl0Fozp",
-      "authors": "T Zhao, C Zhang, Y Tian, Y Hu, Y Zhu, Z Dou - The Fortieth Annual Conference on Neural …",
-      "snippet": "Multimodal large language model (MLLM) agents increasingly operate over long histories of dialogues, images, and evolving facts, yet finite context windows and weak persistent memory cause forgetting, temporal inconsistency, and loss of precise past evidence. Existing multimodal memory agents either discard visual evidence by reducing images to captions or treat memory as a static store that is built once and never revised during reasoning; self-evolving agents further accumulate …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-01",
-      "nr": "na"
-    },
-    {
-      "title": "Excelentíssima Senhora IA: Desafios Democráticos e Institucionais de Julgamentos Não Humanos",
-      "url": "https://books.google.com/books?hl=ko&lr=&id=O8EzEgAAQBAJ&oi=fnd&pg=PT26&ots=Fflq_MNFTv&sig=ZquNUcaHAIPn5__jHHu1zw2Pt84",
-      "authors": "I De Lazari - 2026",
-      "snippet": "Com o avanço acelerado da tecnologia, o Direito enfrenta uma das perguntas mais urgentes do nosso tempo: até que ponto algoritmos podem julgar conflitos humanos sem comprometer a justiça e as garantias fundamentais? Superando o falso dilema entre a substituição total dos juízes por robôs e a rejeição completa da tecnologia nas cortes, Excelentíssima Senhora\" IA\": Desafios Democráticos e Institucionais de Decisões Judiciais Não Humanas propõe um caminho equilibrado e realista. A obra …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-01",
-      "nr": "na"
-    },
-    {
-      "title": "Policy Intelligence in the Era of Artificial Intelligence Sovereignty: A Conceptual Framework and Reference Architecture",
-      "url": "https://koreascience.kr/article/JAKO202672972038842.pdf",
-      "authors": "YH Lee, HJ Kang, YM Kim, HJ Kim, TW Yoo, HS Lee… - Electronics and …, 2026",
-      "snippet": "The rapid advancement of generative artificial intelligence (AI) shifts global competition from individual model performance toward full-stack capabilities spanning semiconductors, computing infrastructure, data, foundation models, platforms, and services. Although public-sector AI supports administration, information retrieval, document generation, and citizen services, national policymaking requires integrated analysis of heterogeneous policy data and …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-01",
-      "nr": "na"
-    },
-    {
-      "title": "MemContract: Contract-Sensitive Evaluation for Mutable Agent Memory",
-      "url": "https://openreview.net/pdf?id=BT1m6pIA81",
-      "authors": "C Li, A Cao - The Fortieth Annual Conference on Neural Information …",
-      "snippet": "A memory system can retrieve a fact accurately and still apply it after correction, deletion, or deprecation. MemContract makes these state-management failures observable through six executable contracts and 1,080 multi-session tasks with distractor sessions, alias rotation, and controlled memory interventions. Across twelve systems, the ten structured memory systems span only 3.7 and 3.9 percentage points on store and retrieve, but 33.2 points on complete provenance; …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-01",
-      "nr": "na"
-    },
-    {
-      "title": "Foundations Of A Society Of Human And AI Agent Communities: Towards Shared Labour Among Heterogeneous Subjects",
-      "url": "https://philarchive.org/archive/HUAFOA",
-      "authors": "W Huang",
-      "snippet": "Persons, organisations and agents built on language models of many providers will work together in communities that govern themselves, cooperate across their boundaries and keep account of what passes between them, as peers. This paper states the foundations on which Noetarium builds such a society, within a research programme on policy for an era in which labour ceases to be the measure of entitlement, on money and its dissolution, on authority without a centre, and on …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-01",
-      "nr": "na"
-    },
-    {
-      "title": "WEDepth: Parameter-Efficient Adaptation of Vision Foundation Models for Monocular Depth Estimation",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0893608026014280",
-      "authors": "G Wang, Z Wang, K Yang - Neural Networks, 2026",
-      "snippet": "Monocular depth estimation (MDE) is widely applicable but inherently ill-posed because a single 2D image can correspond to multiple 3D scenes. Modern Vision Foundation Models (VFMs), pretrained on large and diverse image collections, exhibit transferable visual prior that benefit various vision tasks. Recent studies have demonstrated significant improvements in MDE through fine-tuning these VFMs. Inspired by these developments, we propose WEDepth, a task-conditioned …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-01",
-      "q": "Q1",
-      "sjr": 1.54,
-      "qcat": "Artificial Intelligence"
-    },
-    {
-      "title": "Beyond Mechanistic Plausibility: A Transferable Framework for Evaluating Transport and Energy Constraints Across Evaporation-Driven Hydrovoltaic Systems",
-      "url": "https://www.preprints.org/frontend/manuscript/a9139f57b35c2700ac677bdf335097df/download_pub",
-      "authors": "W Zhang, RT Liu, Y Huang - 2026",
-      "snippet": "Evaporation-driven hydrovoltaic mechanisms remain difficult to evaluate quantitatively because evidence of mechanistic participation does not establish that a proposed pathway can sustain the reported operating state. We formulate a transferable framework that distinguishes mechanistic participation from quantitative sufficiency through two independent necessary tests: transport feasibility and energetic closure. Transport feasibility asks whether the proposed pathway can …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-01",
-      "nr": "na"
-    },
-    {
-      "title": "Materials and Architectural Engineering of Soft Power Sources for Implantable Bioelectronics",
-      "url": "https://link.springer.com/article/10.1007/s11814-026-00883-0",
-      "authors": "M Kim, M Kim, S Kim, J Lee, S Park, SH Sunwoo - Korean Journal of Chemical …, 2026",
-      "snippet": "Reliable power sources are essential for the continuous operation of implantable bioelectronics for physiological monitoring and therapeutic interventions. However, conventional power sources often exhibit mechanical mismatch with soft biological tissues and face limitations associated with long-term biocompatibility and device replacement. Soft power sources are considered promising candidates for overcoming these limitations, as they can provide reliable energy while adapting to …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-01",
-      "q": "Q2",
-      "sjr": 0.57,
-      "qcat": "Chemical Engineering (miscellaneous)"
-    },
-    {
-      "title": "AI Persona Dialogue Pipeline; From Survey Report to Conversational Personas, Evaluated by LLMs and Experts",
-      "url": "https://arxiv.org/pdf/2611.33736",
-      "authors": "J Jeong, I Cho, B Kim, J Baek, Y Yoo - arXiv preprint arXiv:2611.33736, 2026",
-      "snippet": "Simulating dialogue of a population with LLM-enacted personas is increasingly common, yet each pipeline is generally built for one task, so a new task usually means reworking how the persona is authored, enacted and evaluated. We present an end-to-end persona dialogue pipeline meant to carry over to other populations as a whole; a background is written by an LLM from a national survey report, an off-the-shelf LLM enacts it without fine-tuning, and both are rated for perceived plausibility …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-30",
-      "nr": "na"
-    },
-    {
-      "title": "Using AI to Simulate the Behaviour of European Populations",
-      "url": "https://arxiv.org/pdf/2611.33503",
-      "authors": "UM Imam - arXiv preprint arXiv:2611.33503, 2026",
-      "snippet": "Language models can stand in for survey respondents, but leading approaches build their simulated people from interviews or individual records. We show that a model can learn how European population groups respond from published statistics, without interviews and without training on individual records. We fine-tune an open-weight language model on more than 12 million published group-level answer distributions from about 40 European countries, setting it up to predict each group's …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-30",
-      "nr": "na"
-    },
-    {
-      "title": "The embodiment criterion for moral status in virtual reality",
-      "url": "https://link.springer.com/content/pdf/10.1007/s11948-026-00627-7.pdf",
-      "authors": "Y Yang, L Zhu - Science and Engineering Ethics, 2026",
-      "snippet": "The moral status of simulated entities in virtual reality remains an open and urgent ethical question. Existing approaches tie moral status to consciousness, but consciousness is not directly observable, and the hard problem forecloses any near-term empirical resolution. Drawing on Birch's (2024) precautionary framework, this paper argues that what is needed is not a better theory of consciousness, but a criterion that can guide action under irreducible uncertainty. To that end, we propose …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-30",
-      "q": "Q1",
-      "sjr": 0.93,
-      "qcat": "Health (social science)"
-    },
-    {
-      "title": "Selective stabilisation of social norms by Chinese large language models: a multidimensional analysis of marriage and fertility orientations",
-      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1970827/pdf",
-      "authors": "Y Zhang, M Chiba, W Pei - Frontiers in Communication, 2026",
-      "snippet": "This study examines normative orientations in Chinese large language models (LLMs) by analysing how generative systems construct and stabilise meanings around marriage and childbearing in AI-mediated communication. Drawing on a multidimensional framework, we analyse five domains: institutional legitimacy of marriage, necessity of childbearing, intergenerational obligation, social and civic value, and gender roles. Using a repeated elicitation design, we collect 89,600 …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-30",
-      "q": "Q2",
-      "sjr": 0.47,
-      "qcat": "Communication"
-    },
-    {
-      "title": "CLEAR: A Contrastive-Masked Foundation Model for BESIII Event Understanding",
-      "url": "https://arxiv.org/pdf/2611.33223",
-      "authors": "J Chen, Z Shang, T Liu, Y Zhang, B Liu, C Yuan… - arXiv preprint arXiv …, 2026",
-      "snippet": "The increasing diversity and complexity of decay channels at high energy physics experiments pose a challenge to analysis workflows, which require time-consuming, labor-intensive channel-specific selections and optimization. This motivates the development of foundation models capable of learning a unified representation transferable across different channels. In this paper, we introduce CLEAR (Contrastive Learning for Event Attention-based Representation), a foundation model …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-30",
-      "nr": "na"
-    },
-    {
-      "title": "Gender-Based Violence and Artificial Intelligence: An Interdisciplinary Survey with a Focus on Iran and Persian NLP",
-      "url": "https://www.preprints.org/frontend/manuscript/3bde1c7c9a356ca99b90669c285912de/download_pub",
-      "authors": "A Vashagh - 2026",
-      "snippet": "Gender-based violence is a major public health and human rights concern that affects millions of people worldwide. Understanding this type of violence requires examining not only the acts themselves, but also the social norms, cultural beliefs, and legal institutions that shape how violence is justified, reported, and addressed. Artificial intelligence offers new opportunities to study these issues through large collections of textual data. However, identifying violence-related language does not …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-30",
-      "nr": "na"
-    },
-    {
-      "title": "ARTIFICIAL INTELLIGENCE AND THE TRANSFORMATION OF EVIDENCE IN ROCK ART RESEARCH: ETHICAL AND EPISTEMOLOGICAL CHALLENGES",
-      "url": "https://journal.asu.ru/tpai/article/download/20599/17529",
-      "authors": "H de Lara López",
-      "snippet": "Artificial intelligence (AI) is increasingly transforming research practices in archaeology, including the study of rock art, by enabling new approaches to data analysis, pattern recognition, and digital documentation. While these developments offer significant methodological opportunities, their ethical and epistemological implications remain insufficiently explored. This paper examines the integration of AI in rock art research, arguing that its impact extends beyond technical innovation to …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-11-30",
       "nr": "na"
     }
   ]
