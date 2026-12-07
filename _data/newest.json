@@ -30374,7 +30374,18 @@
         "qcat": "Arts and Humanities (miscellaneous)"
       }
     ],
-    "NeurIPS": [],
+    "NeurIPS": [
+      {
+        "title": "The Machine Reconnaissance Blind Chess Tournament of NeurIPS 2022",
+        "authors": "Gardner, R. W., Perrotta, G., Shah, A., Kalyanakrishnan, S., Wang, K. A., Clark, G., et al.",
+        "year": 2021,
+        "venue": "Neural Information Processing Systems",
+        "url": "https://www.semanticscholar.org/paper/0050e1c2005479bdad9ce5c21d555b05b7027914",
+        "cites": 4,
+        "topic": "NeurIPS",
+        "crank": "A*"
+      }
+    ],
     "ICML": [
       {
         "title": "Improving language models by retrieving from trillions of tokens",
@@ -30499,32 +30510,7 @@
         "crank": "A*"
       }
     ],
-    "CVPR": [
-      {
-        "title": "2017 IEEE Conference on Computer Vision and Pattern Recognition, CVPR 2017, Honolulu, HI, USA, July 21-26, 2017",
-        "authors": "Anon.",
-        "year": 2017,
-        "venue": "Computer Vision and Pattern Recognition",
-        "url": "https://doi.org/10.1109/cvpr35066.2017",
-        "cites": 44,
-        "topic": "CVPR",
-        "q": "Q2",
-        "sjr": 0.54,
-        "qcat": "Computer Science (miscellaneous)"
-      },
-      {
-        "title": "1998 Conference on Computer Vision and Pattern Recognition (CVPR '98), June 23-25, 1998, Santa Barbara, CA, USA",
-        "authors": "Anon.",
-        "year": 1998,
-        "venue": "Computer Vision and Pattern Recognition",
-        "url": "https://www.semanticscholar.org/paper/0073595eae6b195af3951afbd62050e9a70df48f",
-        "cites": 0,
-        "topic": "CVPR",
-        "q": "Q2",
-        "sjr": 0.54,
-        "qcat": "Computer Science (miscellaneous)"
-      }
-    ],
+    "CVPR": [],
     "AAAI": [
       {
         "title": "Proceedings of the Twenty-Eighth AAAI Conference on Artificial Intelligence, July 27 -31, 2014, Québec City, Québec, Canada.",
@@ -30600,7 +30586,18 @@
       }
     ],
     "ACL": [],
-    "EMNLP": [],
+    "EMNLP": [
+      {
+        "title": "EMNLP versus ACL: Analyzing NLP research over time",
+        "authors": "Gollapalli, S. D., & Li, X.",
+        "year": 2015,
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "url": "https://doi.org/10.18653/v1/D15-1235",
+        "cites": 15,
+        "topic": "EMNLP",
+        "crank": "A*"
+      }
+    ],
     "ICCV": [
       {
         "title": "The Many Faces of Robustness: A Critical Analysis of Out-of-Distribution Generalization",
@@ -30663,21 +30660,21 @@
         "crank": "A*"
       }
     ],
-    "ECCV": [],
-    "KDD": [
+    "ECCV": [
       {
-        "title": "Constructing and mining web-scale knowledge graphs: KDD 2014 tutorial",
-        "authors": "Bordes, A., & Gabrilovich, E.",
-        "year": 2014,
-        "venue": "Knowledge Discovery and Data Mining",
-        "url": "https://doi.org/10.1145/2623330.2630803",
-        "cites": 58,
-        "topic": "KDD",
+        "title": "Computer Vision – ECCV 2026: 19th European Conference, Malmö, Sweden, September 8–12, 2026, Proceedings, Part XXXVIII",
+        "authors": "Anon.",
+        "year": 2026,
+        "venue": "European Conference on Computer Vision",
+        "url": "https://doi.org/10.1007/978-3-032-37447-9",
+        "cites": 0,
+        "topic": "ECCV",
         "q": "Q4",
         "sjr": 0.1,
-        "qcat": "Multidisciplinary"
+        "qcat": "Literature and Literary Theory"
       }
     ],
+    "KDD": [],
     "JMLR": [],
     "TPAMI": [],
     "AIJ": [],
