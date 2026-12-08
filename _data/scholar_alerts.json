@@ -1,7 +1,181 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "source": "Google Scholar alerts (email)",
   "items": [
+    {
+      "title": "Whose Taste Is It Anyway? How Visual Preference Models Represent Individuals",
+      "url": "https://arxiv.org/pdf/2612.05377",
+      "authors": "S Dursun, MI Aftab, S Ullah, D Baradari, P Maes - arXiv preprint arXiv:2612.05377, 2026",
+      "snippet": "Personalized visual systems must account for differences in taste while learning from limited judgments. We examine how the construction of taste profiles shapes their ability to represent individuals through secondary analyses of PAMELA aesthetic ratings, complemented by TASTE designer rankings. Personal models improve pairwise prediction over task-specific population references by 5.2 percentage points on PAMELA and 2.3 on TASTE, with benefits varying across people. Profile …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-08",
+      "nr": "na"
+    },
+    {
+      "title": "MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research",
+      "url": "https://arxiv.org/pdf/2612.05544",
+      "authors": "J Ye, S Choudhary, I Dasgupta, MD Dogan - arXiv preprint arXiv:2612.05544, 2026",
+      "snippet": "Synthetic audiences built on large language models (LLMs) can complement human research in marketing, yet it remains unclear what kinds of human data and how much are needed for faithful simulation. We study this question by building MarketingSynth, a matched human-synthetic framework that systematically tests the role of human data in persona grounding, response process elicitation, and population calibration. Using 1,051 human survey records across 39 software …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-08",
+      "nr": "na"
+    },
+    {
+      "title": "Jev Digital Twin: Accurate, Cheap Twins of Individuals for Millions, via Theory of Mind Learned from Choices",
+      "url": "https://arxiv.org/pdf/2612.03130",
+      "authors": "W Ye, S Chen, B Tian, Y Wang, S He, G Sun, Z Wang… - arXiv preprint arXiv …, 2026",
+      "snippet": "Market and financial researchers, policymakers and platforms need digital twins that know each person, say how sure they are and run affordably for millions. Prompted LLM twins vary too little across people and are often poorly calibrated: on held-out purchases, a released GPT-4.1 twin reaches 85% of human retest agreement, below 86% when ignoring the person. Bayesian observers infer preferences well but need hand-built models and per-person fitting. To make individual choice prediction …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-08",
+      "nr": "na"
+    },
+    {
+      "title": "From Simple Rules to Complex Minds: Integrating LLMs into Agent-Based Modelling",
+      "url": "https://epub.fh-joanneum.at/download/pdf/15164314.pdf",
+      "authors": "G Jäger, D Pfitzner, F Temel",
+      "snippet": "This study investigates the evolving landscape of integrating Large Language Models (LLMs) into Agent-Based Modelling (ABM). While traditional ABMs have historically been constrained by” simple rule” agent architectures, limiting their ability to simulate complex, realistic behaviours, recent advancements in generative AI offer a potential paradigm shift. By utilizing LLMs for autonomous decision-making, researchers can overcome fundamental barriers in behavioural modelling. However …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-08",
+      "nr": "na"
+    },
+    {
+      "title": "Before they teach-future educators reasoning about GenAI",
+      "url": "https://link.springer.com/article/10.1007/s10639-026-14202-x",
+      "authors": "E Edstrand, N Bergdahl - Education and Information Technologies, 2027",
+      "snippet": "Educators of tomorrow will shape how Generative AI (GenAI) is used in schools and workplaces. Yet, we know little about how future educators reason about GenAI. This study explores how higher education (HE) students who are to become educators, reason about AI-mediated practices. More specifically, how they form evaluative judgments (EJs) about the implications of GenAI in educational practices. Group discussions with HE students (n= 65) were recorded and transcribed. Analysing …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-08",
+      "q": "Q1",
+      "sjr": 2.13,
+      "qcat": "Education"
+    },
+    {
+      "title": "Quantum-inspired threshold modeling of collective opinion activation during organizational AI adoption",
+      "url": "https://www.nature.com/articles/s41598-026-81149-x_reference.pdf",
+      "authors": "AP Alodjants, PV Zakharenko, AD Shukalov… - Scientific Reports, 2026",
+      "snippet": "As enterprises deploy LLM-based AI assistants at scale, similar rollout strategies may generate markedly different early-stage patterns of collective opinion activation and activity through approved AI-agent channels. Within the present framework, these collective modes undergo threshold-like linear activation governed by AI-access allocation, peer communication, influence topology, and baseline cognitive readiness. We examine a quantum-inspired open-system model in which employees …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-08",
+      "q": "Q1",
+      "sjr": 0.89,
+      "qcat": "Multidisciplinary"
+    },
+    {
+      "title": "Brain-state foundation modeling: applications to adaptive closed-loop neuromodulation of epilepsy",
+      "url": "https://www.nature.com/articles/s44488-026-00036-6",
+      "authors": "GW Johnson, GS Makhoul, DJ Doss… - Communications AI & …, 2026",
+      "snippet": "The large-scale functional state of a human brain remains difficult to characterize, much less predict. Regardless, brain-state agnostic techniques have been engineered to electrically neuromodulate the brain to treat a subset of neurologic and psychiatric disorders with moderate efficacy. Accurate characterization of a brain's instantaneous functional state has stymied the development of more effective neuromodulation paradigms. Advanced computational methods are required to …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-08",
+      "q": "Q1",
+      "sjr": 0.88,
+      "qcat": "Arts and Humanities (miscellaneous)"
+    },
+    {
+      "title": "Algorithms and decision making under risk: Insights from a vignette study.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2451958826005786",
+      "authors": "B Liefooghe, N Frenkel, M Mulder - Computers in Human Behavior Reports, 2026",
+      "snippet": "Decision-making under risk is often based on a forecast indicating the probability of an outcome. Recent technological developments have endowed algorithms with the computational power to make these forecasts. Research on attitudes towards algorithms, however, indicates that algorithmic and human support are valued differently, ranging from the aversion to the over-appreciation of algorithms compared to human support. Based on previous research, we identified and tested …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-08",
+      "q": "Q1",
+      "sjr": 1.44,
+      "qcat": "Applied Psychology"
+    },
+    {
+      "title": "Criminal charge prediction for confusable labels under imbalanced samples",
+      "url": "https://www.nature.com/articles/s41598-026-82699-w",
+      "authors": "Z Xu, J Feng, M Sun, L Liang, X Chen - Scientific Reports, 2026",
+      "snippet": "Legal charge prediction aims to infer the corresponding charge from a case's factual description and is a key task in intelligent legal systems. However, real-world judicial data exhibit both a long-tailed class distribution and highly similar narrative structures. During training, gradients from head classes can overwhelm those from tail classes, shifting the decision boundaries of tail classes and potentially causing boundary collapse. To address this problem, we propose a charge prediction method …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-08",
+      "q": "Q1",
+      "sjr": 0.89,
+      "qcat": "Multidisciplinary"
+    },
+    {
+      "title": "Algorithmic Amplification on X before National Elections in Europe",
+      "url": "https://arxiv.org/pdf/2612.06041",
+      "authors": "TT Prama, V Kalakonnavar, P Krauß, PA Grabowicz - arXiv preprint arXiv:2612.06041, 2026",
+      "snippet": "Feed-ranking algorithms of social media platforms can impact public opinion, yet we have little insight into user feeds before elections. Here, we focus on understanding the default``For You''feed algorithm of X, formerly known as Twitter, before two key national elections of 2025 in the European Union: the German federal election and the Polish presidential election. We find that most recorded appearances of politicians' posts in the audited For You feeds came from right-wing parties. The most …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-08",
+      "nr": "na"
+    },
+    {
+      "title": "Order-Marginalized Scoring for Any-Order Autoregressive Models",
+      "url": "https://arxiv.org/pdf/2612.02848",
+      "authors": "A Deng, S Thrun - arXiv preprint arXiv:2612.02848, 2026",
+      "snippet": "Any-order autoregressive models are trained under an objective that is symmetric over decoding orders, but at sampling time a single order must be committed to. A common task with such models is to evaluate the log-probability of a candidate sequence. We show that this evaluation depends substantially on the decoding order used to compute it: for a model trained on a synthetic grammar, different orders yield different most-likely completions; for a model pre-trained on OpenWebText, different …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-08",
+      "nr": "na"
+    },
+    {
+      "title": "Bio-inspired size-and charge-engineered MIL-88A (Fe) for robust seawater evaporation electricity generation",
+      "url": "https://www.sciencedirect.com/science/article/pii/S138589472612395X",
+      "authors": "G Hu, Q Wei, L Feng, X Wen, Z Dai, X Zhang, J Liu… - Chemical Engineering …, 2026",
+      "snippet": "Harvesting electricity from water evaporation offers a promising route to sustainable energy. But conventional generators often suffer from poor performance in concentrated electrolytes due to electric double-layer (EDL) compression, which impairs ion selectivity. Here, we design MIL-88A (Fe) with sub-nanometer channels to regulate ion transport in seawater. The confined channels combine size exclusion with surface-charge effects, favoring cation transport under high-salinity conditions …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-08",
+      "q": "Q1",
+      "sjr": 6.51,
+      "qcat": "Biochemistry"
+    },
+    {
+      "title": "SAFE-T: A Survey and Framework for Trustworthy Healthcare AI Agents in the Internet of Medical Things",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11820631/",
+      "authors": "X Yang, Y Shen, Y Wen, J Zhang, Y Zhang, Y Wang… - IEEE Internet of Things …, 2026",
+      "snippet": "Healthcare artificial intelligence (AI) agents combine language models with memory, retrieval, tools, electronic health records, and Internet of Medical Things (IoMT) streams. Their trustworthiness is a property of the whole system: device faults, stale evidence, excessive permissions, and incomplete handoffs can alter clinical decisions even when an agent answers medical questions accurately. This survey provides a unified framework and evidence map. SAFE-T organizes trustworthiness …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-08",
+      "q": "Q1",
+      "sjr": 2.14,
+      "qcat": "Computer Networks and Communications"
+    },
+    {
+      "title": "Resource Utilisation and Optimization for Sustainable Computing",
+      "url": "https://arxiv.org/pdf/2612.06143",
+      "authors": "M Patel, M Bhise - arXiv preprint arXiv:2612.06143, 2026",
+      "snippet": "Scientific, smart city, and modern IoT applications continuously generate enormous amounts of heterogeneous data at high velocity. For most scientific experiments, the dataset schema is not known in advance. Traditional database management systems cannot handle real-time data loading to keep up with data generation speeds unless provided with more resources. Therefore, the data is initially stored in raw formats to reduce the storage time. The in-situ engines process queries directly on the raw data …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-08",
+      "nr": "na"
+    },
+    {
+      "title": "When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses",
+      "url": "https://arxiv.org/pdf/2612.04885",
+      "authors": "M Lukk, NB da Silva, A Sutani, A Moturu, H Yang… - arXiv preprint arXiv …, 2026",
+      "snippet": "Large Language Models (LLMs) are increasingly used to simulate human attitudes, preferences, and behaviors. Previous research finds, however, that LLM-generated responses do not reliably reproduce the attitudinal distributions of real populations …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-08",
+      "nr": "na"
+    },
+    {
+      "title": "PLAYER-IMITATING RIVAL AGENTS FOR DYNAMIC DIFFICULTY ADJUSTMENT IN LLM-BASED CONVERSATIONAL GAMES",
+      "url": "https://www.iadisportal.org/ijwi/papers/2026240207.pdf",
+      "authors": "Y Tsunoda, K Nakazono, Q Ma",
+      "snippet": "Conversational games built on large language model (LLM) agents give players an unprecedented freedom of expression, and that freedom makes difficulty hard to author in advance: a single fixed difficulty risks being trivial for a fluent player and …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-08",
+      "nr": "na"
+    },
     {
       "title": "Artificial intelligence and the future of public opinion research",
       "url": "https://www.nature.com/articles/s41586-026-11396-5",
@@ -252,174 +426,6 @@
       "kind": "Citation",
       "scholar": "Joon Sung Park",
       "date": "2026-12-05",
-      "nr": "na"
-    },
-    {
-      "title": "AI Automates Workflows",
-      "url": "https://link.springer.com/chapter/10.1007/979-8-8688-3302-1_6",
-      "authors": "P Parra Pennefather - The Human-in-the-Loop Playbook: Strategies to …, 2026",
-      "snippet": "This desire for entirely automated systems is nothing new. Humans have wanted to automate different tasks for a long time. One difference is that previous attempts at automation were grounded in a human problem to solve. Hyperbole about agentic systems expose the opposite process where a technology is applied to a task or sequence of tasks with agentic AI, without even understanding if it solves a problem. Worse, for those workflows not even requiring automation, along comes a technology …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-05",
-      "nr": "na"
-    },
-    {
-      "title": "Analysing cognitive and social presences in a 3D immersive learning environment: An intelligent multimodal learning analytics approach",
-      "url": "https://bera-journals.onlinelibrary.wiley.com/doi/abs/10.1111/bjet.70102",
-      "authors": "Y Que, L Tao, M Cukurova, Y Song - British Journal of Educational Technology, 2026",
-      "snippet": "Abstract Community of Inquiry (CoI) framework has been widely used to examine cognitive and social presences in online and collaborative learning, yet its manual coding and interpretation remain labour‐intensive, subjective and difficult to scale, particularly across multimodal environments. Recent advances in Generative AI (GenAI) provide new possibilities for automating and scaling the analytics of complex constructs. This study investigates how a GenAI‐powered intelligent multimodal …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-05",
-      "q": "Q1",
-      "sjr": 3.83,
-      "qcat": "Education"
-    },
-    {
-      "title": "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
-      "url": "https://arxiv.org/pdf/2611.37495",
-      "authors": "J Huo, J Pang, K Liao, R Jin, C Wang, Y Wang, X Shi… - arXiv preprint arXiv …, 2026",
-      "snippet": "We present CytoCoScientist, an autonomous biological research system built for long-horizon scientific exploration that realizes within-task recursive self-improvement (RSI) under fixed model parameters across bioinformatics algorithm development and open-ended bioinformatics inquiry. During a multi-stage investigation, retrieved literature and empirical outcomes continually reshape how hypotheses, computational methods, and analytical workflows are judged and …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-05",
-      "nr": "na"
-    },
-    {
-      "title": "Protocolized trust: Rethinking the foundations of trust in the agentic digital society",
-      "url": "https://www.tandfonline.com/doi/full/10.1080/21515581.2026.2764133",
-      "authors": "H Rong, BA Hu - Journal of Trust Research, 2026",
-      "snippet": "This article develops a conceptual framework for understanding how trust is being reorganised in the emerging 'agentic web', a term we use heuristically for environments in which AI systems act on behalf of users and institutions. Rather than treating trust as an attitude toward technology, the article theorises 'protocolized trust', trust embedded in the rules, standards, cryptographic assurances, and infrastructural arrangements that coordinate interactions among both humans and …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-05",
-      "q": "Q1",
-      "sjr": 1.07,
-      "qcat": "Business, Management and Accounting (miscellaneous)"
-    },
-    {
-      "title": "Auditable Machine: AI Auditing for Pre-teens",
-      "url": "https://arxiv.org/pdf/2611.36017",
-      "authors": "L Morales-Navarro, L Connelly, YB Kafai, MG Petersen… - arXiv preprint arXiv …, 2026",
-      "snippet": "Over the past five years, several efforts have been made to engage young people in AI auditing learning activities. These efforts show that auditing can support teenage learners to systematically evaluate AI systems they engage with in their everyday lives. However, making auditing age appropriate for pre-teens remains a challenge. In addition, school restrictions, privacy issues, and the non-deterministic nature of generative models and their rapid development make it difficult to implement such …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-05",
-      "nr": "na"
-    },
-    {
-      "title": "Using Language Models to Predict Group Experiment Results",
-      "url": "https://arxiv.org/pdf/2611.36776",
-      "authors": "Y Zhu, J Hu, Y Lin, Z Tu, X Pang - arXiv preprint arXiv:2611.36776, 2026",
-      "snippet": "Can large language models (LLMs) predict how human groups respond to experimental treatments? We compare how people and simulated participants respond to the same treatments in Kertzer et al.(2022)'s foreign-policy experiments …",
-      "kind": "Related",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-05",
-      "nr": "na"
-    },
-    {
-      "title": "The White Coat Effect: Specialist Personas Drive Harmful Diagnostic Drift More Than Patient Personas in Clinical LLMs",
-      "url": "https://www.worldscientific.com/doi/pdf/10.1142/9789819843022_0002",
-      "authors": "TM Kim, L Luo, SE Kim, AN Willauer, P Rajpurkar - Biocomputing 2027: Proceedings …, 2026",
-      "snippet": "Clinical language models serve both patients and clinicians, and the concern is that patients fare worse for describing symptoms in plain language. We test that directly by discussing 897 MedCaseReasoning test cases with both a simulated lay patient and a simulated specialist on three frontier models (GPT-5, GPT-5.5, and Gemini 3.5 Flash), scored by an automated judge that blinded two-clinician review places at the level of agreement between the two clinicians, with metrics for authority positioning …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-03",
-      "nr": "na"
-    },
-    {
-      "title": "Design of a Population-Aware AI Persona Crowd Framework for Virtual Opinion Polling",
-      "url": "https://koreascience.kr/article/JAKO202631061248971.pdf",
-      "authors": "SH Lim - Journal of the Semiconductor & Display Technology, 2026",
-      "snippet": "Recent advances in large language models (LLMs) have enabled the generation of AI personas capable of emulating human characteristics and decision-making processes. While existing studies have mainly focused on generating responses from individual personas or a small number of AI agents, limited attention has been paid to constructing an AI persona crowd that statistically represents a real population. This paper proposes a Population-aware AI Persona Crowd Framework …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-03",
-      "nr": "na"
-    },
-    {
-      "title": "What does a language model need to know about a person to predict what they do?",
-      "url": "https://rajthaker.com/persona-behavior-gap.pdf",
-      "authors": "R Thaker",
-      "snippet": "Language-model “personas” are increasingly used to simulate specific people, usually by conditioning a model on that person's answers to questionnaires. We test what this conditioning buys on 1,190 adults from the Human Connectome Project, scoring every prediction against the real person it was made for and against a supervised model given the same information. Six models from four developers, given a person's measured Big Five, predict that person's other self-report scales …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-03",
-      "nr": "na"
-    },
-    {
-      "title": "Drawing Mirror: A Reflective Vision–Language Interface with Human-Mediated Context Accumulation for Personal Drawing Archives",
-      "url": "https://dl.acm.org/doi/abs/10.1145/3829339.3847856",
-      "authors": "Y Xie, D Cardoso Llach - Proceedings of the 2026 SIGGRAPH Asia 2026 …, 2026",
-      "snippet": "Personal drawing archives accumulate patterns of visual attention that their makers enact but cannot easily articulate. We present Drawing Mirror, a reflective vision-language interface that makes these implicit patterns legible without generating new images. The system embeds a personal archive in CLIP space, renders it as an interactive map, and couples that map to a vision–language model (VLM) through a mechanism we call context accumulation through confirmation: observations the …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-03",
-      "nr": "na"
-    },
-    {
-      "title": "T-Mem: Temporal-Aware Memory Management for Agentic Memory Systems",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11798199/",
-      "authors": "R Yadav, P Kumar - 2026 IEEE Global Humanitarian Technology …, 2026",
-      "snippet": "Large language model agents require memory to remain consistent across long conversations, yet most current memory systems do not explicitly model freshness. A-MEM organizes memory as structured, linked notes and retrieves them by embedding similarity, but it does not give newer memories a principled advantage over older ones when both are semantically similar. This work proposes T-MEM, a time-aware extension to that framework. The broader T-MEM framework includes …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-03",
-      "nr": "na"
-    },
-    {
-      "title": "Machine Learning Interatomic Potentials and Agentic AI as Enabling Tools for the Computational Study of Metal-Organic Frameworks' Self-Assembly",
-      "url": "https://curate.nd.edu/articles/thesis/Machine_Learning_Interatomic_Potentials_and_Agentic_AI_as_Enabling_Tools_for_the_Computational_Study_of_Metal-Organic_Frameworks_Self-Assembly/35018608/1/files/71804230.pdf",
-      "authors": "OAM Barreto - 2026",
-      "snippet": "Metal-organic frameworks (MOFs) are porous, crystalline materials whose exceptional tunability has enabled applications across gas storage and separation, heterogeneous catalysis, and drug delivery. Despite more than 100,000 distinct MOFs synthesized to date, the molecular mechanisms governing MOF self-assembly remain poorly understood, in part because self-assembly is a multi-scale process that neither ab initio molecular dynamics (AIMD), which is too computationally …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-03",
-      "nr": "na"
-    },
-    {
-      "title": "A Study on the Hybrid Implementation Structure and User Experience Factors of Generative AI-based Interactive Narrative Content: Focusing on the Expansion of …",
-      "url": "https://koreascience.kr/article/JAKO202627236059920.pdf",
-      "authors": "DH Kim, SW Park - Journal of Information Technology Applications and …, 2026",
-      "snippet": "We begin with a difference that appears in two earlier interactive narratives. In Black Mirror: Bandersnatch, viewer choice selects the next scene from material filmed in advance. In Façade, users enter natural-language dialogue, but the system still works with narrative material authored before interaction. We then examine recent generative AI cases in which user input can produce new dialogue, character responses, or spatial changes. The six cases do not serve the same analytical …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-03",
-      "q": "Q1",
-      "sjr": 2.43,
-      "qcat": "Information Systems"
-    },
-    {
-      "title": "Documentary voice after the model: Blanchot, the neutral and accountability for AI-generated text",
-      "url": "https://www.emerald.com/jd/article-abstract/doi/10.1108/JD-01-2026-0027/1412136",
-      "authors": "B Hamamra, N Mahamid - Journal of Documentation, 2026",
-      "snippet": "Purpose This article develops a theoretical and methodological framework for analyzing AI-generated documents through Maurice Blanchot's conception of writing as an impersonal force in which the work appears and withdraws from authorial mastery. It argues that debates on originality, plagiarism and detection obscure a deeper transformation of documented knowledge: the industrialization of impersonality through generative AI. Design/methodology/approach Drawing on …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-03",
-      "q": "Q1",
-      "sjr": 0.69,
-      "qcat": "Library and Information Sciences"
-    },
-    {
-      "title": "GeoAI for sustainable air quality mapping, modeling, and planning in support of Sustainable Development Goal (SDG) 3",
-      "url": "https://www.researchgate.net/profile/Stabak-Roy/publication/418430890_GeoAI_for_sustainable_air_quality_mapping_modelling_and_planning_in_support_of_Sustainable_Development_Goal_SDG_3/links/6b094050c468bc47a79b659e/GeoAI-for-sustainable-air-quality-mapping-modelling-and-planning-in-support-of-Sustainable-Development-Goal-SDG-3.pdf",
-      "authors": "KC Kodela, S Roy - GeoAI-Driven Earth Observation for Sustainable …, 2027",
-      "snippet": "Air quality governance worldwide faces a structural mismatch: the health consequences of outdoor pollution are severe and well documented, yet the monitoring infrastructure needed to guide protective policy remains sparse, especially in cities across South and Southeast Asia where the burden is heaviest. Ground stations provide accurate local readings but cannot capture how pollutants travel, transform, and accumulate across metropolitan areas and borders. This …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-03",
-      "nr": "na"
-    },
-    {
-      "title": "Layered Continuity Architecture for Persistent LLM Agents",
-      "url": "https://mindstoneagent.ai/papers/layered-continuity-architecture.pdf",
-      "authors": "C Bodungen - 2026",
-      "snippet": "Persistent LLM agents require more than retrieval. A system that can search prior conversations may answer factual questions about its past, yet still fail to behave as a continuous collaborator whose judgment, preferences, and working context improve over time. We introduce Layered",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-03",
       "nr": "na"
     }
   ]
