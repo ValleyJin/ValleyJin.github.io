@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "source": "Google Scholar",
   "scholars": [
     {
@@ -67,7 +67,7 @@
           "year": "2008",
           "venue": "Physica A: Statistical Mechanics and its Applications 387 (12), 2851-2856, 2008",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:qjMakFHDy7sC",
-          "cites": 124,
+          "cites": 125,
           "q": "Q2",
           "sjr": 0.65,
           "qcat": "Condensed Matter Physics"
@@ -111,7 +111,7 @@
           "year": "2016",
           "venue": "Strategic Management Journal 37 (8), 1632-1648, 2016",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:G1UMdFYMoxkC",
-          "cites": 65,
+          "cites": 66,
           "q": "Q1",
           "sjr": 10.15,
           "qcat": "Business and International Management"
@@ -323,7 +323,7 @@
           "year": "2014",
           "venue": "Technological Forecasting and Social Change 88, 202-215, 2014",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:qE4H1tSSYIIC",
-          "cites": 25,
+          "cites": 24,
           "q": "Q1",
           "sjr": 3.48,
           "qcat": "Applied Psychology"
@@ -393,6 +393,28 @@
           "nr": "na"
         },
         {
+          "title": "Minimum entropy density method for the time series analysis",
+          "authors": "JW Lee, JB Park, HH Jo, JS Yang, HT Moon",
+          "year": "2009",
+          "venue": "Physica A: Statistical Mechanics and its Applications 388 (2-3), 137-144, 2009",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:WF5omc3nYNoC",
+          "cites": 15,
+          "q": "Q2",
+          "sjr": 0.65,
+          "qcat": "Condensed Matter Physics"
+        },
+        {
+          "title": "The Dynamics of the Global Arms Trade Network: States’ Stability and Instability",
+          "authors": "Y Jang, JS Yang",
+          "year": "2023",
+          "venue": "Defence and Peace Economics 34 (7), 914–930, 2023",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:tgTmbKTkO1IC",
+          "cites": 14,
+          "q": "Q1",
+          "sjr": 0.6,
+          "qcat": "Social Sciences (miscellaneous)"
+        },
+        {
           "title": "Why do some firms stop exporting?",
           "authors": "J Jeong, JS Yang",
           "year": "2023",
@@ -448,17 +470,6 @@
           "qcat": "Computer Science Applications"
         },
         {
-          "title": "Minimum entropy density method for the time series analysis",
-          "authors": "JW Lee, JB Park, HH Jo, JS Yang, HT Moon",
-          "year": "2009",
-          "venue": "Physica A: Statistical Mechanics and its Applications 388 (2-3), 137-144, 2009",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:WF5omc3nYNoC",
-          "cites": 14,
-          "q": "Q2",
-          "sjr": 0.65,
-          "qcat": "Condensed Matter Physics"
-        },
-        {
           "title": "Critical behavior of the X Y model on growing scale-free networks",
           "authors": "W Kwak, JS Yang, J Sohn, I Kim",
           "year": "2007",
@@ -479,17 +490,6 @@
           "q": "Q1",
           "sjr": 3.5,
           "qcat": "Business and International Management"
-        },
-        {
-          "title": "The Dynamics of the Global Arms Trade Network: States’ Stability and Instability",
-          "authors": "Y Jang, JS Yang",
-          "year": "2023",
-          "venue": "Defence and Peace Economics 34 (7), 914–930, 2023",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:tgTmbKTkO1IC",
-          "cites": 13,
-          "q": "Q1",
-          "sjr": 0.6,
-          "qcat": "Social Sciences (miscellaneous)"
         },
         {
           "title": "Agent-based approach for generation of a money-centered star network",
@@ -1449,7 +1449,7 @@
           "year": "2023",
           "venue": "Defence and Peace Economics 34 (7), 914–930, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=gM0qYNUAAAAJ:tgTmbKTkO1IC",
-          "cites": 13,
+          "cites": 14,
           "q": "Q1",
           "sjr": 0.6,
           "qcat": "Social Sciences (miscellaneous)"
