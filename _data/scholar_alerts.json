@@ -1,7 +1,159 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "source": "Google Scholar alerts (email)",
   "items": [
+    {
+      "title": "仮想ペルソナを用いた LLM エージェントによるキャリア意思決定過程のシミュレーション手法",
+      "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_09/_pdf",
+      "authors": "峯俊介， 五十幡直洋 - 人工知能学会第二種研究会資料, 2026",
+      "snippet": "仮想ペルソナを用いた LLM エージェントによる キャリア意思決定過程のシミュレーション\r\n手法 Page 1 仮想ペルソナを用いた LLM エージェントによる キャリア意思決定過程の\r\nシミュレーション手法 A Method for Simulating Career Decision-Making Processes \r\nUsing LLM Agents with Virtual Personas 峯俊介1∗ 五十幡直洋1 1 パーソルキャリア\r\n株式会社 1 PERSOL CAREER CO., LTD. Abstract: We compare independently \r\ngenerated career choices and reasons under matched fictional profiles and …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-09",
+      "nr": "na"
+    },
+    {
+      "title": "RogueGPT as Agentic Infrastructure: Seeding Cross-Lingual Misinformation Simulations and Red-Teaming Social Media Agents",
+      "url": "https://alexloth.com/wp-content/uploads/2026/11/loth-2026-gi26-ws-roguegpt-agentic-oa.pdf",
+      "authors": "A Loth, M Kappes, MO Pahl - Proceedings of the INFORMATIK FESTIVAL 2026 …, 2026",
+      "snippet": "The transition from static fake news generation to agentic disinformation campaigns represents a notable shift in online information dynamics. While Large Language Models (LLMs) have lowered the barrier for content creation, existing research often relies on monolithic or ad-hoc generation methods that do not capture the nuance required for Agent-Based Simulations (ABS) of misinformation diffusion. In this paper, we introduce RogueGPT, a modular, multi-model system designed to support …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-09",
+      "nr": "na"
+    },
+    {
+      "title": "LLM-Driven Preference Data Synthesis for Proactive Next User Utterance Prediction in Human–Machine Dialogue",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11826263/",
+      "authors": "J Wang, H Ning, J Ding, T Zhu, L Chen, C Nugent - IEEE Transactions on Human …, 2026",
+      "snippet": "Proactively predicting a user's next utterance in human–machine dialogue can streamline interaction and improve user experience. To deploy this capability in real systems, training compact, task-specific large language models (LLMs) offers practical advantages in privacy, efficiency, and deployment cost. Along this line, preference data synthesis can generate training data for proactive next user utterance prediction and help align compact LLMs with user preferences. However …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-09",
+      "q": "Q1",
+      "sjr": 1.2,
+      "qcat": "Artificial Intelligence"
+    },
+    {
+      "title": "An LLM-driven virtual ALS patient method grounded in real cases for early-stage user research in assistive technology design",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/09544828.2026.2769428",
+      "authors": "J Zhou, L Peng, J Lv - Journal of Engineering Design, 2026",
+      "snippet": "User research is essential in design for understanding user needs, use contexts, and individual differences, and direct, sustained interaction can deepen this understanding. However, limitations in access, participation capability, continuity of engagement, or research conditions, individually or jointly, can constrain user participation and make it difficult to develop contextualised user understanding. This study proposes a complementary method for participation-constrained user research …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-09",
+      "q": "Q2",
+      "sjr": 0.44,
+      "qcat": "Engineering (miscellaneous)"
+    },
+    {
+      "title": "Towards Reliable Memory Retrieval: Counterfactual Memory Utility for LLM Agents",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-92-8140-4_10",
+      "authors": "D Li, M Chen, J Feng, Z Pu - International Conference on Neural Information …, 2026",
+      "snippet": "Memory-augmented LLM agents retrieve past experiences to support reasoning, coding, and decision making, but semantic similarity alone cannot distinguish helpful memories from misleading ones. Outcome-based utility updates may also credit a retrieved memory when the task was already solvable without it. We propose Counterfactual Memory Update (CMU), which compares a no-memory rollout with a memory-augmented rollout and uses their outcome difference as a set-level utility …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-09",
+      "crank": "B"
+    },
+    {
+      "title": "A Cross-Domain Comparative Analysis of Financial Workflows, Decision Architecture, and Governance",
+      "url": "https://journal.iistr.org/index.php/BST/article/view/2759",
+      "authors": "T Venkatesan, A Stephen, M Badri, RB Cruz II - Bincang Sains dan Teknologi, 2026",
+      "snippet": "Agentic artificial intelligence introduces goal-directed planning, persistent context, tool access, and multi-step execution into financial operations. This original comparative secondary-data study evaluates the architecture, application domains, publicly described use cases, and governance implications of agentic fintech systems, with particular attention to India. The research applies a structured document-based cross-case comparison to seven application types and seven …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-09",
+      "nr": "na"
+    },
+    {
+      "title": "Beyond Which Model Wins: Capability Profiles and Failure Fingerprints of LLM Agents in Multi-agent Games",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-92-8140-4_11",
+      "authors": "Z Li, F Li, M Chen, T Qiu, Z Pu - International Conference on Neural Information …, 2026",
+      "snippet": "Benchmarks for large language model (LLM) agents largely ask which model is best. We ask instead what task structure makes which model fail, and how. Casting five mid-tier 2026 LLMs from distinct vendors as agents in four canonical multi-agent games—Public Goods, Werewolf, Hanabi-Lite, and Sequential Negotiation—we sweep six structural difficulty axes over 2,623 inference-only episodes and code every failure with a κ-validated rule-based classifier (mean Cohen's κ= 0.80 over …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-09",
+      "crank": "B"
+    },
+    {
+      "title": "Use of Artificial Intelligence in Consumer Research: Frameworks for Responsible Scholarship",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/cb.70290",
+      "authors": "D Kasilingam, V Jain - Journal of Consumer Behaviour, 2026",
+      "snippet": "Artificial intelligence (AI), and more recently generative AI, is increasingly becoming embedded in the infrastructure through which consumer research is conceptualized, developed, conducted, analyzed, interpreted, and reported. This development offers several advantages, including accelerated research exploration, improved stimulus generation, scalable interaction, fast data processing, and new opportunities for simulation. But the increasing use of AI also raises methodological issues because it …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-09",
+      "q": "Q1",
+      "sjr": 1.67,
+      "qcat": "Applied Psychology"
+    },
+    {
+      "title": "Narrating, explaining, closing: the mediation of experiential sexual knowledge in LLM systems",
+      "url": "https://link.springer.com/article/10.1007/s43681-026-01570-w",
+      "authors": "KA Hare, G Chhabra - AI and Ethics, 2027",
+      "snippet": "This paper examines how large language models reshape the mediation of experiential sexual knowledge by comparing networked forum exchanges with AI-generated responses to the same prompt, collected from two successive versions of ChatGPT: ChatGPT-4o (June 2025) and ChatGPT-5 (October 2025). Drawing on Technological Mediation Theory, we analyse how each medium configures relations between questioner and 'knower', shapes the interpretation of sexual experience (s) …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-09",
+      "nr": "na"
+    },
+    {
+      "title": "LARGE LANGUAGE MODELS FOR EFFICIENCY IN HEALTH ECONOMICS: A CRITICAL SYSTEMATIC REVIEW AND CROSS-NATIONAL CONTINGENCY …",
+      "url": "https://sci-cult.com/wp-content/uploads/2026/11/29-nov-8396-SJ-307-12-1-Ready-final-1.pdf",
+      "authors": "A Dashti - 2026",
+      "snippet": "Several efficiencies can be achieved using large language models (LLMs) within the field of health economics and outcomes research (HEOR); however, their adoption remains rare. This systematic review critically analyzes the application of LLMs to enhance efficiency in health economics, addressing the international puzzle of low adoption rates in HEOR despite existing potential. A systematic search aligned with PRISMA 2020 was carried out based on four databases, which are Scopus, PubMed …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-09",
+      "nr": "na"
+    },
+    {
+      "title": "Continuous production of cultivated fish biomass using a bovine plasma-derived serum substitute",
+      "url": "https://www.nature.com/articles/s41467-026-79863-1_reference.pdf",
+      "authors": "X Zhou, H Zheng, M Wang, Y Wei, R Zhai, X Yan… - Nature Communications, 2026",
+      "snippet": "Cultivated fish meat offers a sustainable solution to marine stock depletion, yet industrial scalability is limited by the prohibitive cost of fetal bovine serum. This study aims to develop a cost-effective bovine platelet-containing plasma extract (bPCPE) through low-temperature ultrasonication (LTUS). This physical processing method attenuates complement and enzymatic liabilities while preserving essential growth-promoting cytokines and carrier proteins. Proteomic profiling reveals that bPCPE …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-09",
+      "q": "Q1",
+      "sjr": 4.9,
+      "qcat": "Biochemistry, Genetics and Molecular Biology (miscellaneous)"
+    },
+    {
+      "title": "Modification of resin‑bonded grinding stones with magnetic fillers: Grinding performance and magnetic‑field‑driven wear‑debris control",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0301679X26014192",
+      "authors": "Y Li, W Zhang, Y Liao, D Jia, X Yang, J Wang, Y Cheng… - Tribology International, 2026",
+      "snippet": "Rail grinding inevitably generates large‑amount airborne wear debris, which poses serious threats to the health of field operators, especially in tunnel and semi‑enclosed working conditions. Source control of grinding dust by functional filler modification of resin GS provides a promising solution for clean rail maintenance. In this work, resin‑bonded GS modified by neodymium‑iron‑boron (NdFeB) and ferroferric oxide (Fe₃O₄) magnetic powders at mass fractions of 5 wt%, 10 wt% and …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-09",
+      "q": "Q1",
+      "sjr": 1.39,
+      "qcat": "Mechanical Engineering"
+    },
+    {
+      "title": "GraphISC: Enabling Out-of-Core Graph Processing with Distributed Computational Storage",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11825527/",
+      "authors": "SH Tsai, WS Lim, LC Chen, TW Kuo, YH Chang - IEEE Transactions on Computer …, 2026",
+      "snippet": "Out-of-core graph systems process large-scale graphs by storing edge data on external storage and streaming it during execution. Under synchronous semantics, recent systems use Future Value Computation (FVC) to reuse loaded edge data across iterations and reduce redundant I/O. However, existing FVC techniques remain host-centric, and their benefits diminish once graph scale exceeds the host–storage interface bandwidth. Moving graph processing into computational storage …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-09",
+      "q": "Q1",
+      "sjr": 1.24,
+      "qcat": "Computational Theory and Mathematics"
+    },
+    {
+      "title": "Impact of regional cerebrovascular disease center designation on mortality in acute stroke patients in Korea: A population-based cohort study",
+      "url": "https://www.ovid.com/jnls/md-journal/abstract/10.1097/md.0000000000051839~impact-of-regional-cerebrovascular-disease-center",
+      "authors": "YS Jang, SY Kim, EC Park - Medicine, 2026",
+      "snippet": "Medicine® Page 1 Observational Study 1 Medicine® Impact of regional cerebrovascular \r\ndisease center designation on mortality in acute stroke patients in Korea A \r\npopulation-based cohort study Yun Seo Jang, PhDa,b, Soo Young Kim, PhDb, \r\nEun-Cheol Park, MD, PhDb,c,* Abstract Stroke is a leading cause of death and disability, \r\nand timely treatment is crucial for improving patient outcomes. However, significant \r\ndisparities exist in healthcare accessibility between regions, which affect survival rates …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-09",
+      "nr": "na"
+    },
     {
       "title": "Whose Taste Is It Anyway? How Visual Preference Models Represent Individuals",
       "url": "https://arxiv.org/pdf/2612.05377",
@@ -278,154 +430,6 @@
       "kind": "Citation",
       "scholar": "Joon Sung Park",
       "date": "2026-12-06",
-      "nr": "na"
-    },
-    {
-      "title": "Advised-RRT*: Autonomous Mobile Robot Trajectory Planning Through an Advised Sampling-Based Model",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11820836/",
-      "authors": "T Lei, P Chintam, C Luo, SX Yang, GE Jan - IEEE Transactions on Automation …, 2026",
-      "snippet": "Trajectory planning for autonomous mobile robots is a necessary aspect of intelligent automation, enabling autonomous systems to navigate safely and efficiently in dynamic environments. An autonomous trajectory planning model must account for real-time obstacles, uncertainty, and computational efficiency while generating collision-free, effective and optimal paths. Traditional sampling-based approaches, Rapidly-exploring Random Tree (RRT), while widely used, often suffer from …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-06",
-      "q": "Q1",
-      "sjr": 2.12,
-      "qcat": "Control and Systems Engineering"
-    },
-    {
-      "title": "Carbon Upcycling for Protein Production via Integrated Microbial Electrosynthesis and Yeast Fermentation",
-      "url": "https://pubs.acs.org/ascecg/article-abstract/doi/10.1021/acssuschemeng.6c07477/5478973",
-      "authors": "CH Lee, DS Kong, E Kim, M Kim, HJ Son, SR Kim… - ACS Sustainable Chemistry …, 2026",
-      "snippet": "Conventional agriculture-based protein production is a major contributor to CO2 emissions, and it faces limitations in meeting future global protein demand. Single-cell protein (SCP) derived from microbial biomass is a promising resource that reduces the heavy dependence on arable land and fossil-based resources. Microbial electrosynthesis (MES) can convert CO2 to acetate using electrical energy and cell biomass that contains a high protein content. A carbon upcycling power-to-protein …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-06",
-      "q": "Q1",
-      "sjr": 1.41,
-      "qcat": "Chemical Engineering (miscellaneous)"
-    },
-    {
-      "title": "Closed-Loop Route Selection and Braking-Distance Safety Filtering for Distributed Formation Tracking",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11816546/",
-      "authors": "ZK Wang, WJ Liu, TF Ding, MF Ge, ZW Liu - IEEE Transactions on Intelligent Vehicles, 2026",
-      "snippet": "This paper studies distributed formation tracking with bounded control inputs in environments where the obstacle configuration may change after offline planning. A certified route graph and smooth quintic B´ ezier segments are first con structed, and Q-learning assigns a fixed value to each admissible state–action pair. During execution, the leader selects reference segments from this graph, while the followers estimate the leader reference and track their prescribed formation positions. Each …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-06",
-      "q": "Q1",
-      "sjr": 2.87,
-      "qcat": "Artificial Intelligence"
-    },
-    {
-      "title": "Digital learning, empowerment, and SMEs performance in Iraq",
-      "url": "https://internext.espm.br/internext/article/view/900",
-      "authors": "MN Zaidan, A Massoudi, AMQ Agha - Internext, 2026",
-      "snippet": "Objetivo: Este estudo investiga o impacto dos programas de aprendizagem digital e aprendizagem ao longo da vida sobre os funcionários eo desempenho organizacional em micro, pequenas e médias empresas (PME) no Iraque. Especificamente, analisa o papel mediador do empoderamento dos funcionários e das práticas de gestão do conhecimento na relação entre iniciativas de aprendizagem digital e os resultados de desempenho. Método: Foi utilizada uma …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-06",
-      "nr": "na"
-    },
-    {
-      "title": "RIVET: Regex-to-Indexable Keys via Neural Translation for Interactive LIMIT-k Retrieval",
-      "url": "https://openreview.net/pdf?id=SU1cZgGHjB",
-      "authors": "D Wang, Y Li, Z Yu, Z Zeng, Z Jiang, Y Zhang, K Zhang… - The Fortieth Annual Conference …",
-      "snippet": "Interactive regex search over large text columns needs exact matches under low latency, but indexes help only when a pattern exposes selective fragments. For LIMIT-k queries, the immediate bottleneck is choosing a few indexable keys that reach match-rich candidate buckets before regex verification. RIVET casts this step as constrained regex-to-key generation: a column-specific translator emits short keys, an existing index retrieves candidates, and the native regex engine verifies every …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-06",
-      "nr": "na"
-    },
-    {
-      "title": "dk okuma Kortizol: Sağlıklı yaşamda en yanlış anlaşılan hormon Herkes kortizolden bahsediyor. Ama nasıl doğru ölçüleceğini çok az kişi biliyor. Sabah yapılan tek bir …",
-      "url": "https://anivahealth.com/tr/blog/cortisol-hormone-wellness",
-      "authors": "R Jakobson",
-      "snippet": "Kortizol, sağlıklı yaşam kültüründeki en ünlü hormon olabilir. Muhtemelen en yanlış anlaşılanı da. Herhangi bir sağlık akışında gezindiğinde kortizolün seni şişmanlattığı, uykunu mahvettiği, bağırsaklarını bozduğu ve yaşlanmayı hızlandırdığı yönünde iddialarla karşılaşırsın. Sunulan çözümler ashwagandha gıda takviyelerinden TikTok'taki kortizol yüzü rutinlerine ve pahalı adrenal yorgunluk protokollerine kadar uzanıyor.Bunun bir kısmı ana hatlarıyla doğru. Bir kısmı saçmalık. Ve neredeyse …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-06",
-      "nr": "na"
-    },
-    {
-      "title": "TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models",
-      "url": "https://arxiv.org/pdf/2611.41328",
-      "authors": "AH Artiles, A Sinha, M Weiss, A Goyal, N Rahaman - arXiv preprint arXiv:2611.41328, 2026",
-      "snippet": "AI agents act in the real world, where decisions require balancing long-term planning against short-term execution, reasoning under uncertainty, and adapting to a changing environment and other agents. Competitive games offer a non-saturating …",
-      "kind": "Related",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-06",
-      "nr": "na"
-    },
-    {
-      "title": "Robust LLM-based User Simulation With Trained Latent-State Dynamics",
-      "url": "https://arxiv.org/pdf/2612.02238",
-      "authors": "M Mladenov, J Jeong, H Pham, A Subbiah, C Boutilier - arXiv preprint arXiv …, 2026",
-      "snippet": "User simulators for training and evaluating LLM-based conversational agents must perform well off-policy (ie, when facing novel agents). Recent work has argued that explicitly modeling user latent state can improve simulator fidelity and off-policy …",
-      "kind": "Related",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-06",
-      "nr": "na"
-    },
-    {
-      "title": "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems",
-      "url": "https://arxiv.org/pdf/2611.12856",
-      "authors": "Z Jiang, F Niu, B Peng, H Qian, W Li, D Hong, M Gao… - arXiv preprint arXiv …, 2026",
-      "snippet": "Large language model agents are increasingly deployed as multi-agent systems rather than as a standalone model operating within a single context. Recent agent harnesses allow the model to instantiate worker agents and to author the executable …",
-      "kind": "Related",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-06",
-      "nr": "na"
-    },
-    {
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "url": "https://arxiv.org/pdf/2611.35062",
-      "authors": "Z Team, Z Zhang, X Kong, S Yang, L Huang, M Li… - arXiv preprint arXiv …, 2026",
-      "snippet": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-05",
-      "nr": "na"
-    },
-    {
-      "title": "From the fluency fallacy to the micro-to-macro validity gap: opportunities and pitfalls of LLMs in social simulation",
-      "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1988865/pdf",
-      "authors": "P Taillandier, JD Zucker, A Grignard, B Gaudou… - Frontiers in Artificial …, 2026",
-      "snippet": "The integration of Large Language Models (LLMs) into social simulation has generated considerable enthusiasm, but also raises substantial methodological and epistemological challenges. This critical review examines the use of LLMs as cognitive or decision-making components of simulated agents from a computational social science perspective. Rather than treating the psychological evaluation of LLMs as separate from simulation mechanics, we argue that their behavioral and …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-05",
-      "q": "Q1",
-      "sjr": 1.01,
-      "qcat": "Artificial Intelligence"
-    },
-    {
-      "title": "Why Policy Prompts Are Not Enough: Learning Decision Playbooks for Fair and Auditable LLM Governance",
-      "url": "https://arxiv.org/pdf/2611.36355",
-      "authors": "S Badhe, P Tiwari - arXiv preprint arXiv:2611.36355, 2026",
-      "snippet": "Large language models (LLMs) are widely used to enforce written policies in content moderation, legal compliance, and safety governance. In practice, practitioners place the official policy document directly into the model's Policy Prompt and run a frozen Evaluation Model as a zero-shot classifier. However, high-level policy text leaves real-world edge cases, dialect nuances, and statutory exceptions underspecified, leading to low accuracy and high false-positive rates on protected subgroups and …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-05",
-      "nr": "na"
-    },
-    {
-      "title": "从微观对齐到宏观涌现: 基于大语言模型的智能体信任博弈",
-      "url": "https://www.society.shu.edu.cn/CN/Y2026/V46/I5/141",
-      "authors": "郑彦， 洪岩璧 - 社会杂志, 2026",
-      "snippet": "大语言模型(LLM) 的发展为基于智能体的建模(ABM) 提供了新契机. 本研究基于科尔曼“宏观—微观—宏观” 逻辑链, 以直播带货中的信任博弈为例, 探讨LLM-ABM 的适用性和边界. 研究发现, 首先, 在微观对齐方面, LLM 智能体在特定提示与设定下能呈现相对稳定的决策机制, 但其结果存在跨模型间差异, 且与真实的人类输出存在偏差, 因而直接使用LLM 在方法上存在风险. 其次, 经验校准可使LLM 生成更加符合社会规律的微观机制, 经验数据的微调对LLM 的信度至关重要. 第三, LLM-ABM 与传统ABM …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-05",
-      "nr": "na"
-    },
-    {
-      "title": "Research methods on persuasive technology in human–AI communication",
-      "url": "https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.4324/9781003540335-16&type=chapterpdf",
-      "authors": "CY Song - Persuasive Technology in the Age of Human-AI …",
-      "snippet": "This chapter provides a comprehensive methodological framework for studying persuasive technology in human-AI communication. As artificial intelligence increasingly mediates social interaction, understanding how it shapes attitudes, behaviors, and decision-making requires research approaches that are both rigorous and methodologically diverse—since the choice of method itself shapes what can be known about AI-mediated persuasion. The chapter systematically reviews eight …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-05",
       "nr": "na"
     }
   ]
