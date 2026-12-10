@@ -586,7 +586,45 @@
     {
       "topic": "ICML",
       "query": "s2:ICML",
-      "papers": []
+      "papers": [
+        {
+          "title": "Balancing Efficiency and Expressiveness: Subgraph GNNs with Walk-Based Centrality",
+          "authors": "Southern, J., Eitan, Y., Bar-Shalom, G., Bronstein, M., Maron, H., & Frasca, F.",
+          "year": 2025,
+          "venue": "International Conference on Machine Learning",
+          "url": "https://doi.org/10.48550/arXiv.2501.03113",
+          "cites": 10,
+          "crank": "A*"
+        },
+        {
+          "title": "High-dimensional Clustering onto Hamiltonian Cycle",
+          "authors": "Huang, T., Cheng, S., Li, S., & Zhang, Z.",
+          "year": 2023,
+          "venue": "International Conference on Machine Learning",
+          "url": "https://doi.org/10.48550/arXiv.2304.14531",
+          "cites": 12,
+          "crank": "A*"
+        },
+        {
+          "title": "High-Dimensional Tensor Regression With Oracle Properties",
+          "authors": "Wang, W., Shi, Y., & Zhao, Z.",
+          "year": 2025,
+          "venue": "International Conference on Machine Learning",
+          "url": "https://www.semanticscholar.org/paper/000e9fb2207f1e40b2195a4d376d8ff46eb54bb7",
+          "cites": 0,
+          "crank": "A*"
+        },
+        {
+          "title": "The Number of Trials Matters in Infinite-Horizon General-Utility Markov Decision Processes",
+          "authors": "Santos, P. P., Sardinha, A., & Melo, F. S.",
+          "year": 2024,
+          "venue": "International Conference on Machine Learning",
+          "url": "https://doi.org/10.48550/arXiv.2409.15128",
+          "cites": 3,
+          "crank": "A*"
+        }
+      ],
+      "count": 7324
     },
     {
       "topic": "ICLR",
