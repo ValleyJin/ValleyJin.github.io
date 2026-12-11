@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "source": "arXiv + OpenAlex + Semantic Scholar",
   "topics": {
     "Deep persona": {
@@ -84,9 +84,9 @@
           "venue": "International Conference on Learning Representations",
           "topic": "Deep persona",
           "arxiv": "2506.19823",
-          "cites": 208,
+          "cites": 213,
           "key": true,
-          "fwci": 85.4,
+          "fwci": 84.64,
           "pct": 1,
           "crank": "A*"
         },
@@ -455,7 +455,7 @@
           "year": 2026,
           "venue": "arXiv",
           "url": "https://arxiv.org/abs/2610.24628",
-          "cites": 30,
+          "cites": 32,
           "pubdate": "2026-10-17",
           "arxiv": "2610.24628",
           "doi": "10.48550/arxiv.2610.24628",
@@ -647,21 +647,6 @@
           "nr": "na"
         },
         {
-          "title": "PA-KGA: Prompt-Anchored Knowledge-Gap Alignment for Persona-Consistent Multi-Turn Dialogue",
-          "authors": "T Lin, Y Xu, J Nie, et al.",
-          "year": 2026,
-          "venue": "International Conference on Machine Learning, Big Data and Business Intelligence (MLBDBI)",
-          "url": "https://doi.org/10.1109/MLBDBI71498.2026.11808892",
-          "cites": 0,
-          "pubdate": "2026-10-01",
-          "arxiv": null,
-          "doi": "10.1109/mlbdbi71498.2026.11808892",
-          "cited_key": "Persona-Aware Alignment Framework for Personalized Dialogue ",
-          "first_seen": "2026-12-10",
-          "fwci": 0.0,
-          "crank": "A*"
-        },
-        {
           "title": "LLM Persona Unlearning",
           "authors": "K Li, Z Shi, Q Wang, et al.",
           "year": 2026,
@@ -702,9 +687,23 @@
           "cited_key": "Persona Features Control Emergent Misalignment",
           "first_seen": "2026-12-10",
           "nr": "na"
+        },
+        {
+          "title": "Aligned Data Can Induce Misalignment via Context Confusion",
+          "authors": "Y Bakman, D Yaldiz, B Askin, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2609.38379",
+          "cites": 1,
+          "pubdate": "2026-09-29",
+          "arxiv": "2609.38379",
+          "doi": "10.48550/arxiv.2609.38379",
+          "cited_key": "Persona Features Control Emergent Misalignment",
+          "first_seen": "2026-12-11",
+          "nr": "na"
         }
       ],
-      "n_citing": 332,
+      "n_citing": 314,
       "query": "persona generation"
     },
     "gABM": {
@@ -729,7 +728,7 @@
           "venue": "arXiv",
           "topic": "gABM",
           "arxiv": "2312.03664",
-          "cites": 234,
+          "cites": 237,
           "key": true,
           "nr": "na"
         },
@@ -753,7 +752,7 @@
           "venue": "arXiv",
           "topic": "gABM",
           "arxiv": "2311.06957",
-          "cites": 55,
+          "cites": 56,
           "key": true,
           "nr": "na"
         },
@@ -789,7 +788,7 @@
           "venue": "RePEc: Research Papers in Economics",
           "topic": "gABM",
           "arxiv": "2307.04986",
-          "cites": 136,
+          "cites": 137,
           "key": true,
           "nr": "na"
         },
@@ -849,7 +848,7 @@
           "venue": "arXiv",
           "topic": "gABM",
           "arxiv": "2504.03274",
-          "cites": 70,
+          "cites": 72,
           "key": true,
           "nr": "na"
         },
@@ -986,23 +985,6 @@
           "qcat": "Computer Science (miscellaneous)"
         },
         {
-          "title": "u\n TECH-Population: Synthetic population generation with housing assignment",
-          "authors": "C Avcı, C Huang, N Kunz, et al.",
-          "year": 2026,
-          "venue": "Environment and Planning B Urban Analytics and City Science",
-          "url": "https://doi.org/10.1177/23998083261516167",
-          "cites": 0,
-          "pubdate": "2026-12-07",
-          "arxiv": null,
-          "doi": "10.1177/23998083261516167",
-          "cited_key": "Scalable Population Synthesis with Deep Generative Modeling",
-          "first_seen": "2026-12-10",
-          "fwci": 0.0,
-          "q": "Q1",
-          "sjr": 1.02,
-          "qcat": "Architecture"
-        },
-        {
           "title": "Precomputed Spatial Context for Urban Agent-Based Models: Runtime Gains and Output Trade-Offs",
           "authors": "P Atchade-Adelomou, A Mora-Carrero, L Pastor, et al.",
           "year": 2026,
@@ -1018,6 +1000,24 @@
           "q": "Q1",
           "sjr": 0.71,
           "qcat": "Earth and Planetary Sciences (miscellaneous)"
+        },
+        {
+          "title": "AI-Augmented Cyber-Social Dynamics and Collective Decision-Making: A Survey",
+          "authors": "M Feng, Z Zeng, Q Li, et al.",
+          "year": 2026,
+          "venue": "IEEE Transactions on Systems Man and Cybernetics Systems",
+          "url": "https://doi.org/10.1109/TSMC.2026.3735697",
+          "cites": 6,
+          "pubdate": "2026-12-01",
+          "arxiv": null,
+          "doi": "10.1109/tsmc.2026.3735697",
+          "cited_key": "Generative agent-based modeling with actions grounded in phy",
+          "first_seen": "2026-12-11",
+          "fwci": 5.65,
+          "pct": 10,
+          "q": "Q1",
+          "sjr": 2.81,
+          "qcat": "Computer Science Applications"
         },
         {
           "title": "Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program",
@@ -1250,13 +1250,13 @@
           "year": 2026,
           "venue": "Nature Computational Science",
           "url": "https://doi.org/10.1038/s43588-026-01080-z",
-          "cites": 1,
+          "cites": 2,
           "pubdate": "2026-11-16",
           "arxiv": null,
           "doi": "10.1038/s43588-026-01080-z",
           "cited_key": "Generative Agent-Based Modeling: Unveiling Social System Dyn",
           "first_seen": "2026-12-06",
-          "fwci": 0.94,
+          "fwci": 1.85,
           "q": "Q1",
           "sjr": 4.25,
           "qcat": "Computer Networks and Communications"
@@ -1290,23 +1290,6 @@
           "nr": "na"
         },
         {
-          "title": "Generation and Validation of Driver Personas Using Local Language Models for Multi-Agent Traffic Microsimulation Supporting Sustainable Transport Planning",
-          "authors": "M Rychlicki, Z Kasprzyk",
-          "year": 2026,
-          "venue": "Sustainability",
-          "url": "https://doi.org/10.3390/su182111411",
-          "cites": 0,
-          "pubdate": "2026-11-09",
-          "arxiv": null,
-          "doi": "10.3390/su182111411",
-          "cited_key": "Scalable Population Synthesis with Deep Generative Modeling",
-          "first_seen": "2026-12-09",
-          "fwci": 0.0,
-          "q": "Q1",
-          "sjr": 0.75,
-          "qcat": "Geography, Planning and Development"
-        },
-        {
           "title": "GARP: Real-Time Generative Agents on Local Hardware in a Game Engine",
           "authors": "P Molino, P Chia, F Bianchi, et al.",
           "year": 2026,
@@ -1333,23 +1316,6 @@
           "cited_key": "Generative agent-based modeling with actions grounded in phy",
           "first_seen": "2026-12-08",
           "nr": "na"
-        },
-        {
-          "title": "Canadian residential occupancy schedules from four time-use cycles (2005–2022) and a hindcast-tested projection to 2025",
-          "authors": "O Iseri, C Hachem-Vermette",
-          "year": 2026,
-          "venue": "Journal of Building Performance Simulation",
-          "url": "https://doi.org/10.1080/19401493.2026.2747903",
-          "cites": 0,
-          "pubdate": "2026-11-05",
-          "arxiv": null,
-          "doi": "10.1080/19401493.2026.2747903",
-          "cited_key": "Scalable Population Synthesis with Deep Generative Modeling",
-          "first_seen": "2026-12-09",
-          "fwci": 0.0,
-          "q": "Q1",
-          "sjr": 0.67,
-          "qcat": "Architecture"
         },
         {
           "title": "Cultural Adaptation within Repeated Social Interactions",
@@ -1508,23 +1474,6 @@
           "nr": "na"
         },
         {
-          "title": "Synthetic Transit Trip-Record Generation Using Deep Generative Models for Travel Demand Modeling",
-          "authors": "P Jha, R Jaiswal, R Yadav, et al.",
-          "year": 2026,
-          "venue": "Big Data and Cognitive Computing",
-          "url": "https://doi.org/10.3390/bdcc10100354",
-          "cites": 0,
-          "pubdate": "2026-10-20",
-          "arxiv": null,
-          "doi": "10.3390/bdcc10100354",
-          "cited_key": "Scalable Population Synthesis with Deep Generative Modeling",
-          "first_seen": "2026-12-09",
-          "fwci": 0.0,
-          "q": "Q1",
-          "sjr": 1.03,
-          "qcat": "Artificial Intelligence"
-        },
-        {
           "title": "Inspectable LLM-Simulated Participants for Qualitative Interview Rehearsal",
           "authors": "H Zhang, Q Hu, Z Zhang, et al.",
           "year": 2026,
@@ -1539,21 +1488,63 @@
           "nr": "na"
         },
         {
-          "title": "Scam Town: Can Scam Education Spread Like a Vaccine?",
-          "authors": "S Ren, T Duong, X Shen, et al.",
+          "title": "LLM Evolution in a Simple Simulated Market",
+          "authors": "C Pilgrim, C Krupenye, D Biro, et al.",
           "year": 2026,
           "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.25040",
+          "url": "https://arxiv.org/abs/2610.24033",
           "cites": 0,
-          "pubdate": "2026-10-18",
-          "arxiv": "2610.25040",
-          "doi": "10.48550/arxiv.2610.25040",
-          "cited_key": "Epidemic Modeling with Generative Agents",
-          "first_seen": "2026-12-10",
+          "pubdate": "2026-10-16",
+          "arxiv": "2610.24033",
+          "doi": "10.48550/arxiv.2610.24033",
+          "cited_key": "Generative agent-based modeling with actions grounded in phy",
+          "first_seen": "2026-12-11",
+          "nr": "na"
+        },
+        {
+          "title": "From Caricature to Collective Artifact: How Persona Construction Drives Polarization in Generative Social Simulations",
+          "authors": "D Michailidis, P Törnberg, F Santos",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.16498",
+          "cites": 1,
+          "pubdate": "2026-10-12",
+          "arxiv": "2610.16498",
+          "doi": "10.48550/arxiv.2610.16498",
+          "cited_key": "Agent-Based Modelling Meets Generative AI in Social Network ",
+          "first_seen": "2026-12-11",
+          "nr": "na"
+        },
+        {
+          "title": "Vision: \"What Don't I Know About User's Preferences?\" How Uncertainty Estimation Improves Proactive Assistant Alignment",
+          "authors": "Z An, Z Xuan, Y Yang, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.15948",
+          "cites": 0,
+          "pubdate": "2026-10-11",
+          "arxiv": "2610.15948",
+          "doi": "10.1145/3798063.3839206",
+          "cited_key": "Design and Evaluation of Generative Agent-based Platform for",
+          "first_seen": "2026-12-11",
+          "nr": "na"
+        },
+        {
+          "title": "OpenSocialJax: Evaluating Social Adaptation in Sequential Social Dilemmas with Open-Ended Environmental Dynamics",
+          "authors": "Z Guo, M Fang, J Leibo, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.13710",
+          "cites": 0,
+          "pubdate": "2026-10-09",
+          "arxiv": "2610.13710",
+          "doi": "10.48550/arxiv.2610.13710",
+          "cited_key": "Generative agent-based modeling with actions grounded in phy",
+          "first_seen": "2026-12-11",
           "nr": "na"
         }
       ],
-      "n_citing": 537,
+      "n_citing": 381,
       "query": "social simulations"
     }
   }
