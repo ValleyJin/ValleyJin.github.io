@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "field": "Computer Science · AI & databases",
   "topics": [
     {
@@ -55,7 +55,7 @@
           "qcat": "Applied Mathematics"
         }
       ],
-      "count": 15228
+      "count": 15408
     },
     {
       "topic": "gABM",
@@ -67,8 +67,8 @@
           "year": 2024,
           "venue": "System Dynamics Review",
           "url": "https://doi.org/10.1002/sdr.1761",
-          "cites": 157,
-          "fwci": 12.11,
+          "cites": 158,
+          "fwci": 12.18,
           "pct": 1,
           "q": "Q1",
           "sjr": 1.1,
@@ -104,14 +104,14 @@
           "venue": "EPJ Data Science",
           "url": "https://doi.org/10.1140/epjds/s13688-025-00593-3",
           "cites": 8,
-          "fwci": 5.28,
+          "fwci": 5.3,
           "pct": 10,
           "q": "Q2",
           "sjr": 0.65,
           "qcat": "Computational Mathematics"
         }
       ],
-      "count": 81251
+      "count": 82253
     },
     {
       "topic": "Graph database",
@@ -162,7 +162,7 @@
           "nr": "na"
         }
       ],
-      "count": 168996
+      "count": 170544
     },
     {
       "topic": "Memory in Agentic AI",
@@ -207,7 +207,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 104968
+      "count": 106275
     },
     {
       "topic": "LLM inference serving",
@@ -219,8 +219,8 @@
           "year": 2024,
           "venue": "IEEE Computer Architecture Letters",
           "url": "https://doi.org/10.1109/lca.2024.3406038",
-          "cites": 70,
-          "fwci": 12.64,
+          "cites": 71,
+          "fwci": 12.8,
           "pct": 1,
           "q": "Q2",
           "sjr": 0.54,
@@ -244,7 +244,7 @@
           "venue": "IEEE Transactions on Services Computing",
           "url": "https://doi.org/10.1109/tsc.2026.3670011",
           "cites": 17,
-          "fwci": 31.61,
+          "fwci": 31.42,
           "pct": 1,
           "q": "Q1",
           "sjr": 1.6,
@@ -264,7 +264,7 @@
           "qcat": "Computer Networks and Communications"
         }
       ],
-      "count": 12055
+      "count": 12178
     },
     {
       "topic": "Ethereum Layer-2",
@@ -315,7 +315,7 @@
           "nr": "na"
         }
       ],
-      "count": 919
+      "count": 931
     },
     {
       "topic": "Zero-knowledge proofs (ZKP)",
@@ -350,8 +350,8 @@
           "year": 2026,
           "venue": "Artificial Intelligence Review",
           "url": "https://doi.org/10.1007/s10462-026-11557-y",
-          "cites": 95,
-          "fwci": 97.81,
+          "cites": 96,
+          "fwci": 97.32,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.64,
@@ -364,14 +364,14 @@
           "venue": "IEEE Transactions on Big Data",
           "url": "https://doi.org/10.1109/tbdata.2024.3403370",
           "cites": 98,
-          "fwci": 7.67,
+          "fwci": 7.65,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.53,
           "qcat": "Information Systems"
         }
       ],
-      "count": 77282
+      "count": 78224
     },
     {
       "topic": "Graph neural networks (GNN)",
@@ -384,7 +384,7 @@
           "venue": "IEEE Transactions on Knowledge and Data Engineering",
           "url": "https://doi.org/10.1109/tkde.2026.3680353",
           "cites": 345,
-          "fwci": 98.04,
+          "fwci": 97.82,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.02,
@@ -396,12 +396,25 @@
           "year": 2024,
           "venue": "Artificial Intelligence Review",
           "url": "https://doi.org/10.1007/s10462-024-10808-0",
-          "cites": 143,
-          "fwci": 11.04,
+          "cites": 144,
+          "fwci": 11.09,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.64,
           "qcat": "Artificial Intelligence"
+        },
+        {
+          "title": "Survey on Graph Neural Networks",
+          "authors": "Gkarmpounis, G., Vranis, C., Vretos, N., & Daras, P.",
+          "year": 2024,
+          "venue": "IEEE Access",
+          "url": "https://doi.org/10.1109/access.2024.3456913",
+          "cites": 59,
+          "fwci": 4.61,
+          "pct": 10,
+          "q": "Q1",
+          "sjr": 0.88,
+          "qcat": "Computer Science (miscellaneous)"
         },
         {
           "title": "A Survey of Graph Neural Networks for Social Recommender Systems",
@@ -415,22 +428,9 @@
           "q": "Q1",
           "sjr": 5.99,
           "qcat": "Computer Science (miscellaneous)"
-        },
-        {
-          "title": "Survey on Graph Neural Networks",
-          "authors": "Gkarmpounis, G., Vranis, C., Vretos, N., & Daras, P.",
-          "year": 2024,
-          "venue": "IEEE Access",
-          "url": "https://doi.org/10.1109/access.2024.3456913",
-          "cites": 58,
-          "fwci": 4.53,
-          "pct": 10,
-          "q": "Q1",
-          "sjr": 0.88,
-          "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 279349
+      "count": 281918
     },
     {
       "topic": "Ontology",
@@ -479,7 +479,7 @@
           "nr": "na"
         }
       ],
-      "count": 36301
+      "count": 36800
     },
     {
       "topic": "AI governance",
@@ -491,8 +491,8 @@
           "year": 2025,
           "venue": "Transactions on machine learning research",
           "url": "https://doi.org/10.48550/arxiv.2407.14981",
-          "cites": 191,
-          "fwci": 29.13,
+          "cites": 192,
+          "fwci": 29.27,
           "pct": 1,
           "q": "Q2",
           "sjr": 0.74,
@@ -504,8 +504,8 @@
           "year": 2024,
           "venue": "Scientific Reports",
           "url": "https://doi.org/10.1038/s41598-024-71761-0",
-          "cites": 146,
-          "fwci": 11.41,
+          "cites": 147,
+          "fwci": 11.4,
           "pct": 1,
           "q": "Q1",
           "sjr": 0.89,
@@ -517,8 +517,8 @@
           "year": 2025,
           "venue": "IEEE Access",
           "url": "https://doi.org/10.1109/access.2025.3598023",
-          "cites": 66,
-          "fwci": 11.2,
+          "cites": 67,
+          "fwci": 11.13,
           "pct": 1,
           "q": "Q1",
           "sjr": 0.88,
@@ -530,15 +530,15 @@
           "year": 2024,
           "venue": "Communication Research and Practice",
           "url": "https://doi.org/10.1080/22041451.2024.2391204",
-          "cites": 71,
-          "fwci": 48.03,
+          "cites": 73,
+          "fwci": 48.94,
           "pct": 1,
           "q": "Q2",
           "sjr": 0.55,
           "qcat": "Communication"
         }
       ],
-      "count": 150150
+      "count": 152180
     },
     {
       "topic": "NeurIPS",
@@ -581,50 +581,12 @@
           "crank": "A*"
         }
       ],
-      "count": 13698
+      "count": 13699
     },
     {
       "topic": "ICML",
       "query": "s2:ICML",
-      "papers": [
-        {
-          "title": "Balancing Efficiency and Expressiveness: Subgraph GNNs with Walk-Based Centrality",
-          "authors": "Southern, J., Eitan, Y., Bar-Shalom, G., Bronstein, M., Maron, H., & Frasca, F.",
-          "year": 2025,
-          "venue": "International Conference on Machine Learning",
-          "url": "https://doi.org/10.48550/arXiv.2501.03113",
-          "cites": 10,
-          "crank": "A*"
-        },
-        {
-          "title": "High-dimensional Clustering onto Hamiltonian Cycle",
-          "authors": "Huang, T., Cheng, S., Li, S., & Zhang, Z.",
-          "year": 2023,
-          "venue": "International Conference on Machine Learning",
-          "url": "https://doi.org/10.48550/arXiv.2304.14531",
-          "cites": 12,
-          "crank": "A*"
-        },
-        {
-          "title": "High-Dimensional Tensor Regression With Oracle Properties",
-          "authors": "Wang, W., Shi, Y., & Zhao, Z.",
-          "year": 2025,
-          "venue": "International Conference on Machine Learning",
-          "url": "https://www.semanticscholar.org/paper/000e9fb2207f1e40b2195a4d376d8ff46eb54bb7",
-          "cites": 0,
-          "crank": "A*"
-        },
-        {
-          "title": "The Number of Trials Matters in Infinite-Horizon General-Utility Markov Decision Processes",
-          "authors": "Santos, P. P., Sardinha, A., & Melo, F. S.",
-          "year": 2024,
-          "venue": "International Conference on Machine Learning",
-          "url": "https://doi.org/10.48550/arXiv.2409.15128",
-          "cites": 3,
-          "crank": "A*"
-        }
-      ],
-      "count": 7324
+      "papers": []
     },
     {
       "topic": "ICLR",
@@ -718,7 +680,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 11418
+      "count": 11419
     },
     {
       "topic": "AAAI",
@@ -761,7 +723,7 @@
           "crank": "A*"
         }
       ],
-      "count": 12340
+      "count": 12341
     },
     {
       "topic": "IJCAI",
@@ -945,7 +907,7 @@
           "year": 2024,
           "venue": "European Conference on Computer Vision",
           "url": "https://doi.org/10.48550/arXiv.2406.01597",
-          "cites": 124,
+          "cites": 125,
           "q": "Q4",
           "sjr": 0.1,
           "qcat": "Literature and Literary Theory"
