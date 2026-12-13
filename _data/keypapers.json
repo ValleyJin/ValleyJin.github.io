@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "source": "arXiv + OpenAlex + Semantic Scholar",
   "topics": {
     "Deep persona": {
@@ -702,7 +702,7 @@
           "nr": "na"
         }
       ],
-      "n_citing": 447,
+      "n_citing": 443,
       "query": "persona generation"
     },
     "gABM": {
@@ -1079,6 +1079,37 @@
           "q": "Q1",
           "sjr": 0.9,
           "qcat": "Archeology"
+        },
+        {
+          "title": "Safe policy scheduling for coordinated prosumer-to-prosumer energy trading in multi-carrier energy systems",
+          "authors": "S Li, S Song",
+          "year": 2026,
+          "venue": "Sustainable Energy Grids and Networks",
+          "url": "https://doi.org/10.1016/j.segan.2026.102600",
+          "cites": 0,
+          "pubdate": "2026-12-01",
+          "arxiv": null,
+          "doi": "10.1016/j.segan.2026.102600",
+          "cited_key": "Empowering Economic Simulation for Massively Multiplayer Onl",
+          "first_seen": "2026-12-13",
+          "fwci": 0.0,
+          "q": "Q1",
+          "sjr": 1.24,
+          "qcat": "Control and Systems Engineering"
+        },
+        {
+          "title": "PoliticalSim: Multi-Layer Political Dynamics Simulation by LLM Agents",
+          "authors": "E Onami, T Takayanagi, R Mori, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.39340",
+          "cites": 0,
+          "pubdate": "2026-11-29",
+          "arxiv": "2611.39340",
+          "doi": null,
+          "cited_key": "Empowering Economic Simulation for Massively Multiplayer Onl",
+          "first_seen": "2026-12-13",
+          "nr": "na"
         },
         {
           "title": "Language-Action Decoupling: Speech as a Weak Proxy for Action in LLM Hierarchies",
@@ -1522,38 +1553,10 @@
           "q": "Q1",
           "sjr": 1.03,
           "qcat": "Artificial Intelligence"
-        },
-        {
-          "title": "Inspectable LLM-Simulated Participants for Qualitative Interview Rehearsal",
-          "authors": "H Zhang, Q Hu, Z Zhang, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.27333",
-          "cites": 0,
-          "pubdate": "2026-10-19",
-          "arxiv": "2610.27333",
-          "doi": "10.48550/arxiv.2610.27333",
-          "cited_key": "Design and Evaluation of Generative Agent-based Platform for",
-          "first_seen": "2026-12-06",
-          "nr": "na"
-        },
-        {
-          "title": "Scam Town: Can Scam Education Spread Like a Vaccine?",
-          "authors": "S Ren, T Duong, X Shen, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.25040",
-          "cites": 0,
-          "pubdate": "2026-10-18",
-          "arxiv": "2610.25040",
-          "doi": "10.48550/arxiv.2610.25040",
-          "cited_key": "Epidemic Modeling with Generative Agents",
-          "first_seen": "2026-12-12",
-          "nr": "na"
         }
       ],
-      "n_citing": 535,
-      "query": "generative"
+      "n_citing": 539,
+      "query": "social simulations"
     }
   }
 }
