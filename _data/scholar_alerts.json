@@ -1,7 +1,209 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "source": "Google Scholar alerts (email)",
   "items": [
+    {
+      "title": "On the use of artificial intelligence and machine learning for official statistics",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/cjs.70097",
+      "authors": "AC Haensch, D Haziza - Canadian Journal of Statistics, 2026",
+      "snippet": "In this short article, we review how artificial intelligence (AI) and machine learning (ML) are being used in official statistics. We discuss recent applications in survey methodology, including questionnaire development, interviewing, translation and coding of open‐ended responses. We then examine their role in survey statistics for imputation, weighting, model‐assisted estimation, small area estimation and data integration. We highlight key challenges related to bias and uncertainty quantification …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-13",
+      "q": "Q2",
+      "sjr": 0.65,
+      "qcat": "Statistics and Probability"
+    },
+    {
+      "title": "Understanding the Divergence Between Human and Synthetic Participants in Privacy Research",
+      "url": "https://arxiv.org/pdf/2612.06451",
+      "authors": "MR Reza, E Celebi, WGS Vinning, RG Anaraky - arXiv preprint arXiv:2612.06451, 2026",
+      "snippet": "LLM-based synthetic audiences are increasingly proposed as substitutes or complements to human participants, but their fidelity across different forms of evidence remains uncertain. We conduct a replication-style evaluation of a smart-home privacy experiment using 130 participant-matched LLM agents across five models and three persona-grounding strategies (15 configurations). We assess fidelity at three levels: response distributions, experimental manipulation effects, and …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-13",
+      "nr": "na"
+    },
+    {
+      "title": "Listening and Simulating: Connecting Human Experiences into Building Design and Operation",
+      "url": "https://mavmatrix.uta.edu/cgi/viewcontent.cgi?article=1015&context=civilengineering_dissertations2",
+      "authors": "ST McCullough - 2026",
+      "snippet": "Occupants are the human experience of a building, and how they behave decides much of the energy that a home uses. However, building energy modeling (BEM) still represents the people in a home as fixed schedules, as there is no practical method of observing how households behave in their own homes. This research connects two ways of bringing human experiences into building design and operation. The first is listening, in which surveys, time-use diaries, and metered homes record what …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-13",
+      "nr": "na"
+    },
+    {
+      "title": "Recordar es regenerar",
+      "url": "https://crisolmedo.com/research/DM-2026-15-ES.pdf",
+      "authors": "C Olmedo - 2026",
+      "snippet": "Los sistemas de memoria para agentes conversacionales guardan fragmentos y los recuperan por parecido. El cerebro no funciona así: codifica con un índice, reactiva lo importante durante el sueño, lo integra poco a poco en un conocimiento más general, poda lo que sobra, reconstruye cada recuerdo al evocarlo y olvida de forma activa. Esta tesis de desarrollo sostiene que una memoria artificial regenerativa, que se reconstruye, consolida y olvida por ciclos a partir de un registro firmado que …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-13",
+      "nr": "na"
+    },
+    {
+      "title": "EPCS-Net: SAM-guided multi-scale semantic nuclei segmentation and exploratory phenotypic​​ profiling for pan-cancer analysis",
+      "url": "https://www.nature.com/articles/s41598-026-79566-z_reference.pdf",
+      "authors": "SV Shinde, PS Warade, LA Gabralla, AP Ahirrao… - Scientific Reports, 2026",
+      "snippet": "Nuclei segmentation in H&E images underlies quantitative pathology. We study binary semantic segmentation, with no per-nucleus identity, and propose EPCS-Net, which injects frozen Segment Anything Model (SAM) features at four scales of a DoubleConv local encoder through an Adaptive Cross-stream Fusion Block and is trained with an asymmetric Focal Tversky loss. All eight models were trained from the same five seeds (three tissue-stratified folds on CryoNuSeg), with the checkpoint …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-13",
+      "q": "Q1",
+      "sjr": 0.89,
+      "qcat": "Multidisciplinary"
+    },
+    {
+      "title": "AI-Powered Support for Mild Cognitive Impairment and Dementia: Scoping Review",
+      "url": "https://aging.jmir.org/2026/1/e94726",
+      "authors": "A Alqadri, F Beaton, Y Moshfeghi - JMIR Aging, 2026",
+      "snippet": "Background AI has emerged as a promising technology in health care, offering potential benefits in assessment, diagnosis, drug discovery, and clinical trials for various diseases. Dementia, an incurable condition characterized by progressive cognitive decline, remains a major neurodegenerative disorder with no effective treatment to slow its progression. This scoping review maps AI-powered applications as interventions to support individuals with dementia and individuals with mild …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-13",
+      "q": "Q1",
+      "sjr": 1.25,
+      "qcat": "Geriatrics and Gerontology"
+    },
+    {
+      "title": "Organizational sustainability as a stress test for LLMs' representation of complex concepts",
+      "url": "https://link.springer.com/article/10.1007/s11135-026-03135-9",
+      "authors": "K Walecka-Jankowska, A Wasilewski… - Quality & Quantity, 2026",
+      "snippet": "Large language models (LLMs) are increasingly used as sources of explanation and decision support in education and organizational practice, yet little is known about how they represent complex and contested management concepts. This study examines organizational sustainability as a stress test for LLMs' ability to generate theoretically grounded representations of multidimensional and tension-laden knowledge. A series of systematically designed case-study generation experiments …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-13",
+      "q": "Q1",
+      "sjr": 0.83,
+      "qcat": "Social Sciences (miscellaneous)"
+    },
+    {
+      "title": "It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication",
+      "url": "https://arxiv.org/pdf/2612.11555",
+      "authors": "P Wang, D Marshall, A Karlson, GE Kawas, A Brown… - arXiv preprint arXiv …, 2026",
+      "snippet": "AI agents are increasingly able to emulate individuals, offering new ways to communicate with others and reflect on oneself. Realizing this vision hinges on understanding how people perceive mimetic agents built to represent them: whether they feel accurately represented, sense the agent as an extension of themselves, and are willing to be represented by it. In this work, we explored how users come to perceive their mimetic agents through auditing hypothetical social responses …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-13",
+      "nr": "na"
+    },
+    {
+      "title": "Characterizing the Aesthetic Defaults of Generative Image Models",
+      "url": "https://arxiv.org/pdf/2612.07254",
+      "authors": "M Bohacek, R Panda, D Fein, A Singhal, M Fiore… - arXiv preprint arXiv …, 2026",
+      "snippet": "Contemporary text-to-image (T2I) models are widely observed to exhibit a recognizable, model-specific look even when prompted without stylistic instruction (eg, the so-called``Midjourney look''). However, this default aesthetic has not been explicitly characterized; existing T2I evaluations measure realism, prompt adherence, or pairwise preference, but do not describe what that look actually consists of. We address this with LouvreSAE, a sparse autoencoder over CLIP image …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-13",
+      "nr": "na"
+    },
+    {
+      "title": "RealityGraph: Semantic Scene Graphs with Rich Object Relationships in Augmented Reality",
+      "url": "https://arxiv.org/pdf/2612.06614",
+      "authors": "M Pabst, J Kolberg, V Biener, TT Ponbagavathi, S Mori… - arXiv preprint arXiv …, 2026",
+      "snippet": "Augmented reality (AR) requires advanced scene understanding to enable context-awareness and spatially grounded interaction. Scene understanding based on machine learning has made tremendous progress, but its application in AR has been restricted mainly to interaction with individual objects. Multi-object relationships, which are essential for complex tasks and high-level reasoning, have been largely neglected. In this paper, we present RealityGraph, a novel framework that relies on a …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-13",
+      "nr": "na"
+    },
+    {
+      "title": "Awake In Vivo Electrophysiology Using Neuropixels Probes During Vestibulo-Ocular Reflex Adaptation Training in Mice",
+      "url": "https://www.jove.com/t/75105/awake-vivo-electrophysiology-using-neuropixels-probes-during",
+      "authors": "AE Redford, TL Stay - Journal of Visualized Experiments (JoVE), 2026",
+      "snippet": "This protocol describes a method for acute, high-density Neuropixels recording in awake, head-fixed mice during vestibulo-ocular reflex (VOR) adaptation training. It combines recording of cerebellar neuronal activity with Neuropixels probes, eye movements with infrared video oculography, and vestibular stimulation with motorized rotation, allowing neural activity and behavior to be measured simultaneously. The vestibulo-ocular reflex (VOR) is a well-characterized model …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-13",
+      "q": "Q2",
+      "sjr": 0.41,
+      "qcat": "Chemical Engineering (miscellaneous)"
+    },
+    {
+      "title": "Order-Marginalized Scoring for Masked Diffusion Models",
+      "url": "https://openreview.net/pdf?id=EE2N89jedk",
+      "authors": "A Deng, S Thrun - The Fortieth Annual Conference on Neural Information …",
+      "snippet": "Any-order autoregressive models are trained under an objective that is symmetric over decoding orders, but at sampling time a single order must be committed to. A common task with such models is to evaluate the log-probability of a candidate sequence. We show that this evaluation depends substantially on the decoding order used to compute it: for a model trained on a synthetic grammar, different orders yield different most-likely completions; for a model pre-trained on OpenWebText, different …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-13",
+      "nr": "na"
+    },
+    {
+      "title": "Heterointerface-engineered regulation of ion dissociation and migration in liquid stream-current generator",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2589965126001698",
+      "authors": "E Cui, Y Bu, Y Yang, D Yang, L Zhang, P Wu, F Wang… - Nano Materials Science, 2026",
+      "snippet": "Abstract Liquid Stream-Current Generators (LSCGs) are emerging water-flow-driven energy conversion devices governed by nanoscale solid-liquid interactions and ion transport in confined channels. However, conventional active layers often suffer from a trade-off between interfacial ion generation and subsequent ion transport because highly charged surfaces and low-resistance nanochannels are difficult to integrate within a single material. Here, an Al 2 O 3/UIO-66 nanocomposite active layer was …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-13",
+      "q": "Q1",
+      "sjr": 2.44,
+      "qcat": "Chemical Engineering (miscellaneous)"
+    },
+    {
+      "title": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
+      "url": "https://arxiv.org/pdf/2612.07423",
+      "authors": "JJ Rout, A Anurag - arXiv preprint arXiv:2612.07423, 2026",
+      "snippet": "Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present EdgeVDB, an open-source embedded vector database written in C++ 17 with a single C interface used by Kotlin, Swift and Python bindings. Around an HNSW index it packages lexical (BM25) and structural ranking signals, a rule-based entity graph, an object and relation store, and device-to-device …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-13",
+      "nr": "na"
+    },
+    {
+      "title": "Emptying Input Columns at a Fixed Weight Count: A Pre-Specified Placebo Test in Pruned Transformer Encoders",
+      "url": "https://arxiv.org/pdf/2612.09092",
+      "authors": "VV Dingari, AJ Scriffignano, NC Dingari - arXiv preprint arXiv:2612.09092, 2026",
+      "snippet": "Recent work treats input columns that a pruner empties, so that no kept weight reads the input (\" channel corruption\"), as harmful and designs pruning scores to avoid them. We test a narrow form of this claim at a fixed kept-weight count per matrix. One MNLI checkpoint each of DistilBERT, BERT and RoBERTa was pruned to 50-70% sparsity by magnitude or Wanda scores and repaired so that no row or column was empty. An isolate arm then emptied a random 5% of each matrix's input columns, and …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-13",
+      "nr": "na"
+    },
+    {
+      "title": "Long-Term Trends in the Incidence, Prevalence, and Burden of Stroke in Korea, 1990–2023: Changes in Premature Mortality and Disability Burden",
+      "url": "https://www.jkspm.org/journal/download_pdf.php?doi=10.13066/kspm.2026.21.4.25",
+      "authors": "DY Lee - Korean Society of Physical Medicine, 2026",
+      "snippet": "PURPOSE: This study examined the long-term trends for the incidence, prevalence, mortality, and burden of stroke in Korea from 1990 to 2023, focusing on premature mortality and nonfatal disability. METHODS: National-level estimates from the Global Burden of Disease Study 2023 were analyzed for both sexes. The absolute numbers and age-standardized rates (ASRs) for the incidence, prevalence, deaths, disability-adjusted life years (DALYs), years of life lost (YLLs), and years lived with disability …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-13",
+      "nr": "na"
+    },
+    {
+      "title": "Effects of Robot-Assisted Gait Training for Patients with Subacute Stroke on Spatiotemporal Gait Variables: A Pilot Study",
+      "url": "https://www.jkspm.org/journal/download_pdf.php?doi=10.13066/kspm.2026.21.4.143",
+      "authors": "CU Jung, HS Lee, HC Seon - Korean Society of Physical Medicine, 2026",
+      "snippet": "PURPOSE: To compare the effects of overground robot-assisted gait training, treadmill-type robot-assisted gait training, and treadmill gait training on the spatiotemporal gait variables in patients with subacute stroke. METHODS: This pilot pretest-posttest control group study included 30 inpatients with subacute stroke assigned to overground robot-assisted gait training, treadmill-type robot-assisted gait training, or treadmill gait training groups (n= 10 each). All groups received eight …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-13",
+      "nr": "na"
+    },
+    {
+      "title": "Wingwave-Coaching als Intervention für einen bewussteren und gesünderen Umgang mit dem Smartphone bei Jugendlichen und jungen Erwachsenen zwischen 15 …",
+      "url": "https://staging.wingwave.com/fileadmin/user_upload/presse/pdf/20260212_ALRAM_KATHARINA_Bachelorarbeit.pdf",
+      "authors": "KM Alram, BA BA",
+      "snippet": "Bachelorarbeit Page 1 Bachelorarbeit Internationale Hochschule Fernstudium \r\nStudiengang: Bachelor of Science – Angewandte Psychologie Wingwave-Coaching als \r\nIntervention für einen bewussteren und gesünderen Umgang mit dem Smartphone bei \r\nJugendlichen und jungen Erwachsenen zwischen 15 und 24 Jahren Verfasserin: \r\nKatharina Maria Alram, BA BA Abgabedatum: 12.02.2026 Page 2 II I Danksagung An \r\ndieser Stelle möchte ich mich bei all jenen Personen bedanken, die mich maßgeblichen …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-13",
+      "nr": "na"
+    },
+    {
+      "title": "WEAR RATE ANALYSIS OF BRAKE LINING USING LINEAR REGRESSION METHOD ON 40 TON CAPACITY DUMP TRUCKS",
+      "url": "https://prosiding.pnj.ac.id/index.php/sntm/article/download/6815/3759",
+      "authors": "D Putra, N Aisyah, FEW Winarto, R Krisnaputra - Prosiding Seminar Nasional Teknik …, 2026",
+      "snippet": "Sistem pengereman merupakan komponen kritis yang menjamin keselamatan operasi dump truck di area pertambangan terbuka. Brake lining sebagai elemen utama berpotensi mengalami penurunan ketebalan secara progresif seiring jam operasi, dan pola degradasinya kerap berbeda antar posisi roda fenomena yang dikenal sebagai keausan asimetris. Penelitian ini menyajikan analisis kuantitatif laju keausan Penelitian ini bertujuan untuk:(1) menentukan laju keausan brake lining per …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-13",
+      "nr": "na"
+    },
     {
       "title": "TradeSwarm: A Multi-agent Collaborative Quantitative Trading System",
       "url": "https://link.springer.com/chapter/10.1007/978-981-92-8233-3_7",
@@ -227,214 +429,6 @@
       "q": "Q1",
       "sjr": 4.9,
       "qcat": "Biochemistry, Genetics and Molecular Biology (miscellaneous)"
-    },
-    {
-      "title": "Modification of resin‑bonded grinding stones with magnetic fillers: Grinding performance and magnetic‑field‑driven wear‑debris control",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0301679X26014192",
-      "authors": "Y Li, W Zhang, Y Liao, D Jia, X Yang, J Wang, Y Cheng… - Tribology International, 2026",
-      "snippet": "Rail grinding inevitably generates large‑amount airborne wear debris, which poses serious threats to the health of field operators, especially in tunnel and semi‑enclosed working conditions. Source control of grinding dust by functional filler modification of resin GS provides a promising solution for clean rail maintenance. In this work, resin‑bonded GS modified by neodymium‑iron‑boron (NdFeB) and ferroferric oxide (Fe₃O₄) magnetic powders at mass fractions of 5 wt%, 10 wt% and …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-09",
-      "q": "Q1",
-      "sjr": 1.39,
-      "qcat": "Mechanical Engineering"
-    },
-    {
-      "title": "GraphISC: Enabling Out-of-Core Graph Processing with Distributed Computational Storage",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11825527/",
-      "authors": "SH Tsai, WS Lim, LC Chen, TW Kuo, YH Chang - IEEE Transactions on Computer …, 2026",
-      "snippet": "Out-of-core graph systems process large-scale graphs by storing edge data on external storage and streaming it during execution. Under synchronous semantics, recent systems use Future Value Computation (FVC) to reuse loaded edge data across iterations and reduce redundant I/O. However, existing FVC techniques remain host-centric, and their benefits diminish once graph scale exceeds the host–storage interface bandwidth. Moving graph processing into computational storage …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-09",
-      "q": "Q1",
-      "sjr": 1.24,
-      "qcat": "Computational Theory and Mathematics"
-    },
-    {
-      "title": "Impact of regional cerebrovascular disease center designation on mortality in acute stroke patients in Korea: A population-based cohort study",
-      "url": "https://www.ovid.com/jnls/md-journal/abstract/10.1097/md.0000000000051839~impact-of-regional-cerebrovascular-disease-center",
-      "authors": "YS Jang, SY Kim, EC Park - Medicine, 2026",
-      "snippet": "Medicine® Page 1 Observational Study 1 Medicine® Impact of regional cerebrovascular \r\ndisease center designation on mortality in acute stroke patients in Korea A \r\npopulation-based cohort study Yun Seo Jang, PhDa,b, Soo Young Kim, PhDb, \r\nEun-Cheol Park, MD, PhDb,c,* Abstract Stroke is a leading cause of death and disability, \r\nand timely treatment is crucial for improving patient outcomes. However, significant \r\ndisparities exist in healthcare accessibility between regions, which affect survival rates …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-09",
-      "nr": "na"
-    },
-    {
-      "title": "Whose Taste Is It Anyway? How Visual Preference Models Represent Individuals",
-      "url": "https://arxiv.org/pdf/2612.05377",
-      "authors": "S Dursun, MI Aftab, S Ullah, D Baradari, P Maes - arXiv preprint arXiv:2612.05377, 2026",
-      "snippet": "Personalized visual systems must account for differences in taste while learning from limited judgments. We examine how the construction of taste profiles shapes their ability to represent individuals through secondary analyses of PAMELA aesthetic ratings, complemented by TASTE designer rankings. Personal models improve pairwise prediction over task-specific population references by 5.2 percentage points on PAMELA and 2.3 on TASTE, with benefits varying across people. Profile …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-08",
-      "nr": "na"
-    },
-    {
-      "title": "MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research",
-      "url": "https://arxiv.org/pdf/2612.05544",
-      "authors": "J Ye, S Choudhary, I Dasgupta, MD Dogan - arXiv preprint arXiv:2612.05544, 2026",
-      "snippet": "Synthetic audiences built on large language models (LLMs) can complement human research in marketing, yet it remains unclear what kinds of human data and how much are needed for faithful simulation. We study this question by building MarketingSynth, a matched human-synthetic framework that systematically tests the role of human data in persona grounding, response process elicitation, and population calibration. Using 1,051 human survey records across 39 software …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-08",
-      "nr": "na"
-    },
-    {
-      "title": "Jev Digital Twin: Accurate, Cheap Twins of Individuals for Millions, via Theory of Mind Learned from Choices",
-      "url": "https://arxiv.org/pdf/2612.03130",
-      "authors": "W Ye, S Chen, B Tian, Y Wang, S He, G Sun, Z Wang… - arXiv preprint arXiv …, 2026",
-      "snippet": "Market and financial researchers, policymakers and platforms need digital twins that know each person, say how sure they are and run affordably for millions. Prompted LLM twins vary too little across people and are often poorly calibrated: on held-out purchases, a released GPT-4.1 twin reaches 85% of human retest agreement, below 86% when ignoring the person. Bayesian observers infer preferences well but need hand-built models and per-person fitting. To make individual choice prediction …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-08",
-      "nr": "na"
-    },
-    {
-      "title": "From Simple Rules to Complex Minds: Integrating LLMs into Agent-Based Modelling",
-      "url": "https://epub.fh-joanneum.at/download/pdf/15164314.pdf",
-      "authors": "G Jäger, D Pfitzner, F Temel",
-      "snippet": "This study investigates the evolving landscape of integrating Large Language Models (LLMs) into Agent-Based Modelling (ABM). While traditional ABMs have historically been constrained by” simple rule” agent architectures, limiting their ability to simulate complex, realistic behaviours, recent advancements in generative AI offer a potential paradigm shift. By utilizing LLMs for autonomous decision-making, researchers can overcome fundamental barriers in behavioural modelling. However …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-08",
-      "nr": "na"
-    },
-    {
-      "title": "Before they teach-future educators reasoning about GenAI",
-      "url": "https://link.springer.com/article/10.1007/s10639-026-14202-x",
-      "authors": "E Edstrand, N Bergdahl - Education and Information Technologies, 2027",
-      "snippet": "Educators of tomorrow will shape how Generative AI (GenAI) is used in schools and workplaces. Yet, we know little about how future educators reason about GenAI. This study explores how higher education (HE) students who are to become educators, reason about AI-mediated practices. More specifically, how they form evaluative judgments (EJs) about the implications of GenAI in educational practices. Group discussions with HE students (n= 65) were recorded and transcribed. Analysing …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-08",
-      "q": "Q1",
-      "sjr": 2.13,
-      "qcat": "Education"
-    },
-    {
-      "title": "Quantum-inspired threshold modeling of collective opinion activation during organizational AI adoption",
-      "url": "https://www.nature.com/articles/s41598-026-81149-x_reference.pdf",
-      "authors": "AP Alodjants, PV Zakharenko, AD Shukalov… - Scientific Reports, 2026",
-      "snippet": "As enterprises deploy LLM-based AI assistants at scale, similar rollout strategies may generate markedly different early-stage patterns of collective opinion activation and activity through approved AI-agent channels. Within the present framework, these collective modes undergo threshold-like linear activation governed by AI-access allocation, peer communication, influence topology, and baseline cognitive readiness. We examine a quantum-inspired open-system model in which employees …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-08",
-      "q": "Q1",
-      "sjr": 0.89,
-      "qcat": "Multidisciplinary"
-    },
-    {
-      "title": "Brain-state foundation modeling: applications to adaptive closed-loop neuromodulation of epilepsy",
-      "url": "https://www.nature.com/articles/s44488-026-00036-6",
-      "authors": "GW Johnson, GS Makhoul, DJ Doss… - Communications AI & …, 2026",
-      "snippet": "The large-scale functional state of a human brain remains difficult to characterize, much less predict. Regardless, brain-state agnostic techniques have been engineered to electrically neuromodulate the brain to treat a subset of neurologic and psychiatric disorders with moderate efficacy. Accurate characterization of a brain's instantaneous functional state has stymied the development of more effective neuromodulation paradigms. Advanced computational methods are required to …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-08",
-      "q": "Q1",
-      "sjr": 0.88,
-      "qcat": "Arts and Humanities (miscellaneous)"
-    },
-    {
-      "title": "Algorithms and decision making under risk: Insights from a vignette study.",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2451958826005786",
-      "authors": "B Liefooghe, N Frenkel, M Mulder - Computers in Human Behavior Reports, 2026",
-      "snippet": "Decision-making under risk is often based on a forecast indicating the probability of an outcome. Recent technological developments have endowed algorithms with the computational power to make these forecasts. Research on attitudes towards algorithms, however, indicates that algorithmic and human support are valued differently, ranging from the aversion to the over-appreciation of algorithms compared to human support. Based on previous research, we identified and tested …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-08",
-      "q": "Q1",
-      "sjr": 1.44,
-      "qcat": "Applied Psychology"
-    },
-    {
-      "title": "Criminal charge prediction for confusable labels under imbalanced samples",
-      "url": "https://www.nature.com/articles/s41598-026-82699-w",
-      "authors": "Z Xu, J Feng, M Sun, L Liang, X Chen - Scientific Reports, 2026",
-      "snippet": "Legal charge prediction aims to infer the corresponding charge from a case's factual description and is a key task in intelligent legal systems. However, real-world judicial data exhibit both a long-tailed class distribution and highly similar narrative structures. During training, gradients from head classes can overwhelm those from tail classes, shifting the decision boundaries of tail classes and potentially causing boundary collapse. To address this problem, we propose a charge prediction method …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-08",
-      "q": "Q1",
-      "sjr": 0.89,
-      "qcat": "Multidisciplinary"
-    },
-    {
-      "title": "Algorithmic Amplification on X before National Elections in Europe",
-      "url": "https://arxiv.org/pdf/2612.06041",
-      "authors": "TT Prama, V Kalakonnavar, P Krauß, PA Grabowicz - arXiv preprint arXiv:2612.06041, 2026",
-      "snippet": "Feed-ranking algorithms of social media platforms can impact public opinion, yet we have little insight into user feeds before elections. Here, we focus on understanding the default``For You''feed algorithm of X, formerly known as Twitter, before two key national elections of 2025 in the European Union: the German federal election and the Polish presidential election. We find that most recorded appearances of politicians' posts in the audited For You feeds came from right-wing parties. The most …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-08",
-      "nr": "na"
-    },
-    {
-      "title": "Order-Marginalized Scoring for Any-Order Autoregressive Models",
-      "url": "https://arxiv.org/pdf/2612.02848",
-      "authors": "A Deng, S Thrun - arXiv preprint arXiv:2612.02848, 2026",
-      "snippet": "Any-order autoregressive models are trained under an objective that is symmetric over decoding orders, but at sampling time a single order must be committed to. A common task with such models is to evaluate the log-probability of a candidate sequence. We show that this evaluation depends substantially on the decoding order used to compute it: for a model trained on a synthetic grammar, different orders yield different most-likely completions; for a model pre-trained on OpenWebText, different …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-08",
-      "nr": "na"
-    },
-    {
-      "title": "Bio-inspired size-and charge-engineered MIL-88A (Fe) for robust seawater evaporation electricity generation",
-      "url": "https://www.sciencedirect.com/science/article/pii/S138589472612395X",
-      "authors": "G Hu, Q Wei, L Feng, X Wen, Z Dai, X Zhang, J Liu… - Chemical Engineering …, 2026",
-      "snippet": "Harvesting electricity from water evaporation offers a promising route to sustainable energy. But conventional generators often suffer from poor performance in concentrated electrolytes due to electric double-layer (EDL) compression, which impairs ion selectivity. Here, we design MIL-88A (Fe) with sub-nanometer channels to regulate ion transport in seawater. The confined channels combine size exclusion with surface-charge effects, favoring cation transport under high-salinity conditions …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-08",
-      "q": "Q1",
-      "sjr": 6.51,
-      "qcat": "Biochemistry"
-    },
-    {
-      "title": "SAFE-T: A Survey and Framework for Trustworthy Healthcare AI Agents in the Internet of Medical Things",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11820631/",
-      "authors": "X Yang, Y Shen, Y Wen, J Zhang, Y Zhang, Y Wang… - IEEE Internet of Things …, 2026",
-      "snippet": "Healthcare artificial intelligence (AI) agents combine language models with memory, retrieval, tools, electronic health records, and Internet of Medical Things (IoMT) streams. Their trustworthiness is a property of the whole system: device faults, stale evidence, excessive permissions, and incomplete handoffs can alter clinical decisions even when an agent answers medical questions accurately. This survey provides a unified framework and evidence map. SAFE-T organizes trustworthiness …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-08",
-      "q": "Q1",
-      "sjr": 2.14,
-      "qcat": "Computer Networks and Communications"
-    },
-    {
-      "title": "Resource Utilisation and Optimization for Sustainable Computing",
-      "url": "https://arxiv.org/pdf/2612.06143",
-      "authors": "M Patel, M Bhise - arXiv preprint arXiv:2612.06143, 2026",
-      "snippet": "Scientific, smart city, and modern IoT applications continuously generate enormous amounts of heterogeneous data at high velocity. For most scientific experiments, the dataset schema is not known in advance. Traditional database management systems cannot handle real-time data loading to keep up with data generation speeds unless provided with more resources. Therefore, the data is initially stored in raw formats to reduce the storage time. The in-situ engines process queries directly on the raw data …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-08",
-      "nr": "na"
-    },
-    {
-      "title": "When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses",
-      "url": "https://arxiv.org/pdf/2612.04885",
-      "authors": "M Lukk, NB da Silva, A Sutani, A Moturu, H Yang… - arXiv preprint arXiv …, 2026",
-      "snippet": "Large Language Models (LLMs) are increasingly used to simulate human attitudes, preferences, and behaviors. Previous research finds, however, that LLM-generated responses do not reliably reproduce the attitudinal distributions of real populations …",
-      "kind": "Related",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-08",
-      "nr": "na"
-    },
-    {
-      "title": "PLAYER-IMITATING RIVAL AGENTS FOR DYNAMIC DIFFICULTY ADJUSTMENT IN LLM-BASED CONVERSATIONAL GAMES",
-      "url": "https://www.iadisportal.org/ijwi/papers/2026240207.pdf",
-      "authors": "Y Tsunoda, K Nakazono, Q Ma",
-      "snippet": "Conversational games built on large language model (LLM) agents give players an unprecedented freedom of expression, and that freedom makes difficulty hard to author in advance: a single fixed difficulty risks being trivial for a fluent player and …",
-      "kind": "Related",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-08",
-      "nr": "na"
     }
   ]
 }
