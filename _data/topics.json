@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "field": "Computer Science · AI & databases",
   "topics": [
     {
@@ -55,7 +55,7 @@
           "qcat": "Applied Mathematics"
         }
       ],
-      "count": 15563
+      "count": 15637
     },
     {
       "topic": "gABM",
@@ -91,7 +91,7 @@
           "venue": "Engineering Applications of Artificial Intelligence",
           "url": "https://doi.org/10.1016/j.engappai.2025.111343",
           "cites": 28,
-          "fwci": 6.07,
+          "fwci": 5.98,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.78,
@@ -104,14 +104,14 @@
           "venue": "EPJ Data Science",
           "url": "https://doi.org/10.1140/epjds/s13688-025-00593-3",
           "cites": 8,
-          "fwci": 5.22,
+          "fwci": 4.94,
           "pct": 10,
           "q": "Q2",
           "sjr": 0.65,
           "qcat": "Computational Mathematics"
         }
       ],
-      "count": 83438
+      "count": 84062
     },
     {
       "topic": "Graph database",
@@ -158,11 +158,11 @@
           "venue": "Current Journal of Applied Science and Technology",
           "url": "https://doi.org/10.9734/cjast/2024/v43i114443",
           "cites": 7,
-          "fwci": 1.38,
+          "fwci": 1.36,
           "nr": "na"
         }
       ],
-      "count": 172542
+      "count": 173350
     },
     {
       "topic": "Memory in Agentic AI",
@@ -207,7 +207,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 107671
+      "count": 108286
     },
     {
       "topic": "LLM inference serving",
@@ -233,7 +233,7 @@
           "venue": "Proceedings of the ACM on Management of Data",
           "url": "https://doi.org/10.1145/3725394",
           "cites": 33,
-          "fwci": 10.79,
+          "fwci": 10.65,
           "pct": 1,
           "nr": "na"
         },
@@ -264,7 +264,7 @@
           "qcat": "Computer Networks and Communications"
         }
       ],
-      "count": 12339
+      "count": 12432
     },
     {
       "topic": "Ethereum Layer-2",
@@ -277,7 +277,7 @@
           "venue": "Future Generation Computer Systems",
           "url": "https://doi.org/10.1016/j.future.2025.108316",
           "cites": 6,
-          "fwci": 2.17,
+          "fwci": 2.14,
           "q": "Q1",
           "sjr": 1.48,
           "qcat": "Computer Networks and Communications"
@@ -350,8 +350,8 @@
           "year": 2026,
           "venue": "Artificial Intelligence Review",
           "url": "https://doi.org/10.1007/s10462-026-11557-y",
-          "cites": 96,
-          "fwci": 95.47,
+          "cites": 97,
+          "fwci": 96.28,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.64,
@@ -364,14 +364,14 @@
           "venue": "IEEE Transactions on Big Data",
           "url": "https://doi.org/10.1109/tbdata.2024.3403370",
           "cites": 98,
-          "fwci": 7.6,
+          "fwci": 7.54,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.53,
           "qcat": "Information Systems"
         }
       ],
-      "count": 79451
+      "count": 79886
     },
     {
       "topic": "Graph neural networks (GNN)",
@@ -383,8 +383,8 @@
           "year": 2026,
           "venue": "IEEE Transactions on Knowledge and Data Engineering",
           "url": "https://doi.org/10.1109/tkde.2026.3680353",
-          "cites": 353,
-          "fwci": 97.44,
+          "cites": 356,
+          "fwci": 98.07,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.02,
@@ -430,7 +430,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 285373
+      "count": 286628
     },
     {
       "topic": "Ontology",
@@ -443,7 +443,7 @@
           "venue": "Ontology of Designing",
           "url": "https://doi.org/10.18287/2223-9537-2025-15-4-509-522",
           "cites": 5,
-          "fwci": 0.84,
+          "fwci": 0.83,
           "nr": "na"
         },
         {
@@ -457,6 +457,16 @@
           "nr": "na"
         },
         {
+          "title": "KNOWLEDGE REPRESENTATION USING ONTOLOGY MODELING SYSTEMS",
+          "authors": "Shamsutdinova, T. M.",
+          "year": 2025,
+          "venue": "RUSSIAN ELECTRONIC SCIENTIFIC JOURNAL",
+          "url": "https://doi.org/10.31563/2308-9644-2025-58-4-386-393",
+          "cites": 1,
+          "fwci": 0.17,
+          "nr": "na"
+        },
+        {
           "title": "An Ontology of Exceptions for Knowledge Representation",
           "authors": "Sacco, G., Bozzato, L., & Kutz, O.",
           "year": 2025,
@@ -467,19 +477,9 @@
           "q": "Q1",
           "sjr": 0.67,
           "qcat": "Linguistics and Language"
-        },
-        {
-          "title": "KNOWLEDGE REPRESENTATION USING ONTOLOGY MODELING SYSTEMS",
-          "authors": "Shamsutdinova, T. M.",
-          "year": 2025,
-          "venue": "RUSSIAN ELECTRONIC SCIENTIFIC JOURNAL",
-          "url": "https://doi.org/10.31563/2308-9644-2025-58-4-386-393",
-          "cites": 1,
-          "fwci": 0.17,
-          "nr": "na"
         }
       ],
-      "count": 37277
+      "count": 37465
     },
     {
       "topic": "AI governance",
@@ -517,8 +517,8 @@
           "year": 2025,
           "venue": "IEEE Access",
           "url": "https://doi.org/10.1109/access.2025.3598023",
-          "cites": 67,
-          "fwci": 10.94,
+          "cites": 68,
+          "fwci": 11.02,
           "pct": 1,
           "q": "Q1",
           "sjr": 0.88,
@@ -531,19 +531,57 @@
           "venue": "Communication Research and Practice",
           "url": "https://doi.org/10.1080/22041451.2024.2391204",
           "cites": 72,
-          "fwci": 47.81,
+          "fwci": 46.88,
           "pct": 1,
           "q": "Q2",
           "sjr": 0.55,
           "qcat": "Communication"
         }
       ],
-      "count": 153432
+      "count": 154239
     },
     {
       "topic": "NeurIPS",
       "query": "s2:NeurIPS",
-      "papers": []
+      "papers": [
+        {
+          "title": "Computational Complexity of Learning Neural Networks: Smoothness and Degeneracy",
+          "authors": "Daniely, A., Srebro, N., & Vardi, G.",
+          "year": 2023,
+          "venue": "Neural Information Processing Systems",
+          "url": "https://doi.org/10.52202/075280-3334",
+          "cites": 11,
+          "crank": "A*"
+        },
+        {
+          "title": "Inferring stochastic dynamics with growth from cross-sectional data",
+          "authors": "Zhang, S., Maddu, S., Qiu, X., & Chardès, V.",
+          "year": 2025,
+          "venue": "Neural Information Processing Systems",
+          "url": "https://doi.org/10.48550/arXiv.2505.13197",
+          "cites": 6,
+          "crank": "A*"
+        },
+        {
+          "title": "Information-theoretic Generalization Analysis for Expected Calibration Error",
+          "authors": "Futami, F., & Fujisawa, M.",
+          "year": 2024,
+          "venue": "Neural Information Processing Systems",
+          "url": "https://doi.org/10.48550/arXiv.2405.15709",
+          "cites": 29,
+          "crank": "A*"
+        },
+        {
+          "title": "GREAT Score: Global Robustness Evaluation of Adversarial Perturbation using Generative Models",
+          "authors": "Li, Z., Chen, P., & Ho, T.",
+          "year": 2023,
+          "venue": "Neural Information Processing Systems",
+          "url": "https://doi.org/10.48550/arXiv.2304.09875",
+          "cites": 12,
+          "crank": "A*"
+        }
+      ],
+      "count": 13699
     },
     {
       "topic": "ICML",
