@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "source": "Google Scholar",
   "scholars": [
     {
@@ -34,7 +34,7 @@
           "year": "2011",
           "venue": "PloS one 6 (3), e18443, 2011",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:3vbIHxFL9FgC",
-          "cites": 176,
+          "cites": 177,
           "q": "Q1",
           "sjr": 0.73,
           "qcat": "Multidisciplinary"
@@ -301,7 +301,7 @@
           "year": "2023",
           "venue": "Applied Soft Computing 145, 110568, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:ehoypfNsBj8C",
-          "cites": 26,
+          "cites": 27,
           "q": "Q1",
           "sjr": 1.46,
           "qcat": "Software"
@@ -323,7 +323,7 @@
           "year": "2014",
           "venue": "Technological Forecasting and Social Change 88, 202-215, 2014",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:qE4H1tSSYIIC",
-          "cites": 24,
+          "cites": 25,
           "q": "Q1",
           "sjr": 3.48,
           "qcat": "Applied Psychology"
@@ -1460,7 +1460,7 @@
           "year": "2023",
           "venue": "Applied Soft Computing 145, 110568, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=gM0qYNUAAAAJ:ehoypfNsBj8C",
-          "cites": 26,
+          "cites": 27,
           "q": "Q1",
           "sjr": 1.46,
           "qcat": "Software"
@@ -1597,7 +1597,7 @@
           "year": "2018",
           "venue": "Journal of stroke 21 (1), 42, 2018",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:wSy_KLzO7YEC",
-          "cites": 318,
+          "cites": 320,
           "q": "Q1",
           "sjr": 2.71,
           "qcat": "Cardiology and Cardiovascular Medicine"
@@ -1628,7 +1628,7 @@
           "year": "2022",
           "venue": "Energy & Environmental Science 15 (1), 123-135, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:ZqE1mSdD_DYC",
-          "cites": 185,
+          "cites": 186,
           "q": "Q1",
           "sjr": 9.24,
           "qcat": "Environmental Chemistry"
@@ -1639,7 +1639,7 @@
           "year": "2023",
           "venue": "Advanced Energy Materials 13 (36), 2302139, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:pQTOvowfQioC",
-          "cites": 150,
+          "cites": 151,
           "q": "Q1",
           "sjr": 7.68,
           "qcat": "Materials Science (miscellaneous)"
@@ -1661,7 +1661,7 @@
           "year": "2024",
           "venue": "Advanced Materials 36 (12), 2301080, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:QoJ_w57xiyAC",
-          "cites": 129,
+          "cites": 130,
           "q": "Q1",
           "sjr": 8.27,
           "qcat": "Materials Science (miscellaneous)"
@@ -1803,7 +1803,7 @@
           "year": "2006",
           "venue": "Journal of microencapsulation 23 (7), 741-749, 2006",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:oPLKW5k6eA4C",
-          "cites": 63,
+          "cites": 64,
           "q": "Q2",
           "sjr": 0.5,
           "qcat": "Organic Chemistry"
@@ -2163,6 +2163,17 @@
           "crank": "B"
         },
         {
+          "title": "Korean black ginseng extract alleviates Alzheimer's disease-related cognitive impairment by activating the Nrf2/HO-1 pathway and suppressing the p38 MAPK/NF-κB/STAT3 pathways …",
+          "authors": "Y Ha, HS Jo, TW Kwon, SH Jeon, SK Moon, JH Jung, MS Kim, SY Nah, ...",
+          "year": "2025",
+          "venue": "Journal of ginseng research 49 (3), 294-305, 2025",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:Kqc1aDSOPooC",
+          "cites": 34,
+          "q": "Q1",
+          "sjr": 1.49,
+          "qcat": "Biochemistry, Genetics and Molecular Biology (miscellaneous)"
+        },
+        {
           "title": "A study on an analysis model for the thermo-mechanical behavior of a solid disc brake for rapid transit railway vehicles",
           "authors": "H Hong, M Kim, H Lee, I Jo, N Jeong, H Moon, M Suh, J Lee",
           "year": "2018",
@@ -2183,17 +2194,6 @@
           "q": "Q2",
           "sjr": 0.77,
           "qcat": "Pharmaceutical Science"
-        },
-        {
-          "title": "Korean black ginseng extract alleviates Alzheimer's disease-related cognitive impairment by activating the Nrf2/HO-1 pathway and suppressing the p38 MAPK/NF-κB/STAT3 pathways …",
-          "authors": "Y Ha, HS Jo, TW Kwon, SH Jeon, SK Moon, JH Jung, MS Kim, SY Nah, ...",
-          "year": "2025",
-          "venue": "Journal of ginseng research 49 (3), 294-305, 2025",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:Kqc1aDSOPooC",
-          "cites": 33,
-          "q": "Q1",
-          "sjr": 1.49,
-          "qcat": "Biochemistry, Genetics and Molecular Biology (miscellaneous)"
         },
         {
           "title": "Autonomous driving using imitation learning with look ahead point for semi structured environments",
@@ -2467,7 +2467,7 @@
           "year": "2007",
           "venue": "Archives of pharmacal research 30 (8), 1008-1013, 2007",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:mel-f30kHHgC",
-          "cites": 20,
+          "cites": 21,
           "q": "Q1",
           "sjr": 1.84,
           "qcat": "Drug Discovery"
@@ -2576,7 +2576,7 @@
         },
         {
           "title": "Characteristic test of the electro mechanical brake actuator for urban railway vehicles",
-          "authors": "김민수， 오세찬， 권석진",
+          "authors": "MS Kim, SC Oh, SJ Kwon",
           "year": "2016",
           "venue": "Journal of the Korean Society for Precision Engineering 33 (7), 535-540, 2016",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:7BrZ7Jt4UNcC",
@@ -2706,6 +2706,17 @@
           "qcat": "Animal Science and Zoology"
         },
         {
+          "title": "The preparation of non-aqueous supercapacitors with lithium transition-metal oxide/activated carbon composite positive electrodes",
+          "authors": "K Kim, MS Kim, T Yeu",
+          "year": "2010",
+          "venue": "Bulletin of the Korean Chemical Society 31 (11), 3183-3189, 2010",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:DBa1UEJaJKAC",
+          "cites": 15,
+          "q": "Q2",
+          "sjr": 0.55,
+          "qcat": "Chemistry (miscellaneous)"
+        },
+        {
           "title": "Studies on the steady state and dynamic characteristics of a carbon dioxide air-conditioning system for vehicles",
           "authors": "M Park, SC Kim, MS Kim",
           "year": "2007",
@@ -2757,17 +2768,6 @@
           "q": "Q2",
           "sjr": 0.51,
           "qcat": "Geography, Planning and Development"
-        },
-        {
-          "title": "The preparation of non-aqueous supercapacitors with lithium transition-metal oxide/activated carbon composite positive electrodes",
-          "authors": "K Kim, MS Kim, T Yeu",
-          "year": "2010",
-          "venue": "Bulletin of the Korean Chemical Society 31 (11), 3183-3189, 2010",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:DBa1UEJaJKAC",
-          "cites": 14,
-          "q": "Q2",
-          "sjr": 0.55,
-          "qcat": "Chemistry (miscellaneous)"
         },
         {
           "title": "Parallel-structure fuzzy system for time series prediction",
@@ -2828,15 +2828,6 @@
           "year": "2018",
           "venue": "2018 IEEE 34th International Conference on Data Engineering (ICDE), 1025-1036, 2018",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:V3AGJWp-ZtQC",
-          "cites": 13,
-          "nr": "na"
-        },
-        {
-          "title": "Linear-time top-k sort method",
-          "authors": "KY Whang, MS Kim, JH Lee",
-          "year": "2012",
-          "venue": "US Patent 8,296,306, 2012",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:ZeXyd9-uunAC",
           "cites": 13,
           "nr": "na"
         },
@@ -3007,6 +2998,15 @@
           "qcat": "Computer Science Applications"
         },
         {
+          "title": "Linear-time top-k sort method",
+          "authors": "KY Whang, MS Kim, JH Lee",
+          "year": "2012",
+          "venue": "US Patent 8,296,306, 2012",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:ZeXyd9-uunAC",
+          "cites": 11,
+          "nr": "na"
+        },
+        {
           "title": "Gain scheduling control of levitation system in electromagnetic suspension vehicle.",
           "authors": "MS Kim, YS Byun, YH Lee, KS Lee",
           "year": "2006",
@@ -3025,6 +3025,15 @@
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:uVUOdF_882EC",
           "cites": 11,
           "crank": "B"
+        },
+        {
+          "title": "cuMatch: A GPU-based Memory-Efficient Worst-case Optimal Join Processing Method for Subgraph Queries with Complex Patterns",
+          "authors": "S Park, S Oh, MS Kim",
+          "year": "2025",
+          "venue": "Proceedings of the ACM on Management of Data 3 (3), 1-28, 2025",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:jlhcAiayVhoC",
+          "cites": 10,
+          "nr": "na"
         },
         {
           "title": "Robust real-time sampling-based motion planner for autonomous vehicles in narrow environments",
@@ -3078,15 +3087,6 @@
           "q": "Q3",
           "sjr": 0.14,
           "qcat": "Architecture"
-        },
-        {
-          "title": "cuMatch: A GPU-based Memory-Efficient Worst-case Optimal Join Processing Method for Subgraph Queries with Complex Patterns",
-          "authors": "S Park, S Oh, MS Kim",
-          "year": "2025",
-          "venue": "Proceedings of the ACM on Management of Data 3 (3), 1-28, 2025",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:jlhcAiayVhoC",
-          "cites": 9,
-          "nr": "na"
         },
         {
           "title": "Vision‐Based Branch Road Detection for Intersection Navigation in Unstructured Environment Using Multi‐Task Network",
@@ -3285,15 +3285,6 @@
           "nr": "na"
         },
         {
-          "title": "Graph generating method and apparatus",
-          "authors": "MS Kim, P Himchan",
-          "year": "2020",
-          "venue": "US Patent 10,593,080, 2020",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:J-pR_7NvFogC",
-          "cites": 7,
-          "nr": "na"
-        },
-        {
           "title": "Intra-block partitioning for database management",
           "authors": "RJ Barber, MS Kim, SS Lightstone, GM Lohman, L Qiao, V Raman, ...",
           "year": "2017",
@@ -3365,6 +3356,15 @@
           "q": "Q2",
           "sjr": 0.57,
           "qcat": "Chemical Engineering (miscellaneous)"
+        },
+        {
+          "title": "Graph generating method and apparatus",
+          "authors": "MS Kim, P Himchan",
+          "year": "2020",
+          "venue": "US Patent 10,593,080, 2020",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:J-pR_7NvFogC",
+          "cites": 6,
+          "nr": "na"
         },
         {
           "title": "A novel sample preparation method on CeO2 nanoparticles with TEM grid embedded liquid CO2 displacement and supercritical CO2 drying for microscopic analysis",
@@ -3543,19 +3543,19 @@
           "nr": "na"
         },
         {
-          "title": "Application of geographical and temporal weighted regression model to the determination of house price†",
+          "title": "Application of geographical and temporal weighted regression model to the determination of house price",
           "authors": "S Park, M Kim, J Baek",
           "year": "2017",
-          "venue": "The Korean Data & Information Science Society 28 (1), 172-183, 2017",
+          "venue": "Journal of the Korean Data and Information Science Society 28 (1), 173-183, 2017",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:Xz60mAmATU4C",
           "cites": 5,
           "nr": "na"
         },
         {
           "title": "The impact of forest therapy on neuro-cognitive, psychosocial, and physiological aspects of adolescent internet addiction risk group",
-          "authors": "SW Choi, JY Mok, MS Kim, AS Chung, JW Han, JM Woo, BJ Park, KW Kim",
+          "authors": "SW Choi, JY Mok, MS Kim, AS Chung, JW Han, JM Woo, KW Kim, BJ Park",
           "year": "2015",
-          "venue": "Journal of Korean Forestry Society 104 (2), 2015",
+          "venue": "Journal of Korean Society of Forest Science 104 (2), 277-284, 2015",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=100&pagesize=100&citation_for_view=1wZVw8QAAAAJ:jU7OWUQzBzMC",
           "cites": 5,
           "nr": "na"
@@ -3630,6 +3630,15 @@
           "nr": "na"
         },
         {
+          "title": "A study on the characteristics of evaporation heat transfer of carbon dioxide in a vertical tube",
+          "authors": "JB Choi, SH Yoon, MS Kim",
+          "year": "2001",
+          "venue": "Proceedings of the SAREK Winter Conference, 218-221, 2001",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=200&pagesize=100&citation_for_view=1wZVw8QAAAAJ:ji7lAbPyDbYC",
+          "cites": 5,
+          "nr": "na"
+        },
+        {
           "title": "Feature Extraction and Statistical Pattern Recognition for Image Data using Wavelet Decomposition",
           "authors": "MS Kim, JS Baek",
           "year": "1999",
@@ -3684,6 +3693,17 @@
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=200&pagesize=100&citation_for_view=1wZVw8QAAAAJ:s9ia6_kGH2AC",
           "cites": 4,
           "nr": "na"
+        },
+        {
+          "title": "Connectomenet: A unified deep neural network modeling framework for multi-task learning",
+          "authors": "H Lim, KW Chon, MS Kim",
+          "year": "2023",
+          "venue": "IEEE Access 11, 34297-34308, 2023",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=200&pagesize=100&citation_for_view=1wZVw8QAAAAJ:AzKEL7Gb_04C",
+          "cites": 4,
+          "q": "Q1",
+          "sjr": 0.88,
+          "qcat": "Computer Science (miscellaneous)"
         },
         {
           "title": "A GPU-based tensor decomposition method for large-scale tensors",
@@ -3796,15 +3816,6 @@
           "nr": "na"
         },
         {
-          "title": "A study on the characteristics of evaporation heat transfer of carbon dioxide in a vertical tube",
-          "authors": "JB Choi, SH Yoon, MS Kim",
-          "year": "2001",
-          "venue": "Proceedings of the SAREK Winter Conference, 218-221, 2001",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=200&pagesize=100&citation_for_view=1wZVw8QAAAAJ:ji7lAbPyDbYC",
-          "cites": 4,
-          "nr": "na"
-        },
-        {
           "title": "cuRPQ: A High-Performance GPU-Based Framework for Processing Regular and Conjunctive Regular Path Queries",
           "authors": "S Park, S Kim, MS Kim",
           "year": "2026",
@@ -3843,17 +3854,6 @@
           "q": "Q1",
           "sjr": 0.74,
           "qcat": "Pharmacology, Toxicology and Pharmaceutics (miscellaneous)"
-        },
-        {
-          "title": "Connectomenet: A unified deep neural network modeling framework for multi-task learning",
-          "authors": "H Lim, KW Chon, MS Kim",
-          "year": "2023",
-          "venue": "IEEE Access 11, 34297-34308, 2023",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=200&pagesize=100&citation_for_view=1wZVw8QAAAAJ:AzKEL7Gb_04C",
-          "cites": 3,
-          "q": "Q1",
-          "sjr": 0.88,
-          "qcat": "Computer Science (miscellaneous)"
         },
         {
           "title": "Method and apparatus for processing query using N-ary join operators",
@@ -4882,7 +4882,7 @@
           "year": "2025",
           "venue": "Proceedings of the ACM on Management of Data 3 (3), 1-28, 2025",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=1wZVw8QAAAAJ:jlhcAiayVhoC",
-          "cites": 9,
+          "cites": 10,
           "nr": "na"
         },
         {
@@ -4911,7 +4911,7 @@
           "year": "2025",
           "venue": "Journal of ginseng research 49 (3), 294-305, 2025",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=1wZVw8QAAAAJ:Kqc1aDSOPooC",
-          "cites": 33,
+          "cites": 34,
           "q": "Q1",
           "sjr": 1.49,
           "qcat": "Biochemistry, Genetics and Molecular Biology (miscellaneous)"
@@ -4967,7 +4967,7 @@
           "year": "2021",
           "venue": "arXiv preprint arXiv:2108.07258, 2021",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:LkGwnXOMwfcC",
-          "cites": 14896,
+          "cites": 14930,
           "nr": "na"
         },
         {
@@ -4976,7 +4976,7 @@
           "year": "2023",
           "venue": "Proceedings of the 36th Annual ACM Symposium on User Interface Software and …, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:Wp0gIr-vW9MC",
-          "cites": 10461,
+          "cites": 10513,
           "crank": "A*"
         },
         {
@@ -4985,7 +4985,7 @@
           "year": "2024",
           "venue": "arXiv preprint arXiv:2411.10109, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:YFjsv_pBGBYC",
-          "cites": 988,
+          "cites": 993,
           "nr": "na"
         },
         {
@@ -4994,7 +4994,7 @@
           "year": "2022",
           "venue": "Proceedings of the 35th Annual ACM Symposium on User Interface Software and …, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:YOwf2qJgpHMC",
-          "cites": 721,
+          "cites": 723,
           "crank": "A*"
         },
         {
@@ -5003,7 +5003,7 @@
           "year": "2022",
           "venue": "Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems …, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:Se3iqnhoufwC",
-          "cites": 408,
+          "cites": 409,
           "crank": "A*"
         },
         {
@@ -5012,7 +5012,7 @@
           "year": "2023",
           "venue": "Proceedings of the ACM on Human-Computer Interaction (CSCW), 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:4DMP91E08xMC",
-          "cites": 390,
+          "cites": 392,
           "q": "Q2",
           "sjr": 0.5,
           "qcat": "Computer Networks and Communications"
@@ -5023,7 +5023,7 @@
           "year": "2021",
           "venue": "Foundations and Trends® in Human–Computer Interaction 14 (4), 272-344, 2021",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:ufrVoPGSRksC",
-          "cites": 362,
+          "cites": 363,
           "q": "Q1",
           "sjr": 1.6,
           "qcat": "Computer Science Applications"
@@ -5034,7 +5034,7 @@
           "year": "2023",
           "venue": "Thirty-seventh Conference on Neural Information Processing Systems Datasets …, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:mB3voiENLucC",
-          "cites": 358,
+          "cites": 359,
           "crank": "A*"
         },
         {
@@ -5083,7 +5083,7 @@
           "year": "2025",
           "venue": "Proceedings of the 38th Annual ACM Symposium on User Interface Software and …, 2025",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:HoB7MX3m0LUC",
-          "cites": 109,
+          "cites": 110,
           "crank": "A*"
         },
         {
@@ -5134,7 +5134,7 @@
           "year": "2025",
           "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …, 2025",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:rO6llkc54NcC",
-          "cites": 74,
+          "cites": 75,
           "crank": "A*"
         },
         {
@@ -5257,7 +5257,7 @@
           "year": "2025",
           "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …, 2025",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:rO6llkc54NcC",
-          "cites": 74,
+          "cites": 75,
           "crank": "A*"
         },
         {
@@ -5266,7 +5266,7 @@
           "year": "2025",
           "venue": "Proceedings of the 38th Annual ACM Symposium on User Interface Software and …, 2025",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:HoB7MX3m0LUC",
-          "cites": 109,
+          "cites": 110,
           "crank": "A*"
         },
         {
@@ -5302,7 +5302,7 @@
           "year": "2024",
           "venue": "arXiv preprint arXiv:2411.10109, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:YFjsv_pBGBYC",
-          "cites": 988,
+          "cites": 993,
           "nr": "na"
         },
         {
@@ -5320,7 +5320,7 @@
           "year": "2023",
           "venue": "Thirty-seventh Conference on Neural Information Processing Systems Datasets …, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:mB3voiENLucC",
-          "cites": 358,
+          "cites": 359,
           "crank": "A*"
         },
         {
@@ -5338,7 +5338,7 @@
           "year": "2023",
           "venue": "Proceedings of the 36th Annual ACM Symposium on User Interface Software and …, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:Wp0gIr-vW9MC",
-          "cites": 10461,
+          "cites": 10513,
           "crank": "A*"
         },
         {
@@ -5367,7 +5367,7 @@
           "year": "2023",
           "venue": "Proceedings of the ACM on Human-Computer Interaction (CSCW), 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:4DMP91E08xMC",
-          "cites": 390,
+          "cites": 392,
           "q": "Q2",
           "sjr": 0.5,
           "qcat": "Computer Networks and Communications"
@@ -5400,7 +5400,7 @@
           "year": "2022",
           "venue": "Proceedings of the 35th Annual ACM Symposium on User Interface Software and …, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:YOwf2qJgpHMC",
-          "cites": 721,
+          "cites": 723,
           "crank": "A*"
         },
         {
@@ -5409,7 +5409,7 @@
           "year": "2022",
           "venue": "Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems …, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:Se3iqnhoufwC",
-          "cites": 408,
+          "cites": 409,
           "crank": "A*"
         },
         {
@@ -5438,7 +5438,7 @@
           "year": "2021",
           "venue": "Foundations and Trends® in Human–Computer Interaction 14 (4), 272-344, 2021",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:ufrVoPGSRksC",
-          "cites": 362,
+          "cites": 363,
           "q": "Q1",
           "sjr": 1.6,
           "qcat": "Computer Science Applications"
@@ -5449,7 +5449,7 @@
           "year": "2021",
           "venue": "arXiv preprint arXiv:2108.07258, 2021",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:LkGwnXOMwfcC",
-          "cites": 14896,
+          "cites": 14930,
           "nr": "na"
         },
         {
