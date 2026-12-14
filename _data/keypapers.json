@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "source": "arXiv + OpenAlex + Semantic Scholar",
   "topics": {
     "Deep persona": {
@@ -86,7 +86,7 @@
           "arxiv": "2506.19823",
           "cites": 211,
           "key": true,
-          "fwci": 81.61,
+          "fwci": 81.37,
           "pct": 1,
           "crank": "A*"
         },
@@ -169,20 +169,6 @@
           "nr": "na"
         },
         {
-          "title": "Personalizing Synthetic Respondents through External Matching: Evidence from Cross-Topic Response Generation",
-          "authors": "K Lin, T Chen, Y Li",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2612.16281",
-          "cites": 0,
-          "pubdate": "2026-12-10",
-          "arxiv": "2612.16281",
-          "doi": null,
-          "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
-          "first_seen": "2026-12-12",
-          "nr": "na"
-        },
-        {
           "title": "OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision",
           "authors": "S Liu, N Luo, Y Chen, et al.",
           "year": 2026,
@@ -250,20 +236,6 @@
           "doi": null,
           "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
           "first_seen": "2026-12-12",
-          "nr": "na"
-        },
-        {
-          "title": "MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research",
-          "authors": "J Ye, S Choudhary, I Dasgupta, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2612.05544",
-          "cites": 0,
-          "pubdate": "2026-12-03",
-          "arxiv": "2612.05544",
-          "doi": null,
-          "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
-          "first_seen": "2026-12-05",
           "nr": "na"
         },
         {
@@ -376,20 +348,6 @@
           "doi": null,
           "cited_key": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
           "first_seen": "2026-12-06",
-          "nr": "na"
-        },
-        {
-          "title": "Latent-Predisposition Personas for Heterogeneous and Reliable LLM Survey Simulation",
-          "authors": "G Bang, D Kim, M Min",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2611.29805",
-          "cites": 0,
-          "pubdate": "2026-11-22",
-          "arxiv": "2611.29805",
-          "doi": null,
-          "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
-          "first_seen": "2026-11-25",
           "nr": "na"
         },
         {
@@ -516,35 +474,6 @@
           "doi": null,
           "cited_key": "Persona Features Control Emergent Misalignment",
           "first_seen": "2026-12-09",
-          "nr": "na"
-        },
-        {
-          "title": "The 2nd Workshop on LLM Agents for Social Simulation",
-          "authors": "Y Yuan, H Gao, B Xu, et al.",
-          "year": 2026,
-          "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
-          "url": "https://doi.org/10.1145/3799682.3839292",
-          "cites": 0,
-          "pubdate": "2026-11-06",
-          "arxiv": null,
-          "doi": "10.1145/3799682.3839292",
-          "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
-          "first_seen": "2026-11-22",
-          "fwci": 0.0,
-          "crank": "A"
-        },
-        {
-          "title": "The Geometry of Simulated Perspectives: Dissociating Representation and Behaviour in a Multimodal Language Model",
-          "authors": "M Immertreu, F Abdullahu, T Kinfe, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2611.08262",
-          "cites": 1,
-          "pubdate": "2026-11-05",
-          "arxiv": "2611.08262",
-          "doi": null,
-          "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
-          "first_seen": "2026-11-22",
           "nr": "na"
         },
         {
@@ -700,9 +629,79 @@
           "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
           "first_seen": "2026-12-12",
           "nr": "na"
+        },
+        {
+          "title": "Memory-Aware Reward Modeling: Learning Human Preferences for LLM Memory Use",
+          "authors": "Y Dong, Z He, C Yu, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.31272",
+          "cites": 1,
+          "pubdate": "2026-10-22",
+          "arxiv": "2610.31272",
+          "doi": "10.48550/arxiv.2610.31272",
+          "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
+          "first_seen": "2026-12-14",
+          "nr": "na"
+        },
+        {
+          "title": "Model Organisms of Collusion: Corrective Transfer in Untrusted Monitors",
+          "authors": "J Rivera, A Spiesberger, J Vazquez, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.30582",
+          "cites": 0,
+          "pubdate": "2026-10-22",
+          "arxiv": "2610.30582",
+          "doi": "10.48550/arxiv.2610.30582",
+          "cited_key": "Persona Features Control Emergent Misalignment",
+          "first_seen": "2026-12-14",
+          "nr": "na"
+        },
+        {
+          "title": "PreCoMem: Predictive Cognitive Memory for Self-Evolving Long-Term Dialogue Agents",
+          "authors": "J Zhong, Z Liu, P Cao, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.29467",
+          "cites": 2,
+          "pubdate": "2026-10-21",
+          "arxiv": "2610.29467",
+          "doi": "10.48550/arxiv.2610.29467",
+          "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
+          "first_seen": "2026-12-14",
+          "nr": "na"
+        },
+        {
+          "title": "Where Do LLMs Learn to Recommend AI?",
+          "authors": "B Trabelsi, J Shaki, S Kraus",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.29785",
+          "cites": 0,
+          "pubdate": "2026-10-21",
+          "arxiv": "2610.29785",
+          "doi": "10.48550/arxiv.2610.29785",
+          "cited_key": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
+          "first_seen": "2026-12-14",
+          "nr": "na"
+        },
+        {
+          "title": "Pluralistic Alignment in Large Language Models: Objectives, Human References, and Preference Representations",
+          "authors": "M Wu, U Bodhwani",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.24471",
+          "cites": 1,
+          "pubdate": "2026-10-17",
+          "arxiv": "2610.24471",
+          "doi": "10.48550/arxiv.2610.24471",
+          "cited_key": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
+          "first_seen": "2026-12-14",
+          "nr": "na"
         }
       ],
-      "n_citing": 443,
+      "n_citing": 411,
       "query": "persona generation"
     },
     "gABM": {
@@ -727,7 +726,7 @@
           "venue": "arXiv",
           "topic": "gABM",
           "arxiv": "2312.03664",
-          "cites": 238,
+          "cites": 239,
           "key": true,
           "nr": "na"
         },
@@ -950,23 +949,6 @@
       ],
       "citing": [
         {
-          "title": "From rules to reasoning: A systematic review of agent-based and LLM-empowered simulation of public collaboration",
-          "authors": "Y Jie, S Hu, J Su, et al.",
-          "year": 2027,
-          "venue": "Information Processing & Management",
-          "url": "https://doi.org/10.1016/j.ipm.2026.105184",
-          "cites": 0,
-          "pubdate": "2027-02-01",
-          "arxiv": null,
-          "doi": "10.1016/j.ipm.2026.105184",
-          "cited_key": "Generative Agent-Based Modeling: Unveiling Social System Dyn",
-          "first_seen": "2026-12-06",
-          "fwci": 0.0,
-          "q": "Q1",
-          "sjr": 1.84,
-          "qcat": "Computer Science Applications"
-        },
-        {
           "title": "LLM-driven paradigm for agent-based modeling and simulation: A review and organizing framework",
           "authors": "J Wang, X Li, G Xiao",
           "year": 2027,
@@ -976,7 +958,7 @@
           "pubdate": "2027-02-01",
           "arxiv": null,
           "doi": "10.1016/j.cosrev.2026.101054",
-          "cited_key": "Generative Agent-Based Modeling: Unveiling Social System Dyn",
+          "cited_key": "Agent-Based Modelling Meets Generative AI in Social Network ",
           "first_seen": "2026-12-07",
           "fwci": 0.92,
           "q": "Q1",
@@ -1015,23 +997,6 @@
           "qcat": "Architecture"
         },
         {
-          "title": "Precomputed Spatial Context for Urban Agent-Based Models: Runtime Gains and Output Trade-Offs",
-          "authors": "P Atchade-Adelomou, A Mora-Carrero, L Pastor, et al.",
-          "year": 2026,
-          "venue": "ISPRS International Journal of Geo-Information",
-          "url": "https://doi.org/10.3390/ijgi15120547",
-          "cites": 0,
-          "pubdate": "2026-12-03",
-          "arxiv": null,
-          "doi": "10.3390/ijgi15120547",
-          "cited_key": "Generative Agent-Based Modeling: Unveiling Social System Dyn",
-          "first_seen": "2026-12-06",
-          "fwci": 0.0,
-          "q": "Q1",
-          "sjr": 0.71,
-          "qcat": "Earth and Planetary Sciences (miscellaneous)"
-        },
-        {
           "title": "AI-Augmented Cyber-Social Dynamics and Collective Decision-Making: A Survey",
           "authors": "M Feng, Z Zeng, Q Li, et al.",
           "year": 2026,
@@ -1062,23 +1027,6 @@
           "cited_key": "Generative agent-based modeling with actions grounded in phy",
           "first_seen": "2026-12-08",
           "nr": "na"
-        },
-        {
-          "title": "From housing decisions to built form: A generative-agent framework for rural settlement simulation",
-          "authors": "J Yang, W Wang, J Wu, et al.",
-          "year": 2026,
-          "venue": "Frontiers of Architectural Research",
-          "url": "https://doi.org/10.1016/j.foar.2026.10.007",
-          "cites": 0,
-          "pubdate": "2026-12-01",
-          "arxiv": null,
-          "doi": "10.1016/j.foar.2026.10.007",
-          "cited_key": "Generative Agent-Based Modeling: Unveiling Social System Dyn",
-          "first_seen": "2026-12-06",
-          "fwci": 0.0,
-          "q": "Q1",
-          "sjr": 0.9,
-          "qcat": "Archeology"
         },
         {
           "title": "Safe policy scheduling for coordinated prosumer-to-prosumer energy trading in multi-carrier energy systems",
@@ -1163,7 +1111,7 @@
           "pubdate": "2026-11-25",
           "arxiv": null,
           "doi": "10.3390/rs18234059",
-          "cited_key": "Generative Agent-Based Modeling: Unveiling Social System Dyn",
+          "cited_key": "Mechanism Plausibility in Generative Agent-Based Modeling",
           "first_seen": "2026-11-30",
           "fwci": 0.0,
           "q": "Q1",
@@ -1256,40 +1204,6 @@
           "cited_key": "Generative agent-based modeling with actions grounded in phy",
           "first_seen": "2026-12-08",
           "nr": "na"
-        },
-        {
-          "title": "From fragmented survey evidence to transferable behavioral models: a framework for electric vehicle adoption",
-          "authors": "S Zhang, S Yu",
-          "year": 2026,
-          "venue": "Transportation Letters",
-          "url": "https://doi.org/10.1080/19427867.2026.2764452",
-          "cites": 0,
-          "pubdate": "2026-11-17",
-          "arxiv": null,
-          "doi": "10.1080/19427867.2026.2764452",
-          "cited_key": "Generative Agent-Based Modeling: Unveiling Social System Dyn",
-          "first_seen": "2026-12-06",
-          "fwci": 0.0,
-          "q": "Q2",
-          "sjr": 0.87,
-          "qcat": "Transportation"
-        },
-        {
-          "title": "Cognitive grounding improves LLM simulation of collective human behavior.",
-          "authors": "H Zhu, B Heydari",
-          "year": 2026,
-          "venue": "Nature Computational Science",
-          "url": "https://doi.org/10.1038/s43588-026-01080-z",
-          "cites": 2,
-          "pubdate": "2026-11-16",
-          "arxiv": null,
-          "doi": "10.1038/s43588-026-01080-z",
-          "cited_key": "Generative Agent-Based Modeling: Unveiling Social System Dyn",
-          "first_seen": "2026-12-06",
-          "fwci": 1.85,
-          "q": "Q1",
-          "sjr": 4.25,
-          "qcat": "Computer Networks and Communications"
         },
         {
           "title": "From Vision to Interaction: Evaluating Dynamic Social Intelligence of VLM Agents in ALIVE-World",
@@ -1553,9 +1467,83 @@
           "q": "Q1",
           "sjr": 1.03,
           "qcat": "Artificial Intelligence"
+        },
+        {
+          "title": "Inspectable LLM-Simulated Participants for Qualitative Interview Rehearsal",
+          "authors": "H Zhang, Q Hu, Z Zhang, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.27333",
+          "cites": 0,
+          "pubdate": "2026-10-19",
+          "arxiv": "2610.27333",
+          "doi": "10.48550/arxiv.2610.27333",
+          "cited_key": "Design and Evaluation of Generative Agent-based Platform for",
+          "first_seen": "2026-12-14",
+          "nr": "na"
+        },
+        {
+          "title": "LLM Evolution in a Simple Simulated Market",
+          "authors": "C Pilgrim, C Krupenye, D Biro, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.24033",
+          "cites": 0,
+          "pubdate": "2026-10-16",
+          "arxiv": "2610.24033",
+          "doi": "10.48550/arxiv.2610.24033",
+          "cited_key": "Generative agent-based modeling with actions grounded in phy",
+          "first_seen": "2026-12-14",
+          "nr": "na"
+        },
+        {
+          "title": "Structural Dependence, Imitation or Herding? A Multi-Agent Simulation of Global Intermedia Agenda Setting",
+          "authors": "M Yousuf, A Habib",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.20144",
+          "cites": 0,
+          "pubdate": "2026-10-14",
+          "arxiv": "2610.20144",
+          "doi": "10.48550/arxiv.2610.20144",
+          "cited_key": "Do Large Language Models Solve the Problems of Agent-Based M",
+          "first_seen": "2026-12-14",
+          "nr": "na"
+        },
+        {
+          "title": "AI-generated language remains systematically distinguishable from human communication",
+          "authors": "N Pagan, P Törnberg, C Bail, et al.",
+          "year": 2026,
+          "venue": "Proceedings of the National Academy of Sciences",
+          "url": "https://doi.org/10.1073/pnas.2531748123",
+          "cites": 15,
+          "pubdate": "2026-10-12",
+          "arxiv": null,
+          "doi": "10.1073/pnas.2531748123",
+          "cited_key": "Can Generative Agent-Based Modeling Replicate the Friendship",
+          "first_seen": "2026-12-14",
+          "fwci": 13.79,
+          "pct": 10,
+          "q": "Q1",
+          "sjr": 3.28,
+          "qcat": "Multidisciplinary"
+        },
+        {
+          "title": "From Caricature to Collective Artifact: How Persona Construction Drives Polarization in Generative Social Simulations",
+          "authors": "D Michailidis, P Törnberg, F Santos",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.16498",
+          "cites": 1,
+          "pubdate": "2026-10-12",
+          "arxiv": "2610.16498",
+          "doi": "10.48550/arxiv.2610.16498",
+          "cited_key": "Agent-Based Modelling Meets Generative AI in Social Network ",
+          "first_seen": "2026-12-14",
+          "nr": "na"
         }
       ],
-      "n_citing": 539,
+      "n_citing": 427,
       "query": "social simulations"
     }
   }
