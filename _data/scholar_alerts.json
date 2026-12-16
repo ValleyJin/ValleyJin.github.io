@@ -3,6 +3,168 @@
   "source": "Google Scholar alerts (email)",
   "items": [
     {
+      "title": "Challenges in Public Opinion Research",
+      "url": "https://joshclinton.com/assets/papers/C_ARPS2027.pdf",
+      "authors": "JD Clinton - Annu. Rev. Polit. Sci, 2027",
+      "snippet": "The study of public opinion has always confronted a fundamental problem of representation: how to characterize the opinions of a diverse public using survey responses from the relatively few people who decide to participate. Researchers have long relied on statistical adjustments and models to compensate for incomplete or unrepresentative human signals, but Artificial intelligence (AI) changes this tension by greatly expanding the role that models can have in the collection …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-16",
+      "nr": "na"
+    },
+    {
+      "title": "The AI Teammate as a Design Object: Personality, Participation, and the Social Fabric of Human–AI Teams",
+      "url": "https://escholarship.org/content/qt1nq271c9/qt1nq271c9.pdf",
+      "authors": "MA Samadi - 2026",
+      "snippet": "This dissertation contributes the Relationally Grounded AI Teammate Framework, an account of how a configurable AI design relates to the role the AI enacts in a discussion, to the exchanges among the humans, and to distinct outcomes, and a specification checklist for studies of AI teammates. Collaboration is a skill students are meant to learn, and belonging is associated with persistence in college. An AI teammate that changes how students respond to and build on one another may …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-16",
+      "nr": "na"
+    },
+    {
+      "title": "Dealing with Artificial Intelligence (AI)-Driven Crises: Advancing Situational Crisis Communication Theory Through Accuracy Nudges and Message Sources in …",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/1062726X.2026.2774503",
+      "authors": "Y Kim, H Lim, C Shao - Journal of Public Relations Research, 2026",
+      "snippet": "This research aims to identify effective crisis response interventions for artificial intelligence (AI)-deepfake crises by examining the roles of accuracy-nudge interventions and generative AI. The findings of two online experiments with 908 social media users (N= 908), using both hypothetical and real-company contexts, revealed consistent positive effects of accuracy nudges in correction messages (ie a false tag) on increasing authenticity and protecting organizational reputation …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-16",
+      "q": "Q1",
+      "sjr": 1.25,
+      "qcat": "Public Administration"
+    },
+    {
+      "title": "RISE: Reasoning with Interactions for LLM Agents in Multi-Agent Simulation",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0957417426043812",
+      "authors": "Z Zhao, Y Guo, X Liu, Q Ma, H Yu, X Xue - Expert Systems with Applications, 2026",
+      "snippet": "LLM-based agents are increasingly deployed as the reasoning core of multi-agent simulations, yet their decisions are made one step at a time, in worlds where the outcome of an action only emerges after other agents react and the environment evolves. A locally favorable move can be punished several steps later by a chain of reactions the agent has not yet observed, and a single-step LLM call has no mechanism to tell the two apart. We propose RISE (R easoning with I nteractions in S …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-16",
+      "q": "Q1",
+      "sjr": 1.94,
+      "qcat": "Artificial Intelligence"
+    },
+    {
+      "title": "Training Models",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-24391-1_2",
+      "authors": "S Barbon Junior - Data Management for the AI Era: Ensuring Reliability …, 2026",
+      "snippet": "Training models is a central activity in data-driven systems, directly linking data management practices with the ability to generate reliable and accountable knowledge. This chapter examines two complementary strategies: training models from scratch and adapting pre-trained model. Training from scratch provides control and flexibility but requires extensive datasets, computational resources, and strict governance, while adaptation reduces costs and accelerates deployment by …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-16",
+      "q": "Q2",
+      "sjr": 0.54,
+      "qcat": "Computer Science Applications"
+    },
+    {
+      "title": "Human detection capabilities and processing mechanisms of algorithmically manipulated faces",
+      "url": "https://dr.ntu.edu.sg/bitstreams/e88d8bad-de96-4b42-a690-862ccd4a2748/download",
+      "authors": "Z Zhao - 2026",
+      "snippet": "The rapid advancement of deep learning has enabled increasingly realistic face manipulations, threatening information integrity, social trust, and forensic reliability. Despite the development of automated deepfake detection models, the detection capabilities of human users, who ultimately decide what to trust, remain insufficiently understood. This thesis aims to advance understanding of how humans detect and process algorithmically manipulated faces. Study 1 systematically examined human …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-16",
+      "nr": "na"
+    },
+    {
+      "title": "DiaDEM: Advancing Demographic-Aware Learning for Modeling Human Disagreement in Subjective Natural Language Processing",
+      "url": "https://repository.rit.edu/cgi/viewcontent.cgi?article=13988&context=theses",
+      "authors": "SU Shetty - 2026",
+      "snippet": "When people annotate subjective content, their judgments often differ across annotators. These differences are commonly treated as annotation noise, and standard pipelines reduce multiple judgments to a single consensus label. That collapse discards which interpretations were disagreed upon, and it privileges the largest group of raters. This thesis asks what a model can recover if it instead keeps the person in the loop: the label this annotator gave this item, and the mix of labels …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-16",
+      "nr": "na"
+    },
+    {
+      "title": "Deep learning-based software vulnerability detection: A systematic literature review and recent advances",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0950584926004106",
+      "authors": "Z Li, J Peng - Information and Software Technology, 2026",
+      "snippet": "Context: Software vulnerability detection is a critical and challenging task essential for maintaining the security and stability of software systems. While traditional static and dynamic analysis techniques have been widely adopted, deep learning-based methods have emerged as a significant advancement in software vulnerability detection. Objectives: To provide a clearer understanding of the complementary advantages of task-or representation-specific architectures (eg, GNN and LSTM) and …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-16",
+      "q": "Q1",
+      "sjr": 1.05,
+      "qcat": "Computer Science Applications"
+    },
+    {
+      "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+      "url": "https://arxiv.org/pdf/2612.16496",
+      "authors": "J Li, CY Chen, J Huang, M Shi, F Zhou, H Shi - arXiv preprint arXiv:2612.16496, 2026",
+      "snippet": "We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora, and rollout sampling insufficiently explored. We first audit existing benchmarks and aesthetic metrics to build a length-stratified evaluation suite with an independent visual-appeal metric …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-16",
+      "nr": "na"
+    },
+    {
+      "title": "Algorithmic Awareness as an Epistemic Virtue: Reframing Critical Digital Literacy Beyond Technical Skill",
+      "url": "https://www.igi-global.com/chapter/algorithmic-awareness-as-an-epistemic-virtue/430813",
+      "authors": "E Uygun, LG Genç - AI-Driven Communication Ecologies Shaping Media …, 2027",
+      "snippet": "Skill-based literacy frameworks assume that capable users can inspect, verify and triangulate the information they meet, an assumption that AI-driven communication ecologies weaken through opacity, non-stationarity, and personalization. This chapter argues that algorithmic awareness is better understood as a cluster of intellectual virtues than as a set of procedures. Drawing on responsibilist virtue epistemology, research on trust calibration and epistemic vigilance, and empirical …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-16",
+      "nr": "na"
+    },
+    {
+      "title": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents",
+      "url": "https://arxiv.org/pdf/2612.16981",
+      "authors": "L Cross, SCY Chan, D Paglieri, B Eoff, K Somandepalli… - arXiv preprint arXiv …, 2026",
+      "snippet": "Generative agents have demonstrated promising fidelity in simulating human behavior on lab experiments and surveys. But can such agents sustain coherent lives and psychological responses across an entire simulated town with real-world …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-16",
+      "nr": "na"
+    },
+    {
+      "title": "Artificial intelligence (AI) 3: leveraging large language models (LLM) for behavioural economics—internal validity and elicitation of mental models",
+      "url": "https://www.elgaronline.com/abstract/book/9781800881587/chapter6.xml",
+      "authors": "B Jabarian - Encyclopedia of Experimental Social Science, 2026",
+      "snippet": "This entry explores the transformative potential of large language models (LLM) and generative artificial intelligence (AI) in behavioural and experimental economics, specifically focusing on optimising internal validity. It details how AI can enhance …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-16",
+      "q": "Q1",
+      "sjr": 0.88,
+      "qcat": "Multidisciplinary"
+    },
+    {
+      "title": "GJP: Fast and Efficient Join-Project Query Processing on GPUs Using Density-Aware Matrix Multiplication",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3856347",
+      "authors": "S Lee, S Lee, H Cha, C Lim, Y Kim - Proceedings of the ACM on Management of …, 2026",
+      "snippet": "Graphics Processing Units (GPUs) have emerged as attractive hardware accelerators for data analytics workloads involving join-project queries, such as set similarity, graph reachability, and recommendation systems. Many of these workloads rely on join-project queries over relational data, where a join is followed by a projection that eliminates duplicates. These queries can produce intermediate join results that are much larger than the final output. Prior CPU-based join-project …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-16",
+      "nr": "na"
+    },
+    {
+      "title": "Naringenin, a Non-saponin Flavonoid of Panax ginseng, Mitigates Lethal Sepsis via Suppression of Caspase-11 Noncanonical Inflammasome Activation",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1226845326002320",
+      "authors": "DH Choi, SY Lee, YS Yi - Journal of Ginseng Research, 2026",
+      "snippet": "Background Naringenin is a naturally occurring non-saponin flavonoid found in Panax ginseng and may contribute to the plant's pharmacological properties. Here, we examined whether naringenin modulates caspase-11 noncanonical inflammasome-associated inflammation in macrophages and in a mouse model of acute lethal sepsis. Methods For in vivo study, acute lethal sepsis was elicited in mice through intraperitoneal administration of lipopolysaccharide (LPS). Survival …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-16",
+      "q": "Q1",
+      "sjr": 1.49,
+      "qcat": "Biochemistry, Genetics and Molecular Biology (miscellaneous)"
+    },
+    {
+      "title": "Potential of Microbial: Assisted Nanoparticles During Biobutanol and Biohydrogen Production",
+      "url": "https://www.torrossa.com/gs/resourceProxy?an=6354476&publisher=FZO583#page=218",
+      "authors": "S Majumdera, A Thakurb, P Thakura - About the Series Editor",
+      "snippet": "The intensifying global demand for renewable and sustainable energy sources has led to an increased search for efficient biofuel production methods. Biofuels, such as biobutanol and biohydrogen, are considered promising alternatives to fossil fuels due to their renewable nature and lower environmental impact. However, conventional production methods for these biofuels face several challenges, including low yields, energy-intensive processes, and the presence of inhibitory by …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-16",
+      "nr": "na"
+    },
+    {
       "title": "When Public Identity Expression Prompts Premature Identity Completion: Self-Reflective Job Titles, Race, and Leadership Emergence",
       "url": "https://journals.sagepub.com/doi/abs/10.1177/01492063261501921",
       "authors": "TD Mitchell, BP Acton, P Coyle, GJ Lemoine - Journal of Management, 2026",
@@ -278,162 +440,6 @@
       "kind": "Citation",
       "scholar": "Joon Sung Park",
       "date": "2026-12-13",
-      "nr": "na"
-    },
-    {
-      "title": "Awake In Vivo Electrophysiology Using Neuropixels Probes During Vestibulo-Ocular Reflex Adaptation Training in Mice",
-      "url": "https://www.jove.com/t/75105/awake-vivo-electrophysiology-using-neuropixels-probes-during",
-      "authors": "AE Redford, TL Stay - Journal of Visualized Experiments (JoVE), 2026",
-      "snippet": "This protocol describes a method for acute, high-density Neuropixels recording in awake, head-fixed mice during vestibulo-ocular reflex (VOR) adaptation training. It combines recording of cerebellar neuronal activity with Neuropixels probes, eye movements with infrared video oculography, and vestibular stimulation with motorized rotation, allowing neural activity and behavior to be measured simultaneously. The vestibulo-ocular reflex (VOR) is a well-characterized model …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-13",
-      "q": "Q2",
-      "sjr": 0.41,
-      "qcat": "Chemical Engineering (miscellaneous)"
-    },
-    {
-      "title": "Order-Marginalized Scoring for Masked Diffusion Models",
-      "url": "https://openreview.net/pdf?id=EE2N89jedk",
-      "authors": "A Deng, S Thrun - The Fortieth Annual Conference on Neural Information …",
-      "snippet": "Any-order autoregressive models are trained under an objective that is symmetric over decoding orders, but at sampling time a single order must be committed to. A common task with such models is to evaluate the log-probability of a candidate sequence. We show that this evaluation depends substantially on the decoding order used to compute it: for a model trained on a synthetic grammar, different orders yield different most-likely completions; for a model pre-trained on OpenWebText, different …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-13",
-      "nr": "na"
-    },
-    {
-      "title": "Heterointerface-engineered regulation of ion dissociation and migration in liquid stream-current generator",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2589965126001698",
-      "authors": "E Cui, Y Bu, Y Yang, D Yang, L Zhang, P Wu, F Wang… - Nano Materials Science, 2026",
-      "snippet": "Abstract Liquid Stream-Current Generators (LSCGs) are emerging water-flow-driven energy conversion devices governed by nanoscale solid-liquid interactions and ion transport in confined channels. However, conventional active layers often suffer from a trade-off between interfacial ion generation and subsequent ion transport because highly charged surfaces and low-resistance nanochannels are difficult to integrate within a single material. Here, an Al 2 O 3/UIO-66 nanocomposite active layer was …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-13",
-      "q": "Q1",
-      "sjr": 2.44,
-      "qcat": "Chemical Engineering (miscellaneous)"
-    },
-    {
-      "title": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
-      "url": "https://arxiv.org/pdf/2612.07423",
-      "authors": "JJ Rout, A Anurag - arXiv preprint arXiv:2612.07423, 2026",
-      "snippet": "Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present EdgeVDB, an open-source embedded vector database written in C++ 17 with a single C interface used by Kotlin, Swift and Python bindings. Around an HNSW index it packages lexical (BM25) and structural ranking signals, a rule-based entity graph, an object and relation store, and device-to-device …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-13",
-      "nr": "na"
-    },
-    {
-      "title": "Emptying Input Columns at a Fixed Weight Count: A Pre-Specified Placebo Test in Pruned Transformer Encoders",
-      "url": "https://arxiv.org/pdf/2612.09092",
-      "authors": "VV Dingari, AJ Scriffignano, NC Dingari - arXiv preprint arXiv:2612.09092, 2026",
-      "snippet": "Recent work treats input columns that a pruner empties, so that no kept weight reads the input (\" channel corruption\"), as harmful and designs pruning scores to avoid them. We test a narrow form of this claim at a fixed kept-weight count per matrix. One MNLI checkpoint each of DistilBERT, BERT and RoBERTa was pruned to 50-70% sparsity by magnitude or Wanda scores and repaired so that no row or column was empty. An isolate arm then emptied a random 5% of each matrix's input columns, and …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-13",
-      "nr": "na"
-    },
-    {
-      "title": "Long-Term Trends in the Incidence, Prevalence, and Burden of Stroke in Korea, 1990–2023: Changes in Premature Mortality and Disability Burden",
-      "url": "https://www.jkspm.org/journal/download_pdf.php?doi=10.13066/kspm.2026.21.4.25",
-      "authors": "DY Lee - Korean Society of Physical Medicine, 2026",
-      "snippet": "PURPOSE: This study examined the long-term trends for the incidence, prevalence, mortality, and burden of stroke in Korea from 1990 to 2023, focusing on premature mortality and nonfatal disability. METHODS: National-level estimates from the Global Burden of Disease Study 2023 were analyzed for both sexes. The absolute numbers and age-standardized rates (ASRs) for the incidence, prevalence, deaths, disability-adjusted life years (DALYs), years of life lost (YLLs), and years lived with disability …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-13",
-      "nr": "na"
-    },
-    {
-      "title": "Effects of Robot-Assisted Gait Training for Patients with Subacute Stroke on Spatiotemporal Gait Variables: A Pilot Study",
-      "url": "https://www.jkspm.org/journal/download_pdf.php?doi=10.13066/kspm.2026.21.4.143",
-      "authors": "CU Jung, HS Lee, HC Seon - Korean Society of Physical Medicine, 2026",
-      "snippet": "PURPOSE: To compare the effects of overground robot-assisted gait training, treadmill-type robot-assisted gait training, and treadmill gait training on the spatiotemporal gait variables in patients with subacute stroke. METHODS: This pilot pretest-posttest control group study included 30 inpatients with subacute stroke assigned to overground robot-assisted gait training, treadmill-type robot-assisted gait training, or treadmill gait training groups (n= 10 each). All groups received eight …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-13",
-      "nr": "na"
-    },
-    {
-      "title": "Wingwave-Coaching als Intervention für einen bewussteren und gesünderen Umgang mit dem Smartphone bei Jugendlichen und jungen Erwachsenen zwischen 15 …",
-      "url": "https://staging.wingwave.com/fileadmin/user_upload/presse/pdf/20260212_ALRAM_KATHARINA_Bachelorarbeit.pdf",
-      "authors": "KM Alram, BA BA",
-      "snippet": "Bachelorarbeit Page 1 Bachelorarbeit Internationale Hochschule Fernstudium \r\nStudiengang: Bachelor of Science – Angewandte Psychologie Wingwave-Coaching als \r\nIntervention für einen bewussteren und gesünderen Umgang mit dem Smartphone bei \r\nJugendlichen und jungen Erwachsenen zwischen 15 und 24 Jahren Verfasserin: \r\nKatharina Maria Alram, BA BA Abgabedatum: 12.02.2026 Page 2 II I Danksagung An \r\ndieser Stelle möchte ich mich bei all jenen Personen bedanken, die mich maßgeblichen …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-13",
-      "nr": "na"
-    },
-    {
-      "title": "WEAR RATE ANALYSIS OF BRAKE LINING USING LINEAR REGRESSION METHOD ON 40 TON CAPACITY DUMP TRUCKS",
-      "url": "https://prosiding.pnj.ac.id/index.php/sntm/article/download/6815/3759",
-      "authors": "D Putra, N Aisyah, FEW Winarto, R Krisnaputra - Prosiding Seminar Nasional Teknik …, 2026",
-      "snippet": "Sistem pengereman merupakan komponen kritis yang menjamin keselamatan operasi dump truck di area pertambangan terbuka. Brake lining sebagai elemen utama berpotensi mengalami penurunan ketebalan secara progresif seiring jam operasi, dan pola degradasinya kerap berbeda antar posisi roda fenomena yang dikenal sebagai keausan asimetris. Penelitian ini menyajikan analisis kuantitatif laju keausan Penelitian ini bertujuan untuk:(1) menentukan laju keausan brake lining per …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-13",
-      "nr": "na"
-    },
-    {
-      "title": "TradeSwarm: A Multi-agent Collaborative Quantitative Trading System",
-      "url": "https://link.springer.com/chapter/10.1007/978-981-92-8233-3_7",
-      "authors": "Z Li, N Ahmed, C Zhu, C Yu, Z Jin - International Conference on Neural Information …, 2027",
-      "snippet": "Conventional quantitative trading systems often rely heavily on price-based indicators and are limited in their ability to integrate heterogeneous information, such as news, sentiment, and fundamentals, into a unified decision process. In addition, many backtesting pipelines separate strategy generation from execution feedback, limiting cross-day adaptation. This paper presents TradeSwarm, a LangGraph-based multi-agent collaborative trading system organized into data, memory, and decision …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-11",
-      "crank": "B"
-    },
-    {
-      "title": "A Three-Layer Reference Architecture for Agentic Engineering Integrating Runtime Harnesses, Evidence-Driven Execution Loops, and Explicit Workflow Graphs for …",
-      "url": "https://aijcst.com/index.php/aijcst/article/download/363/341",
-      "authors": "G Shekhar - American International Journal of Computer Science …, 2026",
-      "snippet": "A new paradigm for engineering autonomous systems that are able to plan, execute, monitor and complete complicated tasks with very little human interaction is gaining traction, and it is known as agentic engineering. The adoption of agentic systems in production systems, however, is certainly not without its difficulties with regard to reliability of execution, state management, task coordination, evidence checks, error recovery, and transparency of operations. Frequently, there is no common design for …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-11",
-      "nr": "na"
-    },
-    {
-      "title": "A Review of AI Novel Generation and Controllable Text Generation",
-      "url": "https://journals.zeuspress.org/index.php/CAI/article/download/2021/1816",
-      "authors": "Z Cui - Computers and Artificial Intelligence, 2026",
-      "snippet": "Artificial intelligence (AI) novel generation is an important research direction in natural language generation, and maintaining consistent character settings and logical self-consistency in long novels is its core challenge. This paper systematically reviews the technical progress of AI novel generation mainly from three aspects: controllable text generation, generative agents, and long-text narrative. At the level of controllable text generation, it focuses on three methods, the Content-Conditioned …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-11",
-      "q": "Q1",
-      "sjr": 0.94,
-      "qcat": "Computer Networks and Communications"
-    },
-    {
-      "title": "Архитектура мультиагентных интеллектуальных систем экологического мониторинга морского транспорта",
-      "url": "https://www.researchgate.net/profile/Alina-Chusova/publication/418787458_Intelligent_system_for_diagnosing_industrial_equipment_faults_based_on_acoustic_signals_using_neural_networks/links/6b122c7893f9f535eabdeec1/Intelligent-system-for-diagnosing-industrial-equipment-faults-based-on-acoustic-signals-using-neural-networks.pdf#page=286",
-      "authors": "ДГ Арсеньев, ДЕ Баскаков, ЕЮ Кузнецова… - МОРСКИЕ …, 2026",
-      "snippet": "Возрастающая сложность информационных систем выявляет ограничения монолитных архитектур при решении задач, требующих адаптивного, распределённого поведения. Предложена архитектура мультиагентной системы на основе генеративных моделей: кортежная модель системы, модель принятия решений агентом на основе марковских процессов с частичной наблюдаемостью, протоколы координации на базе Contract Net …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-11",
-      "nr": "na"
-    },
-    {
-      "title": "Supply ChainAgent: LLM-Driven Multi-agent Simulation of Complex Supply",
-      "url": "https://books.google.com/books?hl=ko&lr=&id=WW04EgAAQBAJ&oi=fnd&pg=PA85&ots=ZXHIc16Z8c&sig=xujPgvAJskPhsjxFcd350CcBLXI",
-      "authors": "Y Zhang, M Liu, Z Wang - Service-Oriented Computing–ICSOC 2025 Workshops …, 2026",
-      "snippet": "Modern supply chains are increasingly complex and dynamic due to global economic integration, enterprise digitalization, and frequent external disturbances, making it challenging for traditional simulation methods to capture the interactions and collaborative behaviors among enterprises. To address these challenges, this paper proposes a multi-agent supply chain simulation platform¹ driven by large language models (LLMs), which conceptualizes the supply chain as an ecosystem of …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-11",
-      "nr": "na"
-    },
-    {
-      "title": "Adaptive Intelligence Without Continuous Model Retraining",
-      "url": "https://www.milancheeks.com/papers/presence-adaptive-intelligence.pdf",
-      "authors": "M Cheeks",
-      "snippet": "Contemporary large language models exhibit substantial capabilities in reasoning, code generation, and task execution, but durable improvement through real-world interaction is often separated from model training. This paper proposes PRESENCE (Persistent Role-Adaptive, Environment-Native, Self-Evolving Cognitive Engine), an architecture for continuous system-level behavioral adaptation while the foundation model remains frozen. PRESENCE maintains an evolving external cognitive state …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-11",
       "nr": "na"
     }
   ]
