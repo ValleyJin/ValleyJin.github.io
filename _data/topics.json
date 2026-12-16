@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "field": "Computer Science · AI & databases",
   "topics": [
     {
@@ -55,7 +55,7 @@
           "qcat": "Applied Mathematics"
         }
       ],
-      "count": 15715
+      "count": 15855
     },
     {
       "topic": "gABM",
@@ -67,8 +67,8 @@
           "year": 2024,
           "venue": "System Dynamics Review",
           "url": "https://doi.org/10.1002/sdr.1761",
-          "cites": 158,
-          "fwci": 11.99,
+          "cites": 161,
+          "fwci": 12.18,
           "pct": 1,
           "q": "Q1",
           "sjr": 1.1,
@@ -91,7 +91,7 @@
           "venue": "Engineering Applications of Artificial Intelligence",
           "url": "https://doi.org/10.1016/j.engappai.2025.111343",
           "cites": 28,
-          "fwci": 5.98,
+          "fwci": 5.95,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.78,
@@ -111,7 +111,7 @@
           "qcat": "Computational Mathematics"
         }
       ],
-      "count": 84836
+      "count": 85295
     },
     {
       "topic": "Graph database",
@@ -162,7 +162,7 @@
           "nr": "na"
         }
       ],
-      "count": 174532
+      "count": 175185
     },
     {
       "topic": "Memory in Agentic AI",
@@ -207,7 +207,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 109130
+      "count": 109759
     },
     {
       "topic": "LLM inference serving",
@@ -219,8 +219,8 @@
           "year": 2024,
           "venue": "IEEE Computer Architecture Letters",
           "url": "https://doi.org/10.1109/lca.2024.3406038",
-          "cites": 71,
-          "fwci": 12.54,
+          "cites": 72,
+          "fwci": 12.6,
           "pct": 1,
           "q": "Q2",
           "sjr": 0.54,
@@ -243,8 +243,8 @@
           "year": 2026,
           "venue": "IEEE Transactions on Services Computing",
           "url": "https://doi.org/10.1109/tsc.2026.3670011",
-          "cites": 17,
-          "fwci": 30.63,
+          "cites": 18,
+          "fwci": 32.17,
           "pct": 1,
           "q": "Q1",
           "sjr": 1.6,
@@ -264,7 +264,7 @@
           "qcat": "Computer Networks and Communications"
         }
       ],
-      "count": 12549
+      "count": 12621
     },
     {
       "topic": "Ethereum Layer-2",
@@ -315,7 +315,7 @@
           "nr": "na"
         }
       ],
-      "count": 943
+      "count": 947
     },
     {
       "topic": "Zero-knowledge proofs (ZKP)",
@@ -371,7 +371,7 @@
           "qcat": "Information Systems"
         }
       ],
-      "count": 80521
+      "count": 80908
     },
     {
       "topic": "Graph neural networks (GNN)",
@@ -423,14 +423,14 @@
           "venue": "ACM Computing Surveys",
           "url": "https://doi.org/10.1145/3661821",
           "cites": 415,
-          "fwci": 69.71,
+          "fwci": 69.45,
           "pct": 1,
           "q": "Q1",
           "sjr": 5.99,
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 288638
+      "count": 289741
     },
     {
       "topic": "Ontology",
@@ -479,7 +479,7 @@
           "nr": "na"
         }
       ],
-      "count": 37725
+      "count": 37871
     },
     {
       "topic": "AI governance",
@@ -504,8 +504,8 @@
           "year": 2024,
           "venue": "Scientific Reports",
           "url": "https://doi.org/10.1038/s41598-024-71761-0",
-          "cites": 147,
-          "fwci": 11.22,
+          "cites": 148,
+          "fwci": 11.26,
           "pct": 1,
           "q": "Q1",
           "sjr": 0.89,
@@ -518,7 +518,7 @@
           "venue": "IEEE Access",
           "url": "https://doi.org/10.1109/access.2025.3598023",
           "cites": 68,
-          "fwci": 11.02,
+          "fwci": 10.94,
           "pct": 1,
           "q": "Q1",
           "sjr": 0.88,
@@ -538,7 +538,7 @@
           "qcat": "Communication"
         }
       ],
-      "count": 155322
+      "count": 156060
     },
     {
       "topic": "NeurIPS",
@@ -581,7 +581,7 @@
           "crank": "A*"
         }
       ],
-      "count": 13699
+      "count": 13698
     },
     {
       "topic": "ICML",
@@ -825,7 +825,7 @@
           "year": 2025,
           "venue": "Annual Meeting of the Association for Computational Linguistics",
           "url": "https://doi.org/10.48550/arXiv.2503.20290",
-          "cites": 41,
+          "cites": 43,
           "crank": "A*"
         },
         {
