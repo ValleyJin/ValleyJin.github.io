@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "last_full": "2026-09-23",
   "topics": [
     "Deep persona",
@@ -30620,7 +30620,68 @@
         "crank": "A*"
       }
     ],
-    "ICLR": [],
+    "ICLR": [
+      {
+        "title": "DAB-DETR: Dynamic Anchor Boxes are Better Queries for DETR",
+        "authors": "Liu, S., Li, F., Zhang, H., Yang, X., Qi, X., Su, H., et al.",
+        "year": 2022,
+        "venue": "International Conference on Learning Representations",
+        "url": "https://doi.org/10.48550/arXiv.2201.12329",
+        "cites": 1596,
+        "topic": "ICLR",
+        "crank": "A*"
+      },
+      {
+        "title": "A DIRT-T Approach to Unsupervised Domain Adaptation",
+        "authors": "Shu, R., Hung, H., Narui, H., & Ermon, S.",
+        "year": 2018,
+        "venue": "International Conference on Learning Representations",
+        "url": "https://doi.org/10.48550/arXiv.1802.08735",
+        "cites": 687,
+        "topic": "ICLR",
+        "crank": "A*"
+      },
+      {
+        "title": "NaturalSpeech 2: Latent Diffusion Models are Natural and Zero-Shot Speech and Singing Synthesizers",
+        "authors": "Shen, K., Ju, Z., Tan, X., Liu, E., Leng, Y., He, L., et al.",
+        "year": 2023,
+        "venue": "International Conference on Learning Representations",
+        "url": "https://doi.org/10.48550/arXiv.2304.09116",
+        "cites": 466,
+        "topic": "ICLR",
+        "crank": "A*"
+      },
+      {
+        "title": "Open-World Semi-Supervised Learning",
+        "authors": "Cao, K., Brbic, M., & Leskovec, J.",
+        "year": 2021,
+        "venue": "International Conference on Learning Representations",
+        "url": "https://doi.org/10.48550/arXiv.2102.03526",
+        "cites": 297,
+        "topic": "ICLR",
+        "crank": "A*"
+      },
+      {
+        "title": "An Exponential Learning Rate Schedule for Deep Learning",
+        "authors": "Li, Z., & Arora, S.",
+        "year": 2019,
+        "venue": "International Conference on Learning Representations",
+        "url": "https://doi.org/10.48550/arXiv.1910.07454",
+        "cites": 290,
+        "topic": "ICLR",
+        "crank": "A*"
+      },
+      {
+        "title": "On the Reliability of Watermarks for Large Language Models",
+        "authors": "Kirchenbauer, J., Geiping, J., Wen, Y., Shu, M., Saifullah, K., Kong, K., et al.",
+        "year": 2023,
+        "venue": "International Conference on Learning Representations",
+        "url": "https://doi.org/10.48550/arXiv.2306.04634",
+        "cites": 272,
+        "topic": "ICLR",
+        "crank": "A*"
+      }
+    ],
     "CVPR": [
       {
         "title": "2017 IEEE Conference on Computer Vision and Pattern Recognition, CVPR 2017, Honolulu, HI, USA, July 21-26, 2017",
