@@ -104,7 +104,7 @@
           "venue": "EPJ Data Science",
           "url": "https://doi.org/10.1140/epjds/s13688-025-00593-3",
           "cites": 8,
-          "fwci": 4.94,
+          "fwci": 4.89,
           "pct": 10,
           "q": "Q2",
           "sjr": 0.65,
@@ -146,7 +146,7 @@
           "venue": "Proceedings of the VLDB Endowment",
           "url": "https://doi.org/10.14778/3749646.3749671",
           "cites": 8,
-          "fwci": 1.34,
+          "fwci": 1.33,
           "q": "Q1",
           "sjr": 1.77,
           "qcat": "Computer Science (miscellaneous)"
@@ -175,7 +175,7 @@
           "venue": "Proceedings of the VLDB Endowment",
           "url": "https://doi.org/10.14778/3827998.3828145",
           "cites": 3,
-          "fwci": 5.44,
+          "fwci": 5.36,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.77,
@@ -257,7 +257,7 @@
           "venue": "IEEE Transactions on Services Computing",
           "url": "https://doi.org/10.1109/tsc.2026.3732701",
           "cites": 3,
-          "fwci": 5.44,
+          "fwci": 5.36,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.6,
@@ -269,7 +269,53 @@
     {
       "topic": "Ethereum Layer-2",
       "query": "Ethereum layer-2 rollup",
-      "papers": []
+      "papers": [
+        {
+          "title": "A stochastic performance model for evaluating ethereum layer-2 rollups",
+          "authors": "Melo, C., Miqueias, J., Messias, J., Gonçalves, G., Silva, F. A., Soares, A., et al.",
+          "year": 2025,
+          "venue": "Future Generation Computer Systems",
+          "url": "https://doi.org/10.1016/j.future.2025.108316",
+          "cites": 6,
+          "fwci": 2.14,
+          "q": "Q1",
+          "sjr": 1.48,
+          "qcat": "Computer Networks and Communications"
+        },
+        {
+          "title": "Kajian Literatur: Rollups Sebagai Solusi Skalabilitas Ethereum dari Layer 1 ke Layer 2",
+          "authors": "Kumala, Y. N., Parlika, R., & Maulana, H.",
+          "year": 2026,
+          "venue": "Prosiding Seminar Nasional Informatika Bela Negara",
+          "url": "https://doi.org/10.33005/santika.v6i1.912",
+          "cites": 0,
+          "fwci": 0.0,
+          "nr": "na"
+        },
+        {
+          "title": "A Scalable Layer 2 Off-Chain Protocol for Blockchain Using Ethereum Rollups",
+          "authors": "Unnikrishnan, K. N., & Paul, P. V.",
+          "year": 2026,
+          "venue": "Computing and Informatics",
+          "url": "https://doi.org/10.31577/cai_2026_4_902",
+          "cites": 0,
+          "fwci": 0.0,
+          "q": "Q3",
+          "sjr": 0.29,
+          "qcat": "Computational Theory and Mathematics"
+        },
+        {
+          "title": "Layer 2 Ecosystem of the Ethereum Blockchain",
+          "authors": "Belz, O.",
+          "year": 2024,
+          "venue": "ЕКОНОМІКА І РЕГІОН Науковий вісник",
+          "url": "https://doi.org/10.26906/eir.2024.2(93).3396",
+          "cites": 4,
+          "fwci": 0.69,
+          "nr": "na"
+        }
+      ],
+      "count": 947
     },
     {
       "topic": "Zero-knowledge proofs (ZKP)",
@@ -295,7 +341,7 @@
           "venue": "IACR Communications in Cryptology",
           "url": "https://doi.org/10.62056/ayiv4fe-3",
           "cites": 1,
-          "fwci": 0.19,
+          "fwci": 0.18,
           "nr": "na"
         },
         {
@@ -438,7 +484,61 @@
     {
       "topic": "AI governance",
       "query": "AI governance",
-      "papers": []
+      "papers": [
+        {
+          "title": "Open Problems in Technical AI Governance",
+          "authors": "Reuel, A., Bucknall, B., Casper, S., Fist, T., Soder, L., Aarne, O., et al.",
+          "year": 2025,
+          "venue": "Transactions on machine learning research",
+          "url": "https://doi.org/10.48550/arxiv.2407.14981",
+          "cites": 192,
+          "fwci": 28.5,
+          "pct": 1,
+          "q": "Q2",
+          "sjr": 0.74,
+          "qcat": "Artificial Intelligence"
+        },
+        {
+          "title": "Trust, trustworthiness and AI governance",
+          "authors": "Lahusen, C., Maggetti, M., & Slavkovik, M.",
+          "year": 2024,
+          "venue": "Scientific Reports",
+          "url": "https://doi.org/10.1038/s41598-024-71761-0",
+          "cites": 148,
+          "fwci": 11.26,
+          "pct": 1,
+          "q": "Q1",
+          "sjr": 0.89,
+          "qcat": "Multidisciplinary"
+        },
+        {
+          "title": "AI Governance in the Context of the EU AI Act",
+          "authors": "Kim, B., Jeong, S., Cho, B., & Chung, J.",
+          "year": 2025,
+          "venue": "IEEE Access",
+          "url": "https://doi.org/10.1109/access.2025.3598023",
+          "cites": 68,
+          "fwci": 10.94,
+          "pct": 1,
+          "q": "Q1",
+          "sjr": 0.88,
+          "qcat": "Computer Science (miscellaneous)"
+        },
+        {
+          "title": "AI governance in Asia: policies, praxis and approaches",
+          "authors": "Xu, J. L., Lee, T., & Goggin, G. M.",
+          "year": 2024,
+          "venue": "Communication Research and Practice",
+          "url": "https://doi.org/10.1080/22041451.2024.2391204",
+          "cites": 72,
+          "fwci": 46.88,
+          "pct": 1,
+          "q": "Q2",
+          "sjr": 0.55,
+          "qcat": "Communication"
+        }
+      ],
+      "count": 156060
     },
     {
       "topic": "NeurIPS",
