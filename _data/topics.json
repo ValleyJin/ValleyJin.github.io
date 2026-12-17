@@ -55,7 +55,7 @@
           "qcat": "Applied Mathematics"
         }
       ],
-      "count": 15851
+      "count": 15895
     },
     {
       "topic": "gABM",
@@ -111,7 +111,7 @@
           "qcat": "Computational Mathematics"
         }
       ],
-      "count": 85286
+      "count": 85690
     },
     {
       "topic": "Graph database",
@@ -128,18 +128,6 @@
           "nr": "na"
         },
         {
-          "title": "A logical approach to graph databases",
-          "authors": "Pino, E., Orejas, F., Mylonakis, N., & Pasarella, E.",
-          "year": 2024,
-          "venue": "Journal of Logical and Algebraic Methods in Programming",
-          "url": "https://doi.org/10.1016/j.jlamp.2024.100997",
-          "cites": 0,
-          "fwci": 0.0,
-          "q": "Q3",
-          "sjr": 0.31,
-          "qcat": "Computational Theory and Mathematics"
-        },
-        {
           "title": "What If: Causal Analysis with Graph Databases",
           "authors": "Pachera, A., Palmiotto, M., Bonifati, A., & Mauri, A.",
           "year": 2025,
@@ -152,6 +140,18 @@
           "qcat": "Computer Science (miscellaneous)"
         },
         {
+          "title": "A logical approach to graph databases",
+          "authors": "Pino, E., Orejas, F., Mylonakis, N., & Pasarella, E.",
+          "year": 2024,
+          "venue": "Journal of Logical and Algebraic Methods in Programming",
+          "url": "https://doi.org/10.1016/j.jlamp.2024.100997",
+          "cites": 0,
+          "fwci": 0.0,
+          "q": "Q3",
+          "sjr": 0.31,
+          "qcat": "Computational Theory and Mathematics"
+        },
+        {
           "title": "Graph Databases: Revolutionizing Database Design and Data Analysis",
           "authors": "Baqal, H. M. A., & Sidiq, M. A.",
           "year": 2024,
@@ -162,7 +162,7 @@
           "nr": "na"
         }
       ],
-      "count": 175148
+      "count": 175764
     },
     {
       "topic": "Memory in Agentic AI",
@@ -207,7 +207,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 109741
+      "count": 110222
     },
     {
       "topic": "LLM inference serving",
@@ -232,8 +232,8 @@
           "year": 2025,
           "venue": "Proceedings of the ACM on Management of Data",
           "url": "https://doi.org/10.1145/3725394",
-          "cites": 33,
-          "fwci": 10.65,
+          "cites": 34,
+          "fwci": 10.84,
           "pct": 1,
           "nr": "na"
         },
@@ -264,7 +264,7 @@
           "qcat": "Computer Networks and Communications"
         }
       ],
-      "count": 12621
+      "count": 12697
     },
     {
       "topic": "Ethereum Layer-2",
@@ -277,7 +277,7 @@
           "venue": "Future Generation Computer Systems",
           "url": "https://doi.org/10.1016/j.future.2025.108316",
           "cites": 6,
-          "fwci": 2.14,
+          "fwci": 2.12,
           "q": "Q1",
           "sjr": 1.48,
           "qcat": "Computer Networks and Communications"
@@ -315,7 +315,7 @@
           "nr": "na"
         }
       ],
-      "count": 947
+      "count": 953
     },
     {
       "topic": "Zero-knowledge proofs (ZKP)",
@@ -351,7 +351,7 @@
           "venue": "Artificial Intelligence Review",
           "url": "https://doi.org/10.1007/s10462-026-11557-y",
           "cites": 97,
-          "fwci": 96.28,
+          "fwci": 94.8,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.64,
@@ -371,7 +371,7 @@
           "qcat": "Information Systems"
         }
       ],
-      "count": 80894
+      "count": 81302
     },
     {
       "topic": "Graph neural networks (GNN)",
@@ -383,8 +383,8 @@
           "year": 2026,
           "venue": "IEEE Transactions on Knowledge and Data Engineering",
           "url": "https://doi.org/10.1109/tkde.2026.3680353",
-          "cites": 357,
-          "fwci": 98.64,
+          "cites": 358,
+          "fwci": 98.45,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.02,
@@ -409,8 +409,8 @@
           "year": 2024,
           "venue": "IEEE Access",
           "url": "https://doi.org/10.1109/access.2024.3456913",
-          "cites": 59,
-          "fwci": 4.53,
+          "cites": 60,
+          "fwci": 4.58,
           "pct": 10,
           "q": "Q1",
           "sjr": 0.88,
@@ -423,14 +423,14 @@
           "venue": "ACM Computing Surveys",
           "url": "https://doi.org/10.1145/3661821",
           "cites": 415,
-          "fwci": 69.45,
+          "fwci": 69.31,
           "pct": 1,
           "q": "Q1",
           "sjr": 5.99,
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 289696
+      "count": 290752
     },
     {
       "topic": "Ontology",
@@ -479,7 +479,7 @@
           "nr": "na"
         }
       ],
-      "count": 37868
+      "count": 38042
     },
     {
       "topic": "AI governance",
@@ -530,15 +530,15 @@
           "year": 2024,
           "venue": "Communication Research and Practice",
           "url": "https://doi.org/10.1080/22041451.2024.2391204",
-          "cites": 72,
-          "fwci": 46.88,
+          "cites": 73,
+          "fwci": 47.08,
           "pct": 1,
           "q": "Q2",
           "sjr": 0.55,
           "qcat": "Communication"
         }
       ],
-      "count": 156048
+      "count": 156731
     },
     {
       "topic": "NeurIPS",
@@ -718,7 +718,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 11419
+      "count": 11418
     },
     {
       "topic": "AAAI",
@@ -748,7 +748,7 @@
           "year": 2025,
           "venue": "AAAI Conference on Artificial Intelligence",
           "url": "https://doi.org/10.1609/aaai.v39i28.35155",
-          "cites": 6,
+          "cites": 7,
           "crank": "A*"
         },
         {
@@ -868,7 +868,7 @@
           "year": 2025,
           "venue": "Conference on Empirical Methods in Natural Language Processing",
           "url": "https://doi.org/10.48550/arXiv.2508.04698",
-          "cites": 7,
+          "cites": 9,
           "crank": "A*"
         },
         {
@@ -877,7 +877,7 @@
           "year": 2024,
           "venue": "Conference on Empirical Methods in Natural Language Processing",
           "url": "https://doi.org/10.48550/arXiv.2406.11657",
-          "cites": 153,
+          "cites": 154,
           "crank": "A*"
         },
         {
@@ -945,7 +945,7 @@
           "year": 2024,
           "venue": "European Conference on Computer Vision",
           "url": "https://doi.org/10.48550/arXiv.2406.01597",
-          "cites": 127,
+          "cites": 129,
           "q": "Q4",
           "sjr": 0.1,
           "qcat": "Literature and Literary Theory"
@@ -956,7 +956,7 @@
           "year": 2026,
           "venue": "European Conference on Computer Vision",
           "url": "https://doi.org/10.1007/978-3-032-36969-7_26",
-          "cites": 0,
+          "cites": 1,
           "q": "Q4",
           "sjr": 0.1,
           "qcat": "Literature and Literary Theory"
