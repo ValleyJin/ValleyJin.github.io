@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "source": "arXiv + OpenAlex + Semantic Scholar",
   "topics": {
     "Deep persona": {
@@ -86,7 +86,7 @@
           "arxiv": "2506.19823",
           "cites": 211,
           "key": true,
-          "fwci": 78.6,
+          "fwci": 78.27,
           "pct": 1,
           "crank": "A*"
         },
@@ -110,7 +110,7 @@
           "venue": "arXiv",
           "topic": "Deep persona",
           "arxiv": "2509.10127",
-          "cites": 42,
+          "cites": 43,
           "key": true,
           "nr": "na"
         },
@@ -163,7 +163,7 @@
           "cites": 0,
           "pubdate": "2026-12-12",
           "arxiv": "2612.20095",
-          "doi": null,
+          "doi": "10.48550/arxiv.2612.20095",
           "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
           "first_seen": "2026-12-16",
           "nr": "na"
@@ -702,7 +702,7 @@
           "nr": "na"
         }
       ],
-      "n_citing": 454,
+      "n_citing": 456,
       "query": "persona generation"
     },
     "gABM": {
@@ -727,7 +727,7 @@
           "venue": "arXiv",
           "topic": "gABM",
           "arxiv": "2312.03664",
-          "cites": 241,
+          "cites": 243,
           "key": true,
           "nr": "na"
         },
@@ -859,7 +859,7 @@
           "venue": "arXiv",
           "topic": "gABM",
           "arxiv": "2411.07038",
-          "cites": 3,
+          "cites": 4,
           "key": true,
           "nr": "na"
         },
@@ -996,23 +996,6 @@
           "cited_key": "Generative agent-based modeling with actions grounded in phy",
           "first_seen": "2026-12-16",
           "nr": "na"
-        },
-        {
-          "title": "Risk-constrained data mixing and distribution anchoring for recursive synthetic-data learning",
-          "authors": "L Li, H Zhang, L Fang",
-          "year": 2026,
-          "venue": "Frontiers in Computer Science",
-          "url": "https://doi.org/10.3389/fcomp.2026.1960465",
-          "cites": 0,
-          "pubdate": "2026-12-11",
-          "arxiv": null,
-          "doi": "10.3389/fcomp.2026.1960465",
-          "cited_key": "Generative Models: An Interdisciplinary Perspective",
-          "first_seen": "2026-12-16",
-          "fwci": 0.0,
-          "q": "Q2",
-          "sjr": 0.65,
-          "qcat": "Computer Science Applications"
         },
         {
           "title": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents",
@@ -1553,9 +1536,23 @@
           "cited_key": "Generative agent-based modeling with actions grounded in phy",
           "first_seen": "2026-12-08",
           "nr": "na"
+        },
+        {
+          "title": "The Butterfly Effect in LLM Social Simulations: From Architecture Sensitivity to Robustness Audits",
+          "authors": "J Ye, L Cao, D Chen, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2610.28981",
+          "cites": 0,
+          "pubdate": "2026-10-20",
+          "arxiv": "2610.28981",
+          "doi": "10.48550/arxiv.2610.28981",
+          "cited_key": "Agent-Based Modelling Meets Generative AI in Social Network ",
+          "first_seen": "2026-12-18",
+          "nr": "na"
         }
       ],
-      "n_citing": 563,
+      "n_citing": 542,
       "query": "agent-based modeling"
     }
   }
