@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "source": "arXiv + OpenAlex + Semantic Scholar",
   "topics": {
     "Deep persona": {
@@ -72,7 +72,7 @@
           "venue": "arXiv",
           "topic": "Deep persona",
           "arxiv": "2512.06688",
-          "cites": 150,
+          "cites": 151,
           "key": true,
           "nr": "na"
         },
@@ -88,7 +88,7 @@
           "key": true,
           "fwci": 81.64,
           "pct": 1,
-          "crank": "A*"
+          "nr": "na"
         },
         {
           "title": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
@@ -149,7 +149,7 @@
           "cites": 0,
           "pubdate": "2026-12-15",
           "arxiv": "2612.25039",
-          "doi": null,
+          "doi": "10.48550/arxiv.2612.25039",
           "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
           "first_seen": "2026-12-17",
           "nr": "na"
@@ -323,6 +323,23 @@
           "nr": "na"
         },
         {
+          "title": "SumLayer-RAG with staged role-play agents for medical complaint handling in public health enforcement",
+          "authors": "Y Li, X Liang, J Yang, et al.",
+          "year": 2026,
+          "venue": "International Journal of Medical Informatics",
+          "url": "https://doi.org/10.1016/j.ijmedinf.2026.106869",
+          "cites": 0,
+          "pubdate": "2026-12-01",
+          "arxiv": null,
+          "doi": "10.1016/j.ijmedinf.2026.106869",
+          "cited_key": "Enhancing Persona Consistency for LLMs' Role-Playing using P",
+          "first_seen": "2026-12-20",
+          "fwci": 0.0,
+          "q": "Q1",
+          "sjr": 1.28,
+          "qcat": "Health Informatics"
+        },
+        {
           "title": "AutoPersona: Continuous Personalization Injection for Long-Horizon Tasks",
           "authors": "Q Zhuang, Z Shen, R Liu, et al.",
           "year": 2026,
@@ -356,7 +373,7 @@
           "year": 2026,
           "venue": "arXiv",
           "url": "https://arxiv.org/abs/2611.30825",
-          "cites": 2,
+          "cites": 3,
           "pubdate": "2026-11-23",
           "arxiv": "2611.30825",
           "doi": null,
@@ -566,7 +583,7 @@
           "year": 2026,
           "venue": "arXiv",
           "url": "https://arxiv.org/abs/2611.10110",
-          "cites": 3,
+          "cites": 4,
           "pubdate": "2026-11-06",
           "arxiv": "2611.10110",
           "doi": null,
@@ -587,7 +604,7 @@
           "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
           "first_seen": "2026-12-15",
           "fwci": 0.0,
-          "crank": "A"
+          "nr": "na"
         },
         {
           "title": "The Geometry of Simulated Perspectives: Dissociating Representation and Behaviour in a Multimodal Language Model",
@@ -686,23 +703,9 @@
           "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
           "first_seen": "2026-12-12",
           "nr": "na"
-        },
-        {
-          "title": "P-ContextBench: From Personal Fact Recall to Personalized Agent Behavior",
-          "authors": "G Brown, A Bari, A Tadikonda, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.40959",
-          "cites": 0,
-          "pubdate": "2026-10-29",
-          "arxiv": "2610.40959",
-          "doi": "10.48550/arxiv.2610.40959",
-          "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
-          "first_seen": "2026-12-12",
-          "nr": "na"
         }
       ],
-      "n_citing": 457,
+      "n_citing": 460,
       "query": "persona generation"
     },
     "gABM": {
@@ -907,7 +910,7 @@
           "venue": "arXiv",
           "topic": "gABM",
           "arxiv": "2507.09495",
-          "cites": 3,
+          "cites": 4,
           "key": true,
           "nr": "na"
         },
@@ -949,6 +952,23 @@
         }
       ],
       "citing": [
+        {
+          "title": "Improving fidelity and diversity of population synthesis via latent generative flow",
+          "authors": "C Lyu, H Wu, D Li, et al.",
+          "year": 2027,
+          "venue": "Transportation Research Part C: Emerging Technologies",
+          "url": "https://doi.org/10.1016/j.trc.2026.106221",
+          "cites": 0,
+          "pubdate": "2027-03-01",
+          "arxiv": null,
+          "doi": "10.1016/j.trc.2026.106221",
+          "cited_key": "Scalable Population Synthesis with Deep Generative Modeling",
+          "first_seen": "2026-12-20",
+          "fwci": 0.0,
+          "q": "Q1",
+          "sjr": 2.4,
+          "qcat": "Automotive Engineering"
+        },
         {
           "title": "From rules to reasoning: A systematic review of agent-based and LLM-empowered simulation of public collaboration",
           "authors": "Y Jie, S Hu, J Su, et al.",
@@ -1091,7 +1111,7 @@
           "doi": "10.1109/tsmc.2026.3735697",
           "cited_key": "Generative agent-based modeling with actions grounded in phy",
           "first_seen": "2026-12-11",
-          "fwci": 5.69,
+          "fwci": 5.67,
           "pct": 10,
           "q": "Q1",
           "sjr": 2.81,
@@ -1127,6 +1147,37 @@
           "q": "Q1",
           "sjr": 0.9,
           "qcat": "Archeology"
+        },
+        {
+          "title": "Safe policy scheduling for coordinated prosumer-to-prosumer energy trading in multi-carrier energy systems",
+          "authors": "S Li, S Song",
+          "year": 2026,
+          "venue": "Sustainable Energy Grids and Networks",
+          "url": "https://doi.org/10.1016/j.segan.2026.102600",
+          "cites": 0,
+          "pubdate": "2026-12-01",
+          "arxiv": null,
+          "doi": "10.1016/j.segan.2026.102600",
+          "cited_key": "Empowering Economic Simulation for Massively Multiplayer Onl",
+          "first_seen": "2026-12-20",
+          "fwci": 0.0,
+          "q": "Q1",
+          "sjr": 1.24,
+          "qcat": "Control and Systems Engineering"
+        },
+        {
+          "title": "PoliticalSim: Multi-Layer Political Dynamics Simulation by LLM Agents",
+          "authors": "E Onami, T Takayanagi, R Mori, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.39340",
+          "cites": 0,
+          "pubdate": "2026-11-29",
+          "arxiv": "2611.39340",
+          "doi": null,
+          "cited_key": "Empowering Economic Simulation for Massively Multiplayer Onl",
+          "first_seen": "2026-12-20",
+          "nr": "na"
         },
         {
           "title": "Language-Action Decoupling: Speech as a Weak Proxy for Action in LLM Hierarchies",
@@ -1303,7 +1354,7 @@
           "doi": "10.1038/s43588-026-01080-z",
           "cited_key": "Generative Agent-Based Modeling: Unveiling Social System Dyn",
           "first_seen": "2026-12-15",
-          "fwci": 1.63,
+          "fwci": 1.62,
           "q": "Q1",
           "sjr": 4.25,
           "qcat": "Computer Networks and Communications"
@@ -1511,52 +1562,10 @@
           "cited_key": "Generative agent-based modeling with actions grounded in phy",
           "first_seen": "2026-12-08",
           "nr": "na"
-        },
-        {
-          "title": "From Single-Actor Environments to Multi-Actor Event Worlds: Can LLMs Be Event World Models?",
-          "authors": "J Ni, Z Liu, B Wang, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.30488",
-          "cites": 1,
-          "pubdate": "2026-10-21",
-          "arxiv": "2610.30488",
-          "doi": "10.48550/arxiv.2610.30488",
-          "cited_key": "Generative agent-based modeling with actions grounded in phy",
-          "first_seen": "2026-12-08",
-          "nr": "na"
-        },
-        {
-          "title": "AgentMonopoly: Behavioral Patterns and Persona Control in LLM Agents",
-          "authors": "C Wu, M Li, M Marsault, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.29330",
-          "cites": 0,
-          "pubdate": "2026-10-21",
-          "arxiv": "2610.29330",
-          "doi": "10.48550/arxiv.2610.29330",
-          "cited_key": "Generative agent-based modeling with actions grounded in phy",
-          "first_seen": "2026-12-08",
-          "nr": "na"
-        },
-        {
-          "title": "The Butterfly Effect in LLM Social Simulations: From Architecture Sensitivity to Robustness Audits",
-          "authors": "J Ye, L Cao, D Chen, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.28981",
-          "cites": 0,
-          "pubdate": "2026-10-20",
-          "arxiv": "2610.28981",
-          "doi": "10.48550/arxiv.2610.28981",
-          "cited_key": "Agent-Based Modelling Meets Generative AI in Social Network ",
-          "first_seen": "2026-12-18",
-          "nr": "na"
         }
       ],
-      "n_citing": 556,
-      "query": "agent-based modeling"
+      "n_citing": 564,
+      "query": "social simulations"
     }
   }
 }
