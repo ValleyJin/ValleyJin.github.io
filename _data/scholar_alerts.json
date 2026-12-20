@@ -1,7 +1,179 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "source": "Google Scholar alerts (email)",
   "items": [
+    {
+      "title": "Clearline: Multi-Host Dynamic Vector Search on Non-Coherent CXL Memory",
+      "url": "https://arxiv.org/pdf/2612.20425",
+      "authors": "Q Lin, Z Zhang, Y Chen, Z Cao - arXiv preprint arXiv:2612.20425, 2026",
+      "snippet": "Graph-based approximate nearest neighbor search (ANNS) is widely used in recommendation and retrieval-augmented generation. CXL shared memory is a promising substrate for serving dynamic ANNS graph indexes across hosts: load/store access to a single graph copy avoids the storage and update costs of replication and the cross-shard search overhead of sharding. However, shared CXL memory typically lacks cross-host cache coherence and atomics. Coordinating graph …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-20",
+      "nr": "na"
+    },
+    {
+      "title": "Backstitch: Background Repair for Graph Vector Indexes",
+      "url": "https://www.cs.uic.edu/~asudeh/teaching/archive/cs594fall26/FinalReports/chouguleshreyasravindra_17939_3763090_Backstitch__Background_Repair_for_Graph_Vector_Indexes.pdf",
+      "authors": "S Khedekar, S Chougule",
+      "snippet": "A delete damages a graph vector index: nodes that pointed to the deleted node now point to a dead node, and nodes that only it led to can become unreachable. The dynamic graph indexes we reviewed repair this inside the delete call or in periodic batch merges; only a cluster index, SPFresh, repairs in background jobs as updates arrive. We built Backstitch, an in-memory Vamana index in which a delete only marks the node and returns, and worker threads repair the graph from a job queue. Each …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-20",
+      "nr": "na"
+    },
+    {
+      "title": "Molecularly engineered fabrics for hydrovoltaic energy harvesting and self-powered humidity sensors",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1385894726127739",
+      "authors": "N Naveen, S Halder, R Das, F Ram - Chemical Engineering Journal, 2026",
+      "snippet": "Micro energy harvesting can provide continuous, sustainable, maintenance-free power to the ever-growing Internet of Things (IoT) sensors, while also acting as a sensor and eliminating the environmental or logistical concerns associated with conventional batteries. Hydrovoltaic energy harvesting (HEH) is a reliable micro-energy harvesting approach in which water interacting with charged materials generates electricity through electrokinetic effects. Various materials have been …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-20",
+      "q": "Q1",
+      "sjr": 2.26,
+      "qcat": "Chemical Engineering (miscellaneous)"
+    },
+    {
+      "title": "Empirical Study of Constraint Effects in PlanRAG-Style LLM Agents for Decision QA",
+      "url": "https://www.joiv.org/index.php/joiv/article/download/6916/1961",
+      "authors": "SFH Shah, G Kim - JOIV: International Journal on Informatics Visualization, 2026",
+      "snippet": "Abstract Large Language Models (LLMs) are increasingly being applied to decision-oriented tasks that require iterative reasoning over structured databases. In such settings, structural constraints are often introduced to improve output control and reduce malformed queries, yet their effect on agent behavior during multi-step reasoning remains insufficiently understood. This study presents a diagnostic empirical study of how increasing constraint levels influence planning-guided LLM …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-20",
+      "nr": "na"
+    },
+    {
+      "title": "Processing Configuration and Strategy Fit in EMDR: A Predictive Processing and Active Inference Account of Updating Pathogenic Inferential Models",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1998182/pdf",
+      "authors": "L Ostacoli, F Cotardo, F Oliva, F Pagnini, S Carletto - Frontiers in Psychology, 2026",
+      "snippet": "The Adaptive Information Processing (AIP) model underlying Eye Movement Desensitization and Reprocessing (EMDR) conceptualizes trauma-related psychopathology as partly arising from memories of adverse experiences that remain insufficiently processed and integrated with adaptive information and continue to influence perception, affect, bodily experience, beliefs, and behavior. Predictive Processing describes perception and learning in terms of hierarchical generative …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-20",
+      "q": "Q1",
+      "sjr": 0.94,
+      "qcat": "Psychology (miscellaneous)"
+    },
+    {
+      "title": "The application of eye movement desensitization and reprocessing (EMDR) therapy for persons with panic disorder: a status update",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/14737175.2026.2778754",
+      "authors": "D Caldirola, S Daccò, T Torti, A Alciati, M Grassi… - Expert Review of …, 2026",
+      "snippet": "ABSTRACT Introduction Eye Movement Desensitization and Reprocessing (EMDR) is established for post-traumatic stress disorder but not recommended for panic disorder (PD) in major guidelines. Areas covered This narrative review examines the rationale and proposed mechanisms of EMDR in PD and critically appraises the studies identified from five databases (to June 2026). Expert opinion Evidence is limited, heterogeneous, inconclusive, and does not support EMDR for PD or a …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-20",
+      "q": "Q1",
+      "sjr": 1.28,
+      "qcat": "Drug Discovery"
+    },
+    {
+      "title": "Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models",
+      "url": "https://arxiv.org/pdf/2612.19303",
+      "authors": "JE León, T Wachter - arXiv preprint arXiv:2612.19303, 2026",
+      "snippet": "Large language models (LLMs) are increasingly used to simulate people (as participants in social-science studies, as characters in games and training scenarios, and as agents in simulated societies). In most of this work, a person is a short description in a prompt, and whatever psychology the simulation has is left implicit in the language model. We review the literature on modeling human personalities with LLMs and find that, although personality, dark traits, cognitive ability …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-20",
+      "nr": "na"
+    },
+    {
+      "title": "How Does It Know Me? Interpreting and Negotiating Longitudinal Personalization",
+      "url": "https://arxiv.org/pdf/2612.20390",
+      "authors": "Z Ni, S Ji, W Shi, C Yu - arXiv preprint arXiv:2612.20390, 2026",
+      "snippet": "Longitudinal assistants accumulate context and representations of their users, yet people may struggle to understand why an expected result does not appear or how to reshape an interpretation. We examine these experiences through a twelve-day deployment of Octopus, which uses everyday recordings and goals elicited through profile-building dialogue to generate short personalized suggestion cards. Twelve exit interviews and targeted record checks show three difficulties. Participants …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-20",
+      "nr": "na"
+    },
+    {
+      "title": "Automating Personality Research with LLMs",
+      "url": "https://osf.io/preprints/psyarxiv/kz7a9",
+      "authors": "E Altgassen, A Külpmann, R Arslan, B Hommel, R Mata…",
+      "snippet": "Large language models (LLMs) have been shown to reproduce central aspects of human personality. This correspondence creates opportunities to automate research, but its theoretical value will depend on what LLMs recover and what accounts for their discrepancies with human data. We propose a heuristic distinction between model-derived variance--the regularities in human personality data recoverable from LLM predictions—and residual variance--the structure that remains unexplained by …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-20",
+      "nr": "na"
+    },
+    {
+      "title": "The impact of agentic verbal expression in companion chatbots on user satisfaction",
+      "url": "https://www.nature.com/articles/s41598-026-82431-8_reference.pdf",
+      "authors": "Z Cao, J Lee, Z Chen - Scientific Reports, 2026",
+      "snippet": "With the advancement of large language models, companion chatbots are gradually becoming an important interactional form in digital intimate relationships1. However, although existing research has begun to examine companion chatbots in terms of emotional support2, relationship formation3, 4, and user experience5, relatively little attention has been paid to whether and how their agentic verbal expression affects user satisfaction. This study employed an explanatory sequential mixed-methods …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-20",
+      "q": "Q1",
+      "sjr": 0.89,
+      "qcat": "Multidisciplinary"
+    },
+    {
+      "title": "From reading to correcting: large language model generated multiple-choice questions as an engagement strategy for countering health misinformation",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2000483/pdf",
+      "authors": "Q Zhang, B Wang, S Wu, Y Shu, D Elsweiler - Frontiers in Public Health, 2026",
+      "snippet": "Introduction Health misinformation poses a significant threat to public health. Debunking helps to counter misinformation, but its impact is often limited by the rapid and repeated circulation of false claims and by users' limited engagement with corrective information. Methods To support scalable and engaging debunking strategies, a large language model (LLM), GLM-4, was prompted to generate multiple-choice questions (MCQs) from 160 debunking articles published on a …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-20",
+      "q": "Q1",
+      "sjr": 1.1,
+      "qcat": "Public Health, Environmental and Occupational Health"
+    },
+    {
+      "title": "Disagreement in, Disagreement Out? Uneven Downstream Effects of Harm Classifier Differences",
+      "url": "https://arxiv.org/pdf/2612.19448",
+      "authors": "V Raman, A Vashistha, A Wang - arXiv preprint arXiv:2612.19448, 2026",
+      "snippet": "Harm classifiers are machine learning models used to detect harmful text. Their downstream uses include moderating content on online platforms, selecting the most effective alignment interventions for deployed models, and eliciting preferences for model alignment. Prior work has established that popular harm classifiers disagree substantially, but little is known about how these differences affect downstream outcomes. We investigate how differences between 10 harm classifiers propagate …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-20",
+      "nr": "na"
+    },
+    {
+      "title": "CATAMI-aligned benchmark and vision-language foundation models for benthic image analysis",
+      "url": "https://arxiv.org/pdf/2612.23650",
+      "authors": "B Zhang, Y Li, B Kusy, R Babcock, A Steven… - arXiv preprint arXiv …, 2026",
+      "snippet": "Benthic surveys collect images faster than experts can annotate them. Closing this gap requires automated annotation under a shared taxonomy such as CATAMI (Collaborative and Automated Tools for Analysis of Marine Imagery), so that records remain comparable. Vision-language models are promising annotators because one model handles many survey tasks. However, these models lack CATAMI grounding, which public datasets cannot supply because of incompatible labels and missing …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-20",
+      "nr": "na"
+    },
+    {
+      "title": "Beyond a Single Score: An Audit of Aesthetic Evaluation in Text-to-Image Pipelines Across Subcultural Visual Languages",
+      "url": "https://openreview.net/pdf?id=Ya4OT7JyaR",
+      "authors": "D Li, L Fan, L Xia, M Ahmed, Y Pei - The Fortieth Annual Conference on Neural Information …",
+      "snippet": "Text-to-image (T2I) models are increasingly used by online creative communities to generate imagery in their shared visual languages, from Cottagecore's pastoral warmth to Cyberpunk's neon dystopias. The aesthetic predictors embedded in T2I pipelines filter training data and score generated outputs, yet whether they treat these visual languages alike is largely untested. We present SubCulture-2.6 K, a dataset of Stable Diffusion image–prompt pairs in six subcultures, with image …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-20",
+      "nr": "na"
+    },
+    {
+      "title": "Multimodal foundation models for energy policy: A critical review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1364032126010750",
+      "authors": "MM Ferdaus, MR Sarkar, T Dam, M Uddin, SG Anavatti - Renewable and Sustainable …, 2027",
+      "snippet": "The energy transition depends on analyzing heterogeneous information, from regulatory text and inspection imagery to grid telemetry, yet single-modality tools address these sources in isolation. Multimodal foundation models (MFMs), artificial intelligence (AI) systems that jointly process text, images, time series, and sensor data, offer a unifying alternative, but their capabilities, economics, and sustainability implications for energy policy have not been systematically assessed. This review …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-20",
+      "q": "Q1",
+      "sjr": 4.0,
+      "qcat": "Renewable Energy, Sustainability and the Environment"
+    },
+    {
+      "title": "SnapIR: Capturing Web Search Over Time",
+      "url": "https://arxiv.org/pdf/2612.18464",
+      "authors": "J Keller, A Rieger, T Breuer, P Schaer - arXiv preprint arXiv:2612.18464, 2026",
+      "snippet": "Studying web search requires datasets that connect information needs, queries, search results, retrieved content, and relevance assessments. Longitudinal evaluations additionally require repeated observations to capture changes over time. Few datasets cover all these components, and redistribution is often constrained, which makes reuse difficult. We propose SnapIR, an open-source toolkit for collecting and assessing web search snapshots for single-snapshot and longitudinal …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-20",
+      "nr": "na"
+    },
     {
       "title": "Explainable Software Defect Prediction: From Feature Importance to Action",
       "url": "https://link.springer.com/article/10.1007/s42979-026-05480-w",
@@ -42,7 +214,7 @@
       "kind": "Citation",
       "scholar": "Joon Sung Park",
       "date": "2026-12-18",
-      "crank": "A*"
+      "nr": "na"
     },
     {
       "title": "Emotion-linked threshold geometry reveals a process-level misalignment between humans and large language models",
@@ -114,7 +286,7 @@
       "kind": "Citation",
       "scholar": "Min-Soo Kim",
       "date": "2026-12-18",
-      "crank": "C"
+      "nr": "na"
     },
     {
       "title": "Trustworthy Agentic Predictive Maintenance: A Permissioned-Ledger Accountability Layer for Autonomous Maintenance Agents",
@@ -124,7 +296,7 @@
       "kind": "Citation",
       "scholar": "Min-Soo Kim",
       "date": "2026-12-18",
-      "crank": "C"
+      "nr": "na"
     },
     {
       "title": "Challenges in Public Opinion Research",
@@ -255,186 +427,6 @@
       "q": "Q1",
       "sjr": 0.88,
       "qcat": "Multidisciplinary"
-    },
-    {
-      "title": "GJP: Fast and Efficient Join-Project Query Processing on GPUs Using Density-Aware Matrix Multiplication",
-      "url": "https://dl.acm.org/doi/pdf/10.1145/3856347",
-      "authors": "S Lee, S Lee, H Cha, C Lim, Y Kim - Proceedings of the ACM on Management of …, 2026",
-      "snippet": "Graphics Processing Units (GPUs) have emerged as attractive hardware accelerators for data analytics workloads involving join-project queries, such as set similarity, graph reachability, and recommendation systems. Many of these workloads rely on join-project queries over relational data, where a join is followed by a projection that eliminates duplicates. These queries can produce intermediate join results that are much larger than the final output. Prior CPU-based join-project …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-16",
-      "nr": "na"
-    },
-    {
-      "title": "Naringenin, a Non-saponin Flavonoid of Panax ginseng, Mitigates Lethal Sepsis via Suppression of Caspase-11 Noncanonical Inflammasome Activation",
-      "url": "https://www.sciencedirect.com/science/article/pii/S1226845326002320",
-      "authors": "DH Choi, SY Lee, YS Yi - Journal of Ginseng Research, 2026",
-      "snippet": "Background Naringenin is a naturally occurring non-saponin flavonoid found in Panax ginseng and may contribute to the plant's pharmacological properties. Here, we examined whether naringenin modulates caspase-11 noncanonical inflammasome-associated inflammation in macrophages and in a mouse model of acute lethal sepsis. Methods For in vivo study, acute lethal sepsis was elicited in mice through intraperitoneal administration of lipopolysaccharide (LPS). Survival …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-16",
-      "q": "Q1",
-      "sjr": 1.49,
-      "qcat": "Biochemistry, Genetics and Molecular Biology (miscellaneous)"
-    },
-    {
-      "title": "Potential of Microbial: Assisted Nanoparticles During Biobutanol and Biohydrogen Production",
-      "url": "https://www.torrossa.com/gs/resourceProxy?an=6354476&publisher=FZO583#page=218",
-      "authors": "S Majumdera, A Thakurb, P Thakura - About the Series Editor",
-      "snippet": "The intensifying global demand for renewable and sustainable energy sources has led to an increased search for efficient biofuel production methods. Biofuels, such as biobutanol and biohydrogen, are considered promising alternatives to fossil fuels due to their renewable nature and lower environmental impact. However, conventional production methods for these biofuels face several challenges, including low yields, energy-intensive processes, and the presence of inhibitory by …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-16",
-      "nr": "na"
-    },
-    {
-      "title": "When Public Identity Expression Prompts Premature Identity Completion: Self-Reflective Job Titles, Race, and Leadership Emergence",
-      "url": "https://journals.sagepub.com/doi/abs/10.1177/01492063261501921",
-      "authors": "TD Mitchell, BP Acton, P Coyle, GJ Lemoine - Journal of Management, 2026",
-      "snippet": "Employees increasingly use self-reflective job titles to express personalized views of their roles, typically in ways that enhance their legitimacy and influence. Previous research suggests that expressing self-reflective titles leads to positive psychological outcomes at work; however, we propose that expressing self-reflective titles negatively impacts behavioral outcomes, which carry important implications for leadership emergence in work teams. Drawing on self-completion theory, we …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-14",
-      "q": "Q1",
-      "sjr": 8.25,
-      "qcat": "Finance"
-    },
-    {
-      "title": "Language models for life course prediction",
-      "url": "https://arxiv.org/pdf/2612.14122",
-      "authors": "V Satish, F Hafner, S Kapoor, M Lüken, LT Liu, T Liu… - arXiv preprint arXiv …, 2026",
-      "snippet": "Given some information about a person and their environment over time, how well can we predict future outcomes? The conventional approach to predicting life outcomes involves training linear or tree-based models with life course data represented as a rectangle of numbers. However, this approach often requires simplifying the available data and does not take advantage of recent developments in machine learning. In this paper, we develop a new approach that uses large …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-14",
-      "nr": "na"
-    },
-    {
-      "title": "Synthetic organizational actors: governing signature without answerability",
-      "url": "https://www.emerald.com/md/article-abstract/doi/10.1108/MD-06-2026-2100/1415090",
-      "authors": "H Yan - Management Decision, 2026",
-      "snippet": "Purpose This paper develops the synthetic organizational actor (SOA), a person-indexed generative system issuing consequential outputs under a named principal's signature after that person's effective absence, and asks how managers should govern signature without answerability. Design/methodology/approach The paper is conceptual. It problematizes the human-carrier assumption shared by organizational memory and imprinting theory, developing three propositions and a governance …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-14",
-      "q": "Q1",
-      "sjr": 1.25,
-      "qcat": "Business, Management and Accounting (miscellaneous)"
-    },
-    {
-      "title": "Rethinking AI for social science: Data, methods, and publications",
-      "url": "https://journals.sagepub.com/doi/abs/10.1177/02685809261512120",
-      "authors": "Y Xie, Y Xie - International Sociology, 2026",
-      "snippet": "The use of artificial intelligence in social science remains controversial, and its future impact is difficult to foresee given the rapid pace of technological development. In this article, we examine the potential uses of artificial intelligence in social science from three perspectives: data, methods, and publications. First, we discuss artificial intelligence–generated data and propose a general framework for assessing their validity by returning to the foundations of sample-based survey research, with an …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-14",
-      "q": "Q2",
-      "sjr": 0.39,
-      "qcat": "Sociology and Political Science"
-    },
-    {
-      "title": "Wicked Problems in the Age of Frontier Language Models: Understanding, Structuring, and Tackling the Problems of Policy, Design, and Collective Choice",
-      "url": "https://books.google.com/books?hl=ko&lr=&id=ZjQ6EgAAQBAJ&oi=fnd&pg=PR5&ots=sMnbMZ9NFB&sig=OyQyIdiTDa_c28WQZwRFVbYByvo",
-      "authors": "E Moritz - 2026",
-      "snippet": "In 1973 Horst Rittel and Melvin Webber named a class of problems that resist the methods of science and engineering: problems with no definitive formulation, no stopping rule, no test of success, and no second chance, on which every party has a stake and someone must answer for the result. They called them wicked. Fifty years later, frontier language models solve olympiad problems, settle open conjectures, and help prove the Riemann Hypothesis. Do they also crack wicked problems? This …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-14",
-      "nr": "na"
-    },
-    {
-      "title": "Agentic AI ethics and governance: A framework for AI systems that plan, act, and adapt",
-      "url": "https://www.tandfonline.com/doi/pdf/10.1080/10447318.2026.2751764",
-      "authors": "GR Lau, FFH Nah, A Hartanto - International Journal of Human–computer Interaction, 2026",
-      "snippet": "Agentic AI ethics and governance require evaluating how systems plan, act, and adapt across action sequences. This paper develops a five-dimensional evaluative framework named TRACE that comprises Temporal Consistency, Responsive Accountability, Adaptive Alignment, Contextual Sensitivity, and Evaluative Transparency. We synthesized documented failure modes and conducted an analysis of developer-reported risks in 9,160 public GitHub issue threads from seven …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-14",
-      "q": "Q1",
-      "sjr": 1.38,
-      "qcat": "Computer Science Applications"
-    },
-    {
-      "title": "Painting Generation from Classical Chinese: Dataset, Metric and Method",
-      "url": "https://www.computer.org/csdl/journal/tp/5555/01/11840166/2m4Nw5yb3SU",
-      "authors": "G Ye, H Zhao, Z Jiang, K Li - IEEE Transactions on Pattern Analysis & Machine …, 2026",
-      "snippet": "Previous work on text-to-image (T2I) generation aims to faithfully generate visual content but ignores the creation of culturally precise and artistically valuable paintings based on classical Chinese (CC)-a cornerstone of Chinese heritage. The intention of assessing CC painting generation is to examine how well current T2I models translate CC texts into traditional Chinese images, but there is a lack of benchmarks. This work offers CCPaint, a multi-text-type benchmark for evaluating …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-14",
-      "q": "Q1",
-      "sjr": 4.83,
-      "qcat": "Applied Mathematics"
-    },
-    {
-      "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
-      "url": "https://arxiv.org/pdf/2612.15388",
-      "authors": "S Mohan, N Derbinsky - arXiv preprint arXiv:2612.15388, 2026",
-      "snippet": "Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic AI address these failures by pairing LLMs with explicit representations and symbolic reasoning, and have achieved strong results in domains from law to planning and optimization. We …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-14",
-      "nr": "na"
-    },
-    {
-      "title": "Testing theory-guided multicomponent prompting (TMP): An experiment on AI-Generated",
-      "url": "https://www.tandfonline.com/doi/full/10.1080/15456870.2026.2775318",
-      "authors": "A Biswas, S Shin - Atlantic Journal of Communication, 2026",
-      "snippet": "This randomized, posttest-only experiment compared anti-vaping messages generated with theory-guided multicomponent prompting (TMP), which combined several message design and prompt-engineering techniques, with messages generated using a generic prompt. Young adults aged 18–34 years (N= 218), including 84 who reported vaping in the past 30 days, were randomly assigned to one of the two message conditions. After exposure, participants reported five Health …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-14",
-      "q": "Q2",
-      "sjr": 0.35,
-      "qcat": "Communication"
-    },
-    {
-      "title": "Inside-out intelligence: Nested brain computation and the next generation of AI",
-      "url": "https://www.cell.com/neuron/pdf/S0896-6273(26)00883-4.pdf",
-      "authors": "G Buzsáki - Neuron, 2026",
-      "snippet": "Brains and artificial intelligence (AI) systems both learn, remember, predict, and adapt, yet they do so under different goals, constraints, and mechanisms. We contrast prevailing outside-in AI, shaped primarily by externally supplied data and optimization objectives, with an inside-out framework in which intrinsic dynamics, self-generated activity, and closed-loop interaction determine what becomes meaningful to an agent. We identify computational principles that could broaden the design …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-14",
-      "q": "Q1",
-      "sjr": 8.56,
-      "qcat": "Neuroscience (miscellaneous)"
-    },
-    {
-      "title": "Hydrovoltaic–Electrochemical Coupling for Autonomous Food Preservation: Principles, Materials, Architectures, and Perspectives",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007910",
-      "authors": "Y Zhao, Y Hu, Y Jiang, K Zhou, J Yi - Trends in Food Science & Technology, 2026",
-      "snippet": "Background Fresh produce remains metabolically active after harvest, with respiration, transpiration, ripening, senescence, and microbial deterioration continuously altering preservation demand. Many conventional packaging technologies provide preset protection and cannot readily adapt to these dynamic physiological and microbial risks. In sealed or semisealed packages, transpiration-derived water vapor creates a persistently humid microenvironment and may supply …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-14",
-      "q": "Q1",
-      "sjr": 3.04,
-      "qcat": "Biotechnology"
-    },
-    {
-      "title": "GEM: Revisiting GPU-Accelerated Edge-Centric Subgraph Matching on Large Graphs",
-      "url": "https://arxiv.org/pdf/2612.14916",
-      "authors": "C Zheng, Y Gu, Z Wang, J Wei, G Yu - arXiv preprint arXiv:2612.14916, 2026",
-      "snippet": "Subgraph matching is a fundamental graph analytic operation with numerous applications. GPUs offer massive parallelism to accelerate this NP-hard problem. Recent efforts adopt DFS-based implementations to mitigate memory bottlenecks, but at the cost of underutilizing GPU resources. Our investigation reveals that real-world query graphs typically contain only a few vertices and edges, mbaking memory constraints less critical. This observation motivates a revisit of BFS-based matching …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-14",
-      "nr": "na"
-    },
-    {
-      "title": "Critical Entanglement Density as a Universal Geometric Criterion for Self‐Supporting Carbon Nanotube–Sulfur Cathodes for High‐Energy‐Density Li–S Batteries",
-      "url": "https://advanced.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.76041",
-      "authors": "J Heo, Y Kim, J Kim, H Gu, DH Kim, G Kim, S Lim… - Advanced Materials, 2026",
-      "snippet": "Carbon nanotube (CNT) networks have been widely used as sulfur hosts in lithium–sulfur (Li–S) batteries for over a decade, but no quantitative criterion has been established for when such networks form mechanically freestanding electrodes. Here, we identify a critical entanglement density, governed by CNT aspect ratio, as a universal geometric criterion for this transition. Coarse‐grained molecular dynamics simulations with systematically varied CNT geometries reveal that aspect ratios …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-14",
-      "q": "Q1",
-      "sjr": 8.27,
-      "qcat": "Materials Science (miscellaneous)"
     }
   ]
 }
