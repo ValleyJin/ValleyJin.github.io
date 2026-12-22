@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-22",
   "source": "arXiv + OpenAlex + Semantic Scholar",
   "topics": {
     "Deep persona": {
@@ -84,11 +84,11 @@
           "venue": "International Conference on Learning Representations",
           "topic": "Deep persona",
           "arxiv": "2506.19823",
-          "cites": 233,
+          "cites": 236,
           "key": true,
-          "fwci": 81.64,
+          "fwci": 81.93,
           "pct": 1,
-          "nr": "na"
+          "crank": "A*"
         },
         {
           "title": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
@@ -110,7 +110,7 @@
           "venue": "arXiv",
           "topic": "Deep persona",
           "arxiv": "2509.10127",
-          "cites": 43,
+          "cites": 44,
           "key": true,
           "nr": "na"
         },
@@ -140,6 +140,34 @@
         }
       ],
       "citing": [
+        {
+          "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+          "authors": "M Xu, Y Sun, L Shang, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.30884",
+          "cites": 0,
+          "pubdate": "2026-12-18",
+          "arxiv": "2612.30884",
+          "doi": null,
+          "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
+          "first_seen": "2026-12-22",
+          "nr": "na"
+        },
+        {
+          "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+          "authors": "K Chidambaram, M Jang, A Swaminathan, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.29581",
+          "cites": 0,
+          "pubdate": "2026-12-17",
+          "arxiv": "2612.29581",
+          "doi": null,
+          "cited_key": "DPRF: A Generalizable Dynamic Persona Refinement Framework f",
+          "first_seen": "2026-12-22",
+          "nr": "na"
+        },
         {
           "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
           "authors": "A Ryan",
@@ -604,7 +632,7 @@
           "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
           "first_seen": "2026-12-15",
           "fwci": 0.0,
-          "nr": "na"
+          "crank": "A"
         },
         {
           "title": "The Geometry of Simulated Perspectives: Dissociating Representation and Behaviour in a Multimodal Language Model",
@@ -675,37 +703,9 @@
           "cited_key": "Persona Features Control Emergent Misalignment",
           "first_seen": "2026-12-17",
           "nr": "na"
-        },
-        {
-          "title": "KV-Cache Patching: Tracing How and Where Fine-Tuned Behaviors Arise",
-          "authors": "J Loos, O Eberle",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.41480",
-          "cites": 5,
-          "pubdate": "2026-10-30",
-          "arxiv": "2610.41480",
-          "doi": "10.48550/arxiv.2610.41480",
-          "cited_key": "Persona Features Control Emergent Misalignment",
-          "first_seen": "2026-12-17",
-          "nr": "na"
-        },
-        {
-          "title": "Adaptive Personalization Under Preference Epistemic Uncertainty",
-          "authors": "P Dey, R Das, V Bahirwani, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.40930",
-          "cites": 2,
-          "pubdate": "2026-10-29",
-          "arxiv": "2610.40930",
-          "doi": "10.48550/arxiv.2610.40930",
-          "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
-          "first_seen": "2026-12-12",
-          "nr": "na"
         }
       ],
-      "n_citing": 460,
+      "n_citing": 464,
       "query": "persona generation"
     },
     "gABM": {
@@ -730,7 +730,7 @@
           "venue": "arXiv",
           "topic": "gABM",
           "arxiv": "2312.03664",
-          "cites": 260,
+          "cites": 261,
           "key": true,
           "nr": "na"
         },
@@ -1002,6 +1002,20 @@
           "q": "Q1",
           "sjr": 3.39,
           "qcat": "Computer Science (miscellaneous)"
+        },
+        {
+          "title": "Parallax: Simulating Organizational AI Adoption Across Many Worlds",
+          "authors": "E Bitkivskij, B Jia, N Sengupta, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.30254",
+          "cites": 0,
+          "pubdate": "2026-12-18",
+          "arxiv": "2612.30254",
+          "doi": null,
+          "cited_key": "Generative agent-based modeling with actions grounded in phy",
+          "first_seen": "2026-12-22",
+          "nr": "na"
         },
         {
           "title": "cryptoSYMBA: modeling crypto markets by multi-agent reinforcement learning",
@@ -1343,7 +1357,7 @@
           "qcat": "Transportation"
         },
         {
-          "title": "Cognitive grounding improves LLM simulation of collective human behavior.",
+          "title": "Cognitive grounding improves LLM simulation of collective human behavior",
           "authors": "H Zhu, B Heydari",
           "year": 2026,
           "venue": "Nature Computational Science",
@@ -1548,24 +1562,10 @@
           "q": "Q1",
           "sjr": 4.9,
           "qcat": "Behavioral Neuroscience"
-        },
-        {
-          "title": "Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems",
-          "authors": "G Minegishi, J Feng, H Furuta, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2610.31105",
-          "cites": 0,
-          "pubdate": "2026-10-22",
-          "arxiv": "2610.31105",
-          "doi": "10.48550/arxiv.2610.31105",
-          "cited_key": "Generative agent-based modeling with actions grounded in phy",
-          "first_seen": "2026-12-08",
-          "nr": "na"
         }
       ],
-      "n_citing": 564,
-      "query": "social simulations"
+      "n_citing": 566,
+      "query": "agent-based modeling"
     }
   }
 }
