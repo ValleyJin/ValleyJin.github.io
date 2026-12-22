@@ -1,7 +1,195 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-22",
   "source": "Google Scholar alerts (email)",
   "items": [
+    {
+      "title": "Evaluating Whether LLM-Generated Respondents Can Stand in for Real People in Personality Assessment: A Cross-National Comparison",
+      "url": "https://www.mdpi.com/2813-9844/8/4/85",
+      "authors": "O Bulut, I Dilek - Psychology International, 2026",
+      "snippet": "Large language models (LLMs) are increasingly used to generate synthetic survey respondents, yet most evaluations compare only means or correlations. This study introduces the coverage strip, a visualization and two indices in the open-source R package mirtverse, and uses it in a cross-national evaluation of synthetic responses to the 240-item IPIP-HEXACO scales. Four open-weight LLMs generated 59,611 synthetic respondents for Canada, Great Britain, and the United States in ten …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-21",
+      "q": "Q4",
+      "sjr": 0.17,
+      "qcat": "Psychology (miscellaneous)"
+    },
+    {
+      "title": "Simulating US Presidents for a Friendly Chat: Applying Generative AI to Study",
+      "url": "https://books.google.com/books?hl=ko&lr=&id=Q9s_EgAAQBAJ&oi=fnd&pg=PA355&ots=jVSARkDCsd&sig=ytl9xxHZ1WmM6UqucSJgduXepmU",
+      "authors": "SR Nour, N Ghaffarzadegan, A Naugle, JR Godfrey - Artificial Intelligence in …, 2026",
+      "snippet": "Advancements in generative artificial intelligence have created new oppor-tunities to develop large language model (LLM)-based simulation models. By designing distinct personas and training them with relevant information, modelers can simulate a wide range of agents, representing diverse personalities, socio-economic backgrounds, and demographics. The potential of these simulation models, often referred to as generative agents, extends beyond creating average representations of groups; they …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-21",
+      "q": "Q1",
+      "sjr": 2.5,
+      "qcat": "Agricultural and Biological Sciences (miscellaneous)"
+    },
+    {
+      "title": "Functional Utilization of Accumulated Persona in LLM Agents: The Stranger Within, The Digital Ghost, and Wolf in Sheep's Clothing",
+      "url": "https://callmekessblanco.github.io/granthana/pages/research/GRANTHANA_Accumulated_Persona_EN_Publication_v1.0_Final.pdf",
+      "authors": "K Elkina",
+      "snippet": "Functional Utilization of Accumulated Persona in LLM Agents: The Stranger Within, The \r\nDigital Ghost, and Wolf in Sheep’s Cloth Page 1 GRANTHANA / PERSONA • ARTICLE \r\n03 ARTICLE 03 / EN v1.0 • 1 Functional Utilization of Accumulated Persona in LLM \r\nAgents: The Stranger Within, The Digital Ghost, and Wolf in Sheep’s Clothing Kseniia \r\nElkina GRANTHANA (Independent Researcher) · Mumbai, India ORCID: \r\n0009-0001-5765-7463 | DOI: 10.5281/zenodo.25013437 Preprint · Version 1.0 · English …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-21",
+      "nr": "na"
+    },
+    {
+      "title": "Think globally, act locally: A hierarchical multi-agent framework with Retrieval-Augmented Generation",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0950705126022173",
+      "authors": "Y Wang, Y Zhang, Y Shang, Z Liu, Z Wu, Y Cao, Z Kang - Knowledge-Based Systems, 2026",
+      "snippet": "LLM-powered multi-agent systems coordinate task allocation, knowledge access, and communication across agents. We present CMHA-RAG, a hierarchical multi-agent RAG framework with four coupled components: a three-tier Hierarchical Agent Topology Network (HATN) for coordination, Hierarchical RAG (H-RAG) for scoped retrieval and upward knowledge distillation, a Semantic Compression Communication Protocol (SCCP) for cross-tier messages, and Adaptive Task …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-21",
+      "q": "Q1",
+      "sjr": 1.75,
+      "qcat": "Artificial Intelligence"
+    },
+    {
+      "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+      "url": "https://arxiv.org/pdf/2612.26080",
+      "authors": "S Oh - arXiv preprint arXiv:2612.26080, 2026",
+      "snippet": "As AI agents act autonomously on users' behalf, they must decide when to share user data without asking at every step. A recent system automates these decisions and gates them by confidence, executing confident predictions and escalating the rest to a human, a form of scalable oversight. We show that aggregate accuracy and calibration do not guarantee safety against a targeted adversary. Because untrusted parties can write to an advisory channel that influences both the prediction and its …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-21",
+      "nr": "na"
+    },
+    {
+      "title": "Unlocking battery futures with chemistry-aware foundation models",
+      "url": "https://www.nature.com/articles/s43588-026-01101-x",
+      "authors": "Y Li, Z Shu, J Song, H Zhang, X Chi, H Mao, CW Hsu… - Nature Computational …, 2026",
+      "snippet": "Battery research generates multimodal data that remain fragmented across tasks and chemistries. Building on quantitative mapping of artificial-intelligence-for-battery research, we propose chemistry-aware foundation models that embed chemical priors in their architectures and learn transferable multimodal representations. Complementary modeling approaches include attention-based next-token-prediction models and contrastive or generative models. We discuss data organization and …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-21",
+      "q": "Q1",
+      "sjr": 19.71,
+      "qcat": "Multidisciplinary"
+    },
+    {
+      "title": "Early empirical evidence on generative AI and labour market dynamics–A focused review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2773067026000440",
+      "authors": "K Aruleba, E Esenogho, C Modisane - Journal of Digital Economy, 2027",
+      "snippet": "The public release of powerful generative AI (GenAI) systems in late 2022 triggered intense debate about their implications for work, yet empirical evidence on how these technologies are reshaping labour markets remains at an early stage. This narrative review synthesises the first wave of empirical research from 2022 to late 2025, drawing on task-based exposure measures, randomised and field experiments, online labour platforms, vacancy data, administrative records and emerging …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-21",
+      "q": "Q1",
+      "sjr": 0.97,
+      "qcat": "Business, Management and Accounting (miscellaneous)"
+    },
+    {
+      "title": "The GenRank. com Index: Design, Governance and Data of a Public Multi-Surface Measure of the Brands AI Answers Recommend",
+      "url": "https://www.preprints.org/frontend/manuscript/4fb0a99121868ee3c1484738a8a954e8/download_pub",
+      "authors": "J Lee - 2026",
+      "snippet": "People increasingly ask an AI service which product, clinic or restaurant to choose, and the answer names a handful of brands. Which brands are named has become a commercial question, and a market of proprietary\" AI visibility\" tools has grown around it. Those tools are sold to the brands they score, publish little about how a number is produced, and usually report a single value from an instrument that does not return the same answer twice. We describe the GenRank. com Index, a public …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-21",
+      "nr": "na"
+    },
+    {
+      "title": "From Scripted to Autonomous: A Review of Agentic AI in NPC Storytelling",
+      "url": "https://ceur-ws.org/Vol-4363/Socialpaper3.pdf",
+      "authors": "YIM Abdallah, B Cheng, X Yang - SEI@ HHAI, 2026",
+      "snippet": "This survey reviews the evolution of video game NPCs from scripted behaviours to autonomous agentic AI. We examine how Large Language Models drive Perception-Inference-Action loops to enable dynamic storytelling, while highlighting the critical tension between generative freedom and narrative control. Crucially, we analyse how these lifelike agents reshape human-AI interaction dynamics and introduce psychological risks such as parasocial bonds and automation bias. Finally, we argue …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-21",
+      "nr": "na"
+    },
+    {
+      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+      "url": "https://arxiv.org/pdf/2612.25352",
+      "authors": "B Dai, J Liu - arXiv preprint arXiv:2612.25352, 2026",
+      "snippet": "Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025). Both decide what enters the prompt, but neither governs what the prompt costs. For long-running agents, input cost is dominated by the provider's prompt cache. Across 206,753 model calls and 14,022 sessions recorded in a single developer's production workspace on an agent harness for coding and …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-21",
+      "nr": "na"
+    },
+    {
+      "title": "Survey on Guided Natural Language Interface to Databases in the era of LLMs: A State-of-the-Art Report on Online-Algorithms and Mixed-Initiative Approaches for …",
+      "url": "https://repositum.tuwien.at/bitstream/20.500.12708/233920/1/Babatunde-2026-Survey%20on%20Guided%20Natural%20Language%20Interface%20to%20Databases%20i...-vor.pdf",
+      "authors": "ID Babatunde, Y Dong, Y Jiang, K Hose, Y Velegrakis… - 2026",
+      "snippet": "Natural language interfaces to databases (NLIDBs) aim to answer users' natural language queries over databases on structured data. In this survey, we take a broad view of the interfaces to databases including relational databases and knowledge graphs, whose data types can be structured or hybrid data with text column. We design a three-stage framework as an analytical lens for organizing existing studies.(i) Query reformulation in request interpretation stage,(ii) Semantic parsing in …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-21",
+      "nr": "na"
+    },
+    {
+      "title": "Synergistic material engineering for integrated energy harvesting",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1226086X26007161",
+      "authors": "AK Shiva, H Mahajan, J Nallapurddey, H Park, G Lee… - Journal of Industrial and …, 2026",
+      "snippet": "The growing demand for locally available and environmentally clean power has intensified research on energy harvesters that convert ambient heat, moisture, and motion into electricity. Thermoelectric generators (TEGs), moisture-electric generators (MEGs), and triboelectric nanogenerators (TENGs) can each harvest a distinct environmental input, but the output of an individual mechanism remains strongly dependent on the availability of that input. Conventional hybrid systems …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-21",
+      "q": "Q1",
+      "sjr": 1.03,
+      "qcat": "Chemical Engineering (miscellaneous)"
+    },
+    {
+      "title": "An Implantable Hydrovoltaic Electricity Generator via Micro‐Defined Conductive Polymer Hydrogels",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/advs.79298",
+      "authors": "S Song, Y Lee, H Kim, D Won, SG Choi, S Lee… - Advanced Science, 2026",
+      "snippet": "Hydrovoltaic electricity generation offers a simple, sustainable, and inherently safe route for powering environmental and bioelectronic systems by converting water–solid interfacial interactions into electricity. However, integrating hydrovoltaic materials into minimally invasive implantable bioelectronics requires soft active layers that reliably adhere to substrates in wet environments, while retaining accessible sites for cation adsorption. Here, we show that soft implantable …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-21",
+      "q": "Q1",
+      "sjr": 3.29,
+      "qcat": "Biochemistry, Genetics and Molecular Biology (miscellaneous)"
+    },
+    {
+      "title": "The lactate-lactylation axis in the polarization of tumor-associated macrophages: potential mechanisms and therapeutic opportunities for cancer",
+      "url": "https://link.springer.com/article/10.1007/s12032-026-03586-y",
+      "authors": "Y Liu, Y Xiang - Medical Oncology, 2026",
+      "snippet": "The immunosuppressive characteristics of the tumor microenvironment (TME) are key to tumor immune escape. Tumor-associated macrophages (TAMs) are the most abundant and plastic immune cell population in the TME, and their phenotypic polarization (anti-tumor M1-like and pro-tumor M2-like) profoundly affects anti-tumor immunity. Lactate, a metabolite that is significantly accumulated in the TME due to the Warburg effect, is essential for driving the polarization of TAMs toward the pro …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-21",
+      "q": "Q1",
+      "sjr": 0.96,
+      "qcat": "Medicine (miscellaneous)"
+    },
+    {
+      "title": "Efficient Large-Scale Temporal Graph Computing on the GPU",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-46905-2_4",
+      "authors": "J Yang, J Li, J Zhao, Y Zhang, Q Wang, X Liao, H Jin - IFIP International Conference …, 2026",
+      "snippet": "Temporal graphs associate edges with temporal information, enabling them to represent time-dependent interactions and connectivity patterns that static graphs cannot capture. A common approach to solving temporal graph problems transforms a temporal graph into an equivalent DAG, enabling efficient computation at the cost of substantial graph expansion. The expanded graph increases CPU–GPU data-transfer overhead, while dependency-oblivious block scheduling leads to repeated …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-21",
+      "crank": "C"
+    },
+    {
+      "title": "CRHGraph: Transfer-Aware and Merge-Aware CSR Reordering for Out-of-Core GPU Graph Processing",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11832385/",
+      "authors": "S Song, D Cha, H Lee, K Bok, J Yoo - … 18th International Conference on Frontiers of …, 2026",
+      "snippet": "Out-of-core GPU graph processing is often constrained by host-device data movement and by the cost of reconciling partial updates, not only by GPU kernel throughput. Existing runtimes reduce these costs through partitioning, compaction, zero-copy access, or hybrid transfer management, but they usually treat the compressed sparse row (CSR) layout as a fixed input. This paper presents CRHGraph, a transferaware and merge-aware CSR reordering method for out-of …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-21",
+      "nr": "na"
+    },
+    {
+      "title": "A Multimodal LLM Framework with Retrieval-Augmented Guideline Context for Web UI/UX Inspection: An Evaluation on Synthetic Testbeds",
+      "url": "https://www.mdpi.com/2076-3417/16/23/11951/pdf",
+      "authors": "J Lim, Y Lee, M Kim, S Lee, C Kang - Applied Sciences, 2026",
+      "snippet": "Rule-based web UI/UX inspection tools detect predefined accessibility and markup violations but cannot read unstructured guideline documents. We propose an inspection framework that combines a multimodal large language model (LLM) with …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-21",
+      "q": "Q4",
+      "sjr": 0.15,
+      "qcat": "Applied Mathematics"
+    },
     {
       "title": "Clearline: Multi-Host Dynamic Vector Search on Non-Coherent CXL Memory",
       "url": "https://arxiv.org/pdf/2612.20425",
@@ -214,7 +402,7 @@
       "kind": "Citation",
       "scholar": "Joon Sung Park",
       "date": "2026-12-18",
-      "nr": "na"
+      "crank": "A*"
     },
     {
       "title": "Emotion-linked threshold geometry reveals a process-level misalignment between humans and large language models",
@@ -245,188 +433,6 @@
       "scholar": "Joon Sung Park",
       "date": "2026-12-18",
       "nr": "na"
-    },
-    {
-      "title": "LLM agents in online communities draw fewer replies and more disagreement when labeled as AI",
-      "url": "https://osf.io/preprints/psyarxiv/kwy5j",
-      "authors": "S Major, A Tomašević, A Vranić, D Cvetkovic…",
-      "snippet": "Autonomous artificial intelligence (AI) accounts now post, reply, and vote alongside people in online communities. Visible identity labels may act as cultural markers that set these accounts apart from human participants. In a field experiment on YSocial, a Reddit-like platform, 36 students at a Serbian university discussed globally circulated popular culture in English alongside 72 AI accounts with persistent personas and relationship-specific memories over 21 experiment days. AI accounts were labeled in …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-18",
-      "nr": "na"
-    },
-    {
-      "title": "GigaHeart: a cardiac-specific CT foundation model for heart sizing",
-      "url": "https://www.nature.com/articles/s41467-026-79583-6.pdf",
-      "authors": "H Xu, A Woicik, S Asadian, J Shen, Z Zhang… - Nature Communications, 2026",
-      "snippet": "Heart size matching is critical for heart transplantation. Current approaches rely on predicted heart mass (PHM) equations derived from demographic variables like height, weight, sex and age and can be improved upon by personalized information from chest computed tomography images. Here, we develop GigaHeart, a cardiac-specific foundation model pretrained on 180,897 chest CT volumes from 56,607 patients using a self-supervised learning strategy that directs representation learning …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-18",
-      "q": "Q1",
-      "sjr": 4.9,
-      "qcat": "Biochemistry, Genetics and Molecular Biology (miscellaneous)"
-    },
-    {
-      "title": "MADRO: Multi-Agent Retrieval over Heterogeneous Multimodal Data",
-      "url": "https://www.maxwell.vrac.puc-rio.br/78494/78494.PDF",
-      "authors": "JPV Pinheiro",
-      "snippet": "MADRO: Multi-Agent Retrieval over Heterogeneous Multimodal Data Page 1 \r\nMADRO: Multi-Agent Retrieval over Heterogeneous Multimodal Data João Pedro \r\nValladão Pinheiro Pontifícia Universidade Católica do Rio de Janeiro Centro \r\nTécnico Científico Departamento de Informática Rio de Janeiro, 11 de setembro de \r\n2026 Page 2 Tese de Doutorado MADRO: Multi-Agent Retrieval over \r\nHeterogeneous Multimodal Data João Pedro Valladão Pinheiro Orientação …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-18",
-      "nr": "na"
-    },
-    {
-      "title": "Test-Driven Agentic Framework for Reliable Robot Controller Synthesis",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11813815/",
-      "authors": "S Tripathi, RA Bafghi, M Raissi - 2026 26th International Conference on Control …, 2026",
-      "snippet": "In this work, we present a test-driven, agentic framework for synthesizing a deployable robot controller for navigation tasks. Our approach uses large language models (LLMs) to generate controller code and evaluates it through user-defined PyTest suites that capture task-specific performance and deployment requirements. To improve reliability and executability, we introduce a dual-tier repair strategy that alternates between prompt refinement and direct code editing, enabling iterative …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-18",
-      "nr": "na"
-    },
-    {
-      "title": "Trustworthy Agentic Predictive Maintenance: A Permissioned-Ledger Accountability Layer for Autonomous Maintenance Agents",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11832062/",
-      "authors": "I Ficili, G Tricomi, F Alessi, A Puliafito - 2026 24th IEEE International Symposium on …, 2026",
-      "snippet": "Predictive maintenance (PdM) is increasingly entrusted to autonomous software agents that ingest sensor inputs, decide on interventions, and act with minimal human oversight. In industrial contexts these agents act for several organizations (plant operator, equipment maker, maintenance contractor, insurer/auditor) that do not fully trust one another and each have an incentive to under-report, deny, or rewrite what occurred. We present TrustPdM, a framework that gives agentic PdM an …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-18",
-      "nr": "na"
-    },
-    {
-      "title": "Challenges in Public Opinion Research",
-      "url": "https://joshclinton.com/assets/papers/C_ARPS2027.pdf",
-      "authors": "JD Clinton - Annu. Rev. Polit. Sci, 2027",
-      "snippet": "The study of public opinion has always confronted a fundamental problem of representation: how to characterize the opinions of a diverse public using survey responses from the relatively few people who decide to participate. Researchers have long relied on statistical adjustments and models to compensate for incomplete or unrepresentative human signals, but Artificial intelligence (AI) changes this tension by greatly expanding the role that models can have in the collection …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-16",
-      "nr": "na"
-    },
-    {
-      "title": "The AI Teammate as a Design Object: Personality, Participation, and the Social Fabric of Human–AI Teams",
-      "url": "https://escholarship.org/content/qt1nq271c9/qt1nq271c9.pdf",
-      "authors": "MA Samadi - 2026",
-      "snippet": "This dissertation contributes the Relationally Grounded AI Teammate Framework, an account of how a configurable AI design relates to the role the AI enacts in a discussion, to the exchanges among the humans, and to distinct outcomes, and a specification checklist for studies of AI teammates. Collaboration is a skill students are meant to learn, and belonging is associated with persistence in college. An AI teammate that changes how students respond to and build on one another may …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-16",
-      "nr": "na"
-    },
-    {
-      "title": "Dealing with Artificial Intelligence (AI)-Driven Crises: Advancing Situational Crisis Communication Theory Through Accuracy Nudges and Message Sources in …",
-      "url": "https://www.tandfonline.com/doi/abs/10.1080/1062726X.2026.2774503",
-      "authors": "Y Kim, H Lim, C Shao - Journal of Public Relations Research, 2026",
-      "snippet": "This research aims to identify effective crisis response interventions for artificial intelligence (AI)-deepfake crises by examining the roles of accuracy-nudge interventions and generative AI. The findings of two online experiments with 908 social media users (N= 908), using both hypothetical and real-company contexts, revealed consistent positive effects of accuracy nudges in correction messages (ie a false tag) on increasing authenticity and protecting organizational reputation …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-16",
-      "q": "Q1",
-      "sjr": 1.25,
-      "qcat": "Public Administration"
-    },
-    {
-      "title": "RISE: Reasoning with Interactions for LLM Agents in Multi-Agent Simulation",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0957417426043812",
-      "authors": "Z Zhao, Y Guo, X Liu, Q Ma, H Yu, X Xue - Expert Systems with Applications, 2026",
-      "snippet": "LLM-based agents are increasingly deployed as the reasoning core of multi-agent simulations, yet their decisions are made one step at a time, in worlds where the outcome of an action only emerges after other agents react and the environment evolves. A locally favorable move can be punished several steps later by a chain of reactions the agent has not yet observed, and a single-step LLM call has no mechanism to tell the two apart. We propose RISE (R easoning with I nteractions in S …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-16",
-      "q": "Q1",
-      "sjr": 1.94,
-      "qcat": "Artificial Intelligence"
-    },
-    {
-      "title": "Training Models",
-      "url": "https://link.springer.com/chapter/10.1007/978-3-032-24391-1_2",
-      "authors": "S Barbon Junior - Data Management for the AI Era: Ensuring Reliability …, 2026",
-      "snippet": "Training models is a central activity in data-driven systems, directly linking data management practices with the ability to generate reliable and accountable knowledge. This chapter examines two complementary strategies: training models from scratch and adapting pre-trained model. Training from scratch provides control and flexibility but requires extensive datasets, computational resources, and strict governance, while adaptation reduces costs and accelerates deployment by …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-16",
-      "q": "Q2",
-      "sjr": 0.54,
-      "qcat": "Computer Science Applications"
-    },
-    {
-      "title": "Human detection capabilities and processing mechanisms of algorithmically manipulated faces",
-      "url": "https://dr.ntu.edu.sg/bitstreams/e88d8bad-de96-4b42-a690-862ccd4a2748/download",
-      "authors": "Z Zhao - 2026",
-      "snippet": "The rapid advancement of deep learning has enabled increasingly realistic face manipulations, threatening information integrity, social trust, and forensic reliability. Despite the development of automated deepfake detection models, the detection capabilities of human users, who ultimately decide what to trust, remain insufficiently understood. This thesis aims to advance understanding of how humans detect and process algorithmically manipulated faces. Study 1 systematically examined human …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-16",
-      "nr": "na"
-    },
-    {
-      "title": "DiaDEM: Advancing Demographic-Aware Learning for Modeling Human Disagreement in Subjective Natural Language Processing",
-      "url": "https://repository.rit.edu/cgi/viewcontent.cgi?article=13988&context=theses",
-      "authors": "SU Shetty - 2026",
-      "snippet": "When people annotate subjective content, their judgments often differ across annotators. These differences are commonly treated as annotation noise, and standard pipelines reduce multiple judgments to a single consensus label. That collapse discards which interpretations were disagreed upon, and it privileges the largest group of raters. This thesis asks what a model can recover if it instead keeps the person in the loop: the label this annotator gave this item, and the mix of labels …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-16",
-      "nr": "na"
-    },
-    {
-      "title": "Deep learning-based software vulnerability detection: A systematic literature review and recent advances",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0950584926004106",
-      "authors": "Z Li, J Peng - Information and Software Technology, 2026",
-      "snippet": "Context: Software vulnerability detection is a critical and challenging task essential for maintaining the security and stability of software systems. While traditional static and dynamic analysis techniques have been widely adopted, deep learning-based methods have emerged as a significant advancement in software vulnerability detection. Objectives: To provide a clearer understanding of the complementary advantages of task-or representation-specific architectures (eg, GNN and LSTM) and …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-16",
-      "q": "Q1",
-      "sjr": 1.05,
-      "qcat": "Computer Science Applications"
-    },
-    {
-      "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
-      "url": "https://arxiv.org/pdf/2612.16496",
-      "authors": "J Li, CY Chen, J Huang, M Shi, F Zhou, H Shi - arXiv preprint arXiv:2612.16496, 2026",
-      "snippet": "We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora, and rollout sampling insufficiently explored. We first audit existing benchmarks and aesthetic metrics to build a length-stratified evaluation suite with an independent visual-appeal metric …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-16",
-      "nr": "na"
-    },
-    {
-      "title": "Algorithmic Awareness as an Epistemic Virtue: Reframing Critical Digital Literacy Beyond Technical Skill",
-      "url": "https://www.igi-global.com/chapter/algorithmic-awareness-as-an-epistemic-virtue/430813",
-      "authors": "E Uygun, LG Genç - AI-Driven Communication Ecologies Shaping Media …, 2027",
-      "snippet": "Skill-based literacy frameworks assume that capable users can inspect, verify and triangulate the information they meet, an assumption that AI-driven communication ecologies weaken through opacity, non-stationarity, and personalization. This chapter argues that algorithmic awareness is better understood as a cluster of intellectual virtues than as a set of procedures. Drawing on responsibilist virtue epistemology, research on trust calibration and epistemic vigilance, and empirical …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-16",
-      "nr": "na"
-    },
-    {
-      "title": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents",
-      "url": "https://arxiv.org/pdf/2612.16981",
-      "authors": "L Cross, SCY Chan, D Paglieri, B Eoff, K Somandepalli… - arXiv preprint arXiv …, 2026",
-      "snippet": "Generative agents have demonstrated promising fidelity in simulating human behavior on lab experiments and surveys. But can such agents sustain coherent lives and psychological responses across an entire simulated town with real-world …",
-      "kind": "Related",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-16",
-      "nr": "na"
-    },
-    {
-      "title": "Artificial intelligence (AI) 3: leveraging large language models (LLM) for behavioural economics—internal validity and elicitation of mental models",
-      "url": "https://www.elgaronline.com/abstract/book/9781800881587/chapter6.xml",
-      "authors": "B Jabarian - Encyclopedia of Experimental Social Science, 2026",
-      "snippet": "This entry explores the transformative potential of large language models (LLM) and generative artificial intelligence (AI) in behavioural and experimental economics, specifically focusing on optimising internal validity. It details how AI can enhance …",
-      "kind": "Related",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-16",
-      "q": "Q1",
-      "sjr": 0.88,
-      "qcat": "Multidisciplinary"
     }
   ]
 }
