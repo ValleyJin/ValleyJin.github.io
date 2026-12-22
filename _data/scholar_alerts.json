@@ -3,6 +3,124 @@
   "source": "Google Scholar alerts (email)",
   "items": [
     {
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "url": "https://arxiv.org/pdf/2612.27320",
+      "authors": "Y Ma, Y Huang, X Wang, S Lin, T Guo, H Wang, H Hua… - arXiv preprint arXiv …, 2026",
+      "snippet": "AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word\" …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-23",
+      "nr": "na"
+    },
+    {
+      "title": "Using LLM-Generated Scale Responses in Structural Equation Modeling: A Tutorial From Generation to Psychometric Checks",
+      "url": "https://arxiv.org/pdf/2612.27941",
+      "authors": "Y Jang - arXiv preprint arXiv:2612.27941, 2026",
+      "snippet": "Large language models (LLMs) are increasingly used to generate survey responses to items that respondents did not answer, yet little guidance exists on what to check, and how far results can be interpreted, when such generated scale responses enter structural equation modeling (SEM). This tutorial presents a procedure for generating scale responses with an LLM and for checking the generated data and choosing an analysis level without observed responses. Using the 16-item academic engagement …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-23",
+      "nr": "na"
+    },
+    {
+      "title": "Quantifying Modality Contribution in Continuous User Memory",
+      "url": "https://arxiv.org/pdf/2612.29118",
+      "authors": "Y Laba, K Yemets, V Zozulia, Y Kurliak, M Hirna - arXiv preprint arXiv:2612.29118, 2026",
+      "snippet": "Personalized desktop agents must transform continuous, multimodal traces of user activity into a memory that contains enough useful information for retrieval while remaining compact over time. However, it remains unclear which observation modalities capture the most useful user knowledge, how complementary those modalities are, and how repeated observations should be consolidated without losing meaningful updates or recurring behavior. Our work quantifies how different …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-23",
+      "nr": "na"
+    },
+    {
+      "title": "Clonaar Memory: Sharing Assistant Memory Between People, and What Per-Fact Privacy Placement Can and Cannot Do",
+      "url": "https://www.preprints.org/frontend/manuscript/d1c4887453bd4c9821418fdc8c0ea874/download_pub",
+      "authors": "SR Thukkani - 2026",
+      "snippet": "Almost any option is now a search away. What remains hard is choosing, and most everyday choices involve other people. The knowledge that would settle them is increasingly held in the memories of people's AI assistants, but each memory serves only its owner. Opening these memories to the people one trusts would let assistants choose with that knowledge. The same memories, however, also hold health, financial and other private details. We present Clonaar Memory, an open-source …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-23",
+      "nr": "na"
+    },
+    {
+      "title": "Leveraging Attention Ability: A Design Fiction Study of Attentive Generative User Interfaces",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3859415",
+      "authors": "A Wegener, K Greiner, A Maedche - Proceedings of the ACM on Human-Computer …, 2026",
+      "snippet": "Users are increasingly turning to ad blockers and reader modes to defend their attention from distracting web interfaces. Advances in AI enable GenUIs that can better support user attention by dynamically providing individualized user interfaces based on diverse attentional abilities. Yet, how these attentive GenUIs should be designed in the future to support users remains unclear. This Design Fiction study explores possible futures for designing attentive GenUIs. Using surveys and attention …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-23",
+      "q": "Q2",
+      "sjr": 0.5,
+      "qcat": "Computer Networks and Communications"
+    },
+    {
+      "title": "Surfacing Latent Reasoning Gaps: Contextualized Nudges from Think-Aloud in AI-Assisted Writing",
+      "url": "https://arxiv.org/pdf/2612.27601",
+      "authors": "Z Saghi, S Sanidhya, H Jiang, S Chattopadhyay - arXiv preprint arXiv:2612.27601, 2026",
+      "snippet": "AI writing assistants respond to drafts and prompts but may not see the evolving goals, concerns, and alternatives behind writers' decisions. We present ATHENA, a writing environment that compares concurrent think-aloud with draft edits and AI interactions to identify potential reasoning gaps: unresolved divergences between expressed thinking and subsequent activity. ATHENA represents these as thought and action graphs and surfaces six gap types as contextualized nudges, after giving …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-23",
+      "nr": "na"
+    },
+    {
+      "title": "The Commercial Future of Large Language Models: Revenue Diversification through Advertising-Based Monetization",
+      "url": "https://arxiv.org/pdf/2612.28760",
+      "authors": "G Chodak, K Adamczewski… - arXiv preprint arXiv …, 2026",
+      "snippet": "The rapid adoption of large language models (LLMs) has created new opportunities for AI-enabled services while raising important concerns about their economic sustainability. As competition intensifies and deployment costs remain substantial, providers must develop monetization strategies that generate sustainable revenues while maintaining user engagement. Advertising offers an opportunity to subsidize user access and diversify revenues beyond subscriptions and usage-based pricing …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-23",
+      "nr": "na"
+    },
+    {
+      "title": "Exploration of Quantum-Native and Quantum-Inspired Paradigms for Automatic Text Summarisation",
+      "url": "https://ceur-ws.org/Vol-4365/paper13.pdf",
+      "authors": "M Sánchez-Bellido - 2026",
+      "snippet": "Abstract Automatic Text Summarisation (ATS) is a central task in Natural Language Processing (NLP) that has been transformed by the rise of Large Language Models (LLMs). While these models produce fluent, coherent abstractive summaries, key quality dimensions—including relevance, factual consistency, and structural coherence over long documents—remain open challenges. This doctoral thesis proposes an exploration of quantum-native and quantum-inspired paradigms as …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-23",
+      "nr": "na"
+    },
+    {
+      "title": "Generative AI as ESG Transition Intelligence: Toward a Conceptual Framework for AI-Augmented Sustainability Governance",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2199853126002192",
+      "authors": "SL Makapela, BI Chigbu - Journal of Open Innovation: Technology, Market, and …, 2026",
+      "snippet": "Generative artificial intelligence (GenAI) is entering the workflows through which organisations produce, interpret, and assure environmental, social, and governance (ESG) information, yet the conceptual foundations for governing this change remain fragmented. Existing research explains how machine learning improves ESG scoring and disclosure analysis, and an emerging empirical stream links GenAI adoption to ESG outcomes, but no integrative framework explains how large language models …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-23",
+      "q": "Q1",
+      "sjr": 1.4,
+      "qcat": "Development"
+    },
+    {
+      "title": "Account Switching: Alignment and Disconnects between Platform Support and Personal Practices",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3859389",
+      "authors": "C Butera, C Fiesler, JR Brubaker - Proceedings of the ACM on Human-Computer …, 2026",
+      "snippet": "Traditionally, most social network sites offered poor support for multiple accounts per user, despite the prevalence of the phenomenon. However, some platforms have begun implementing dedicated features for managing and switching between accounts. A better understanding of these features and the extent to which users adopt them can provide insight into how to support users' privacy and identity needs. To investigate these issues, we conducted a two-part study on the use of multiple …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-23",
+      "q": "Q2",
+      "sjr": 0.5,
+      "qcat": "Computer Networks and Communications"
+    },
+    {
+      "title": "Direct noise prediction for industrial anomaly detection via diffusion-inspired training",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0925231226034508",
+      "authors": "U Choi, H Lim, H Lee, KW Chon - Neurocomputing, 2026",
+      "snippet": "Industrial anomaly detection requires both high accuracy and efficient inference for deployment in real-world automated inspection systems. Recent diffusion-based methods achieve strong anomaly localization by reconstructing normal patterns through iterative denoising, but repeated denoising incurs substantial computational overhead in latency-sensitive environments. We propose a diffusion-inspired anomaly detection framework that directly uses predicted-noise responses …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-23",
+      "q": "Q1",
+      "sjr": 1.47,
+      "qcat": "Artificial Intelligence"
+    },
+    {
       "title": "Evaluating Whether LLM-Generated Respondents Can Stand in for Real People in Personality Assessment: A Cross-National Comparison",
       "url": "https://www.mdpi.com/2813-9844/8/4/85",
       "authors": "O Bulut, I Dilek - Psychology International, 2026",
@@ -318,120 +436,6 @@
       "kind": "Citation",
       "scholar": "Joon Sung Park",
       "date": "2026-12-20",
-      "nr": "na"
-    },
-    {
-      "title": "CATAMI-aligned benchmark and vision-language foundation models for benthic image analysis",
-      "url": "https://arxiv.org/pdf/2612.23650",
-      "authors": "B Zhang, Y Li, B Kusy, R Babcock, A Steven… - arXiv preprint arXiv …, 2026",
-      "snippet": "Benthic surveys collect images faster than experts can annotate them. Closing this gap requires automated annotation under a shared taxonomy such as CATAMI (Collaborative and Automated Tools for Analysis of Marine Imagery), so that records remain comparable. Vision-language models are promising annotators because one model handles many survey tasks. However, these models lack CATAMI grounding, which public datasets cannot supply because of incompatible labels and missing …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-20",
-      "nr": "na"
-    },
-    {
-      "title": "Beyond a Single Score: An Audit of Aesthetic Evaluation in Text-to-Image Pipelines Across Subcultural Visual Languages",
-      "url": "https://openreview.net/pdf?id=Ya4OT7JyaR",
-      "authors": "D Li, L Fan, L Xia, M Ahmed, Y Pei - The Fortieth Annual Conference on Neural Information …",
-      "snippet": "Text-to-image (T2I) models are increasingly used by online creative communities to generate imagery in their shared visual languages, from Cottagecore's pastoral warmth to Cyberpunk's neon dystopias. The aesthetic predictors embedded in T2I pipelines filter training data and score generated outputs, yet whether they treat these visual languages alike is largely untested. We present SubCulture-2.6 K, a dataset of Stable Diffusion image–prompt pairs in six subcultures, with image …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-20",
-      "nr": "na"
-    },
-    {
-      "title": "Multimodal foundation models for energy policy: A critical review",
-      "url": "https://www.sciencedirect.com/science/article/pii/S1364032126010750",
-      "authors": "MM Ferdaus, MR Sarkar, T Dam, M Uddin, SG Anavatti - Renewable and Sustainable …, 2027",
-      "snippet": "The energy transition depends on analyzing heterogeneous information, from regulatory text and inspection imagery to grid telemetry, yet single-modality tools address these sources in isolation. Multimodal foundation models (MFMs), artificial intelligence (AI) systems that jointly process text, images, time series, and sensor data, offer a unifying alternative, but their capabilities, economics, and sustainability implications for energy policy have not been systematically assessed. This review …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-20",
-      "q": "Q1",
-      "sjr": 4.0,
-      "qcat": "Renewable Energy, Sustainability and the Environment"
-    },
-    {
-      "title": "SnapIR: Capturing Web Search Over Time",
-      "url": "https://arxiv.org/pdf/2612.18464",
-      "authors": "J Keller, A Rieger, T Breuer, P Schaer - arXiv preprint arXiv:2612.18464, 2026",
-      "snippet": "Studying web search requires datasets that connect information needs, queries, search results, retrieved content, and relevance assessments. Longitudinal evaluations additionally require repeated observations to capture changes over time. Few datasets cover all these components, and redistribution is often constrained, which makes reuse difficult. We propose SnapIR, an open-source toolkit for collecting and assessing web search snapshots for single-snapshot and longitudinal …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-20",
-      "nr": "na"
-    },
-    {
-      "title": "Explainable Software Defect Prediction: From Feature Importance to Action",
-      "url": "https://link.springer.com/article/10.1007/s42979-026-05480-w",
-      "authors": "B Gezici Geçer, A Kolukısa - SN Computer Science, 2026",
-      "snippet": "Abstract Explainable Artificial Intelligence (XAI) has become an important component of machine learning (ML) systems in software engineering, where transparency and trust are essential for the adoption of software defect prediction (SDP) models. Although existing XAI techniques provide insights into model behavior, their outputs are typically descriptive and do not systematically support practitioner decision-making. This study investigates the complementary use of SHAP and ELI5 for global …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-18",
-      "q": "Q2",
-      "sjr": 0.45,
-      "qcat": "Computational Theory and Mathematics"
-    },
-    {
-      "title": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
-      "url": "https://openreview.net/pdf?id=FjPXFq08zB",
-      "authors": "W Kim, J Do - The Fortieth Annual Conference on Neural Information …",
-      "snippet": "Human values are not single labels, but distributions: they vary across individuals, contexts, and their relationships with other values. Yet most alignment approaches still compress group-level values into scalar scores or single representative targets, obscuring within-group variation and context-dependent expression. We introduce Distributional Value Profiling, a framework for representing group-level value expression as distributions over expression modes, intensity, and inter-value …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-18",
-      "nr": "na"
-    },
-    {
-      "title": "Don't Judge a Song by Its Label: AI Disclosure and the Evaluation of Music",
-      "url": "https://www.ifo.de/DocDL/cesifo1_wp13216.pdf",
-      "authors": "J Friedrichsen, J Schwarz, M Clement - 2026",
-      "snippet": "Artificial intelligence (AI) is rapidly reshaping society, including the music industry. Recent advancements in generative AI enable users to create music from text-based prompts, thereby reducing the barriers of entry into music production and the costs thereof. The impact of these technological changes on the music industry will depend, among other factors, on the public perception and valuation of AI-generated music. We conducted three survey experiments with general German population …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-18",
-      "nr": "na"
-    },
-    {
-      "title": "TieGuard-DPO: Mitigating Preference Overoptimization in Diffusion Models with Tie Feedback",
-      "url": "https://dl.acm.org/doi/abs/10.1145/3862739.3863223",
-      "authors": "J Li, KM Lim, CP Lee - Proceedings of the 8th ACM International Conference …, 2026",
-      "snippet": "DPO-based post-training for text-to-image models typically discards tie pairs. Under proxy rewards, small score differences further hard-rank these ambiguous pairs. This turns unreliable differences into deterministic labels whose induced preference margins are continually amplified by DPO, causing proxy-reward overoptimization and reward hacking. We call the resulting drift of tie-pair preferences relative to the reference model Tie Polarization, and introduce the Tie Polarization Score (TPS) to …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-18",
-      "crank": "A*"
-    },
-    {
-      "title": "Emotion-linked threshold geometry reveals a process-level misalignment between humans and large language models",
-      "url": "https://www.researchsquare.com/article/rs-11812030/latest.pdf",
-      "authors": "Z Wu, H Tan, H Liu, Y Dai, S Yang, Z Yu, D Peshevski… - 2026",
-      "snippet": "Large language models (LLMs) increasingly serve as social agents and behavioural simulators, yet agreement in average trends can mask process-level differences in how social information is evaluated and thereby distort scientific conclusions. We collected 61,020 social decisions from 1,017 adults and compared them with over 5 million persona-matched decisions generated by 22 LLMs. Although both humans and LLMs punished more often as unfairness increased and cost decreased, these …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-18",
-      "nr": "na"
-    },
-    {
-      "title": "Artificial Memory Machines: TeleAbsence, Gaussian Splatting, and Interactive AI Agents for Immersive Memory Design",
-      "url": "https://www.dpillis.com/assets/papers/memory-machine.pdf",
-      "authors": "D Pillis, H Ishii",
-      "snippet": "We describe a working prototype of a memory machine, a pipeline for immersive memory reconstruction that leverages Gaussian splatting, world models, and AI agents to enable individuals to remember, experience, and interact with immersive experiences of their own autobiographical memories. Utilizing the Jefferson Drive Multi-Sensory Memory Dataset, a roughly 4TB corpus sample dataset documenting a single family home across five decades, we demonstrate a pipeline that others can …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-18",
-      "nr": "na"
-    },
-    {
-      "title": "LLM Agents in FX Trading: Do Agents Learn from Each Other?",
-      "url": "https://aisel.aisnet.org/sighci2026/8/",
-      "authors": "J Li, X Wang, ZJ Jiang - 2026",
-      "snippet": "Despite the growing deployment of large language models as autonomous agents in real-world applications, their capabilities in complex, dynamic decision-making settings, such as foreign exchange trading, remain poorly understood. Beyond model performance, it is also unclear whether and how LLM-based agents respond to the actions and performance of other agents, even though such observational learning is well documented among human decision-makers. To address these questions, we …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-18",
       "nr": "na"
     }
   ]
