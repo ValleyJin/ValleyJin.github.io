@@ -30586,94 +30586,11 @@
         "qcat": "Arts and Humanities (miscellaneous)"
       }
     ],
-    "NeurIPS": [
-      {
-        "title": "The Machine Reconnaissance Blind Chess Tournament of NeurIPS 2022",
-        "authors": "Gardner, R. W., Perrotta, G., Shah, A., Kalyanakrishnan, S., Wang, K. A., Clark, G., et al.",
-        "year": 2021,
-        "venue": "Neural Information Processing Systems",
-        "url": "https://www.semanticscholar.org/paper/0050e1c2005479bdad9ce5c21d555b05b7027914",
-        "cites": 5,
-        "topic": "NeurIPS",
-        "crank": "A*"
-      }
-    ],
+    "NeurIPS": [],
     "ICML": [],
-    "ICLR": [
-      {
-        "title": "DAB-DETR: Dynamic Anchor Boxes are Better Queries for DETR",
-        "authors": "Liu, S., Li, F., Zhang, H., Yang, X., Qi, X., Su, H., et al.",
-        "year": 2022,
-        "venue": "International Conference on Learning Representations",
-        "url": "https://doi.org/10.48550/arXiv.2201.12329",
-        "cites": 1609,
-        "topic": "ICLR",
-        "crank": "A*"
-      },
-      {
-        "title": "A DIRT-T Approach to Unsupervised Domain Adaptation",
-        "authors": "Shu, R., Hung, H., Narui, H., & Ermon, S.",
-        "year": 2018,
-        "venue": "International Conference on Learning Representations",
-        "url": "https://doi.org/10.48550/arXiv.1802.08735",
-        "cites": 691,
-        "topic": "ICLR",
-        "crank": "A*"
-      },
-      {
-        "title": "NaturalSpeech 2: Latent Diffusion Models are Natural and Zero-Shot Speech and Singing Synthesizers",
-        "authors": "Shen, K., Ju, Z., Tan, X., Liu, E., Leng, Y., He, L., et al.",
-        "year": 2023,
-        "venue": "International Conference on Learning Representations",
-        "url": "https://doi.org/10.48550/arXiv.2304.09116",
-        "cites": 466,
-        "topic": "ICLR",
-        "crank": "A*"
-      },
-      {
-        "title": "Open-World Semi-Supervised Learning",
-        "authors": "Cao, K., Brbic, M., & Leskovec, J.",
-        "year": 2021,
-        "venue": "International Conference on Learning Representations",
-        "url": "https://doi.org/10.48550/arXiv.2102.03526",
-        "cites": 298,
-        "topic": "ICLR",
-        "crank": "A*"
-      },
-      {
-        "title": "An Exponential Learning Rate Schedule for Deep Learning",
-        "authors": "Li, Z., & Arora, S.",
-        "year": 2019,
-        "venue": "International Conference on Learning Representations",
-        "url": "https://doi.org/10.48550/arXiv.1910.07454",
-        "cites": 292,
-        "topic": "ICLR",
-        "crank": "A*"
-      },
-      {
-        "title": "On the Reliability of Watermarks for Large Language Models",
-        "authors": "Kirchenbauer, J., Geiping, J., Wen, Y., Shu, M., Saifullah, K., Kong, K., et al.",
-        "year": 2023,
-        "venue": "International Conference on Learning Representations",
-        "url": "https://doi.org/10.48550/arXiv.2306.04634",
-        "cites": 276,
-        "topic": "ICLR",
-        "crank": "A*"
-      }
-    ],
+    "ICLR": [],
     "CVPR": [],
-    "AAAI": [
-      {
-        "title": "Proceedings of the Twenty-Eighth AAAI Conference on Artificial Intelligence, July 27 -31, 2014, Québec City, Québec, Canada.",
-        "authors": "Muise, C., Belle, V., & McIlraith, S. A.",
-        "year": 2014,
-        "venue": "AAAI Conference on Artificial Intelligence",
-        "url": "https://www.semanticscholar.org/paper/00a885b63bbf98db8ccb5226928b91c23415c7cd",
-        "cites": 1,
-        "topic": "AAAI",
-        "crank": "A*"
-      }
-    ],
+    "AAAI": [],
     "IJCAI": [
       {
         "title": "LogiQA: A Challenge Dataset for Machine Reading Comprehension with Logical Reasoning",
@@ -30736,7 +30653,68 @@
         "crank": "A*"
       }
     ],
-    "ACL": [],
+    "ACL": [
+      {
+        "title": "Multimodal Language Analysis in the Wild: CMU-MOSEI Dataset and Interpretable Dynamic Fusion Graph",
+        "authors": "Bagherzadeh, A. A., Liang, P., Poria, S., Cambria, E., & Morency, L.",
+        "year": 2018,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "url": "https://doi.org/10.18653/v1/P18-1208",
+        "cites": 2042,
+        "topic": "ACL",
+        "crank": "A*"
+      },
+      {
+        "title": "LLM in a flash: Efficient Large Language Model Inference with Limited Memory",
+        "authors": "Alizadeh-Vahid, K., Mirzadeh, I., Belenko, D., Khatamifard, S., Cho, M., Mundo, C. C. D., et al.",
+        "year": 2023,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "url": "https://doi.org/10.48550/arXiv.2312.11514",
+        "cites": 392,
+        "topic": "ACL",
+        "crank": "A*"
+      },
+      {
+        "title": "SciMON: Scientific Inspiration Machines Optimized for Novelty",
+        "authors": "Wang, Q., Downey, D., Ji, H., & Hope, T.",
+        "year": 2023,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "url": "https://doi.org/10.18653/v1/2024.acl-long.18",
+        "cites": 287,
+        "topic": "ACL",
+        "crank": "A*"
+      },
+      {
+        "title": "Embeddings for Word Sense Disambiguation: An Evaluation Study",
+        "authors": "Iacobacci, I., Pilehvar, M. T., & Navigli, R.",
+        "year": 2016,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "url": "https://doi.org/10.18653/v1/P16-1085",
+        "cites": 278,
+        "topic": "ACL",
+        "crank": "A*"
+      },
+      {
+        "title": "GLUECoS: An Evaluation Benchmark for Code-Switched NLP",
+        "authors": "Khanuja, S., Dandapat, S., Srinivasan, A., Sitaram, S., & Choudhury, M.",
+        "year": 2020,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "url": "https://doi.org/10.48550/arXiv.2004.12376",
+        "cites": 244,
+        "topic": "ACL",
+        "crank": "A*"
+      },
+      {
+        "title": "Retrieval of the Best Counterargument without Prior Topic Knowledge",
+        "authors": "Wachsmuth, H., Syed, S., & Stein, B.",
+        "year": 2018,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "url": "https://doi.org/10.18653/v1/P18-1023",
+        "cites": 238,
+        "topic": "ACL",
+        "crank": "A*"
+      }
+    ],
     "EMNLP": [
       {
         "title": "EMNLP versus ACL: Analyzing NLP research over time",
@@ -30750,8 +30728,34 @@
       }
     ],
     "ICCV": [],
-    "ECCV": [],
-    "KDD": [],
+    "ECCV": [
+      {
+        "title": "Computer Vision – ECCV 2026: 19th European Conference, Malmö, Sweden, September 8–12, 2026, Proceedings, Part XXXVIII",
+        "authors": "Anon.",
+        "year": 2026,
+        "venue": "European Conference on Computer Vision",
+        "url": "https://doi.org/10.1007/978-3-032-37447-9",
+        "cites": 0,
+        "topic": "ECCV",
+        "q": "Q4",
+        "sjr": 0.1,
+        "qcat": "Literature and Literary Theory"
+      }
+    ],
+    "KDD": [
+      {
+        "title": "Constructing and mining web-scale knowledge graphs: KDD 2014 tutorial",
+        "authors": "Bordes, A., & Gabrilovich, E.",
+        "year": 2014,
+        "venue": "Knowledge Discovery and Data Mining",
+        "url": "https://doi.org/10.1145/2623330.2630803",
+        "cites": 59,
+        "topic": "KDD",
+        "q": "Q4",
+        "sjr": 0.1,
+        "qcat": "Multidisciplinary"
+      }
+    ],
     "JMLR": [],
     "TPAMI": [],
     "AIJ": [],
