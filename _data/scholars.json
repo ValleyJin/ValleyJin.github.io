@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "source": "Google Scholar",
   "scholars": [
     {
@@ -133,7 +133,7 @@
           "year": "2008",
           "venue": "The European Physical Journal B 61 (2), 241-246, 2008",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:wGzT3bKASkAC",
-          "cites": 62,
+          "cites": 61,
           "nr": "na"
         },
         {
@@ -4247,15 +4247,6 @@
           "qcat": "Artificial Intelligence"
         },
         {
-          "title": "The Wear Pattern of The Wheel Profile for EMU According to The Mileage",
-          "authors": "HM Hur, JH Park, MS Kim, WH You, TW Park",
-          "year": "2008",
-          "venue": "Proceedings of the Korean Society of Precision Engineering Conference, 1007-1008, 2008",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=200&pagesize=100&citation_for_view=1wZVw8QAAAAJ:3A3nxV7CjKIC",
-          "cites": 2,
-          "nr": "na"
-        },
-        {
           "title": "Spatial Clearinghouse Servers for Distributed Environment Using OpenGIS Catalog Interface",
           "authors": "BW Oh, MS Kim, JH Lee",
           "year": "2000",
@@ -4433,6 +4424,15 @@
           "year": "2008",
           "venue": "Technical Report CS-TR-2008-286, Department of Computer Science, KAIST, 2008",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=200&pagesize=100&citation_for_view=1wZVw8QAAAAJ:HDshCWvjkbEC",
+          "cites": 1,
+          "nr": "na"
+        },
+        {
+          "title": "The Wear Pattern of The Wheel Profile for EMU According to The Mileage",
+          "authors": "HM Hur, JH Park, MS Kim, WH You, TW Park",
+          "year": "2008",
+          "venue": "Proceedings of the Korean Society of Precision Engineering Conference, 1007-1008, 2008",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&cstart=200&pagesize=100&citation_for_view=1wZVw8QAAAAJ:3A3nxV7CjKIC",
           "cites": 1,
           "nr": "na"
         },
@@ -4967,7 +4967,7 @@
           "year": "2021",
           "venue": "arXiv preprint arXiv:2108.07258, 2021",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:LkGwnXOMwfcC",
-          "cites": 15241,
+          "cites": 15258,
           "nr": "na"
         },
         {
@@ -4976,7 +4976,7 @@
           "year": "2023",
           "venue": "Proceedings of the 36th Annual ACM Symposium on User Interface Software and …, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:Wp0gIr-vW9MC",
-          "cites": 10771,
+          "cites": 10778,
           "crank": "A*"
         },
         {
@@ -4985,7 +4985,7 @@
           "year": "2024",
           "venue": "arXiv preprint arXiv:2411.10109, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:YFjsv_pBGBYC",
-          "cites": 1033,
+          "cites": 1034,
           "nr": "na"
         },
         {
@@ -4994,7 +4994,7 @@
           "year": "2022",
           "venue": "Proceedings of the 35th Annual ACM Symposium on User Interface Software and …, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:YOwf2qJgpHMC",
-          "cites": 728,
+          "cites": 729,
           "crank": "A*"
         },
         {
@@ -5120,6 +5120,15 @@
           "qcat": "Computer Networks and Communications"
         },
         {
+          "title": "Finetuning LLMs for Human Behavior Prediction in Social Science Experiments",
+          "authors": "A Kolluri, S Wu, JS Park, MS Bernstein",
+          "year": "2025",
+          "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …, 2025",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:rO6llkc54NcC",
+          "cites": 77,
+          "crank": "A*"
+        },
+        {
           "title": "Designing an Online Infrastructure for Collecting AI Data From People With Disabilities",
           "authors": "JS Park, D Bragg, E Kamar, MR Morris",
           "year": "2021",
@@ -5127,15 +5136,6 @@
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:UeHWp8X0CEIC",
           "cites": 77,
           "nr": "na"
-        },
-        {
-          "title": "Finetuning LLMs for Human Behavior Prediction in Social Science Experiments",
-          "authors": "A Kolluri, S Wu, JS Park, MS Bernstein",
-          "year": "2025",
-          "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …, 2025",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:rO6llkc54NcC",
-          "cites": 75,
-          "crank": "A*"
         },
         {
           "title": "Understanding the Representation and Representativeness of Age in AI Data Sets",
@@ -5257,7 +5257,7 @@
           "year": "2025",
           "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …, 2025",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:rO6llkc54NcC",
-          "cites": 75,
+          "cites": 77,
           "crank": "A*"
         },
         {
@@ -5302,7 +5302,7 @@
           "year": "2024",
           "venue": "arXiv preprint arXiv:2411.10109, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:YFjsv_pBGBYC",
-          "cites": 1033,
+          "cites": 1034,
           "nr": "na"
         },
         {
@@ -5338,7 +5338,7 @@
           "year": "2023",
           "venue": "Proceedings of the 36th Annual ACM Symposium on User Interface Software and …, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:Wp0gIr-vW9MC",
-          "cites": 10771,
+          "cites": 10778,
           "crank": "A*"
         },
         {
@@ -5400,7 +5400,7 @@
           "year": "2022",
           "venue": "Proceedings of the 35th Annual ACM Symposium on User Interface Software and …, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:YOwf2qJgpHMC",
-          "cites": 728,
+          "cites": 729,
           "crank": "A*"
         },
         {
@@ -5449,7 +5449,7 @@
           "year": "2021",
           "venue": "arXiv preprint arXiv:2108.07258, 2021",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:LkGwnXOMwfcC",
-          "cites": 15241,
+          "cites": 15258,
           "nr": "na"
         },
         {
