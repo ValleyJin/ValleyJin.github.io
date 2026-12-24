@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "field": "Computer Science · AI & databases",
   "topics": [
     {
@@ -55,7 +55,7 @@
           "qcat": "Applied Mathematics"
         }
       ],
-      "count": 15943
+      "count": 15966
     },
     {
       "topic": "gABM",
@@ -111,7 +111,7 @@
           "qcat": "Computational Mathematics"
         }
       ],
-      "count": 86806
+      "count": 87024
     },
     {
       "topic": "Graph database",
@@ -136,7 +136,7 @@
           "venue": "Proceedings of the VLDB Endowment",
           "url": "https://doi.org/10.14778/3749646.3749671",
           "cites": 8,
-          "fwci": 1.27,
+          "fwci": 1.26,
           "q": "Q1",
           "sjr": 1.77,
           "qcat": "Computer Science (miscellaneous)"
@@ -152,17 +152,17 @@
           "nr": "na"
         },
         {
-          "title": "Baza grafowa w dydaktyce",
-          "authors": "Jaruga, D.",
-          "year": 2026,
-          "venue": "Studia Politologiczne",
-          "url": "https://doi.org/10.33896/spolit.2026.80.1",
-          "cites": 0,
-          "fwci": 0.0,
+          "title": "Testing Graph Databases with Synthesized Queries",
+          "authors": "Yin, Z., Liu, S., & Basin, D. A.",
+          "year": 2025,
+          "venue": "Proceedings of the ACM on Management of Data",
+          "url": "https://doi.org/10.1145/3749186",
+          "cites": 4,
+          "fwci": 1.58,
           "nr": "na"
         }
       ],
-      "count": 176134
+      "count": 176347
     },
     {
       "topic": "Memory in Agentic AI",
@@ -200,14 +200,14 @@
           "venue": "ACM Transactions on Autonomous and Adaptive Systems",
           "url": "https://doi.org/10.1145/3774946",
           "cites": 21,
-          "fwci": 7.09,
+          "fwci": 7.0,
           "pct": 10,
           "q": "Q2",
           "sjr": 0.72,
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 110956
+      "count": 111136
     },
     {
       "topic": "LLM inference serving",
@@ -219,8 +219,8 @@
           "year": 2024,
           "venue": "IEEE Computer Architecture Letters",
           "url": "https://doi.org/10.1109/lca.2024.3406038",
-          "cites": 73,
-          "fwci": 12.41,
+          "cites": 74,
+          "fwci": 12.54,
           "pct": 1,
           "q": "Q2",
           "sjr": 0.54,
@@ -244,7 +244,7 @@
           "venue": "IEEE Transactions on Services Computing",
           "url": "https://doi.org/10.1109/tsc.2026.3670011",
           "cites": 18,
-          "fwci": 28.38,
+          "fwci": 28.1,
           "pct": 1,
           "q": "Q1",
           "sjr": 1.6,
@@ -264,7 +264,7 @@
           "qcat": "Computer Networks and Communications"
         }
       ],
-      "count": 12905
+      "count": 12934
     },
     {
       "topic": "Ethereum Layer-2",
@@ -277,7 +277,7 @@
           "venue": "Future Generation Computer Systems",
           "url": "https://doi.org/10.1016/j.future.2025.108316",
           "cites": 6,
-          "fwci": 2.03,
+          "fwci": 2.0,
           "q": "Q1",
           "sjr": 1.48,
           "qcat": "Computer Networks and Communications"
@@ -315,12 +315,25 @@
           "nr": "na"
         }
       ],
-      "count": 959
+      "count": 962
     },
     {
       "topic": "Zero-knowledge proofs (ZKP)",
       "query": "zero-knowledge proof",
       "papers": [
+        {
+          "title": "A survey of zero-knowledge proof based verifiable machine learning",
+          "authors": "Peng, Z., Zhao, C., Wang, T., Liao, G., Lin, Z., Liu, Y., et al.",
+          "year": 2026,
+          "venue": "Artificial Intelligence Review",
+          "url": "https://doi.org/10.1007/s10462-026-11557-y",
+          "cites": 113,
+          "fwci": 97.11,
+          "pct": 1,
+          "q": "Q1",
+          "sjr": 3.64,
+          "qcat": "Artificial Intelligence"
+        },
         {
           "title": "zkDL: Efficient Zero-Knowledge Proofs of Deep Learning Training",
           "authors": "Sun, H., Bai, T., Li, J., & Zhang, H.",
@@ -333,19 +346,6 @@
           "q": "Q1",
           "sjr": 2.19,
           "qcat": "Computer Networks and Communications"
-        },
-        {
-          "title": "A survey of zero-knowledge proof based verifiable machine learning",
-          "authors": "Peng, Z., Zhao, C., Wang, T., Liao, G., Lin, Z., Liu, Y., et al.",
-          "year": 2026,
-          "venue": "Artificial Intelligence Review",
-          "url": "https://doi.org/10.1007/s10462-026-11557-y",
-          "cites": 110,
-          "fwci": 94.75,
-          "pct": 1,
-          "q": "Q1",
-          "sjr": 3.64,
-          "qcat": "Artificial Intelligence"
         },
         {
           "title": "Zero-Knowledge Proofs of Quantumness",
@@ -371,7 +371,7 @@
           "qcat": "Information Systems"
         }
       ],
-      "count": 81948
+      "count": 82102
     },
     {
       "topic": "Graph neural networks (GNN)",
@@ -383,8 +383,8 @@
           "year": 2026,
           "venue": "IEEE Transactions on Knowledge and Data Engineering",
           "url": "https://doi.org/10.1109/tkde.2026.3680353",
-          "cites": 363,
-          "fwci": 89.88,
+          "cites": 364,
+          "fwci": 90.21,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.02,
@@ -430,7 +430,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 291566
+      "count": 291921
     },
     {
       "topic": "Ontology",
@@ -443,7 +443,7 @@
           "venue": "Ontology of Designing",
           "url": "https://doi.org/10.18287/2223-9537-2025-15-4-509-522",
           "cites": 5,
-          "fwci": 0.8,
+          "fwci": 0.79,
           "nr": "na"
         },
         {
@@ -479,7 +479,7 @@
           "nr": "na"
         }
       ],
-      "count": 38226
+      "count": 38299
     },
     {
       "topic": "AI governance",
@@ -504,8 +504,8 @@
           "year": 2024,
           "venue": "Scientific Reports",
           "url": "https://doi.org/10.1038/s41598-024-71761-0",
-          "cites": 159,
-          "fwci": 11.75,
+          "cites": 160,
+          "fwci": 11.76,
           "pct": 1,
           "q": "Q1",
           "sjr": 0.89,
@@ -538,7 +538,7 @@
           "qcat": "Communication"
         }
       ],
-      "count": 158674
+      "count": 159056
     },
     {
       "topic": "NeurIPS",
@@ -766,7 +766,45 @@
     {
       "topic": "IJCAI",
       "query": "s2:IJCAI",
-      "papers": []
+      "papers": [
+        {
+          "title": "Bayesian Optimization with Switching Cost: Regret Analysis and Lookahead Variants",
+          "authors": "Liu, P., Wang, H., & Wei, Q.",
+          "year": 2023,
+          "venue": "International Joint Conference on Artificial Intelligence",
+          "url": "https://doi.org/10.24963/ijcai.2023/446",
+          "cites": 9,
+          "crank": "A*"
+        },
+        {
+          "title": "Incorporating Visual Experts to Resolve the Information Loss in Multimodal Large Language Models",
+          "authors": "He, X., Wei, L., Xie, L., & Tian, Q.",
+          "year": 2024,
+          "venue": "International Joint Conference on Artificial Intelligence",
+          "url": "https://doi.org/10.48550/arXiv.2401.03105",
+          "cites": 15,
+          "crank": "A*"
+        },
+        {
+          "title": "Polynomial-Time Relational Probabilistic Inference in Open Universes",
+          "authors": "Ge, L., Juba, B. A., & Nilsson, K.",
+          "year": 2025,
+          "venue": "International Joint Conference on Artificial Intelligence",
+          "url": "https://doi.org/10.48550/arXiv.2505.04115",
+          "cites": 2,
+          "crank": "A*"
+        },
+        {
+          "title": "Artificial Intelligence in Spectroscopy: Advancing Chemistry from Prediction to Generation and Beyond",
+          "authors": "Guo, K., Shen, Y., Gonzalez-Montiel, G., Huang, Y., Zhou, Y., Surve, M., et al.",
+          "year": 2024,
+          "venue": "International Joint Conference on Artificial Intelligence",
+          "url": "https://doi.org/10.48550/arXiv.2502.09897",
+          "cites": 27,
+          "crank": "A*"
+        }
+      ],
+      "count": 2996
     },
     {
       "topic": "ACL",
@@ -907,7 +945,7 @@
           "year": 2024,
           "venue": "European Conference on Computer Vision",
           "url": "https://doi.org/10.48550/arXiv.2406.01597",
-          "cites": 132,
+          "cites": 133,
           "q": "Q4",
           "sjr": 0.1,
           "qcat": "Literature and Literary Theory"
