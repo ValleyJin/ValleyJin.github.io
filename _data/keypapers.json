@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "source": "arXiv + OpenAlex + Semantic Scholar",
   "topics": {
     "Deep persona": {
@@ -72,7 +72,7 @@
           "venue": "arXiv",
           "topic": "Deep persona",
           "arxiv": "2512.06688",
-          "cites": 154,
+          "cites": 155,
           "key": true,
           "nr": "na"
         },
@@ -84,9 +84,9 @@
           "venue": "International Conference on Learning Representations",
           "topic": "Deep persona",
           "arxiv": "2506.19823",
-          "cites": 241,
+          "cites": 242,
           "key": true,
-          "fwci": 83.14,
+          "fwci": 83.19,
           "pct": 1,
           "crank": "A*"
         },
@@ -152,6 +152,20 @@
           "doi": null,
           "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
           "first_seen": "2026-12-23",
+          "nr": "na"
+        },
+        {
+          "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+          "authors": "K Akman, V Schwarz",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37840",
+          "cites": 0,
+          "pubdate": "2026-12-22",
+          "arxiv": "2612.37840",
+          "doi": null,
+          "cited_key": "Persona Features Control Emergent Misalignment",
+          "first_seen": "2026-12-24",
           "nr": "na"
         },
         {
@@ -258,7 +272,7 @@
           "year": 2026,
           "venue": "arXiv",
           "url": "https://arxiv.org/abs/2612.16892",
-          "cites": 1,
+          "cites": 2,
           "pubdate": "2026-12-10",
           "arxiv": "2612.16892",
           "doi": null,
@@ -407,7 +421,7 @@
           "nr": "na"
         },
         {
-          "title": "SumLayer-RAG with staged role-play agents for medical complaint handling in public health enforcement",
+          "title": "SumLayer-RAG with staged role-play agents for medical complaint handling in public health enforcement.",
           "authors": "Y Li, X Liang, J Yang, et al.",
           "year": 2026,
           "venue": "International Journal of Medical Informatics",
@@ -513,7 +527,7 @@
           "year": 2026,
           "venue": "arXiv",
           "url": "https://arxiv.org/abs/2611.31543",
-          "cites": 0,
+          "cites": 1,
           "pubdate": "2026-11-23",
           "arxiv": "2611.31543",
           "doi": null,
@@ -536,20 +550,6 @@
           "nr": "na"
         },
         {
-          "title": "Grounding Collaborative Agents in Group Cognition",
-          "authors": "Z Tan, M Wan, J Yang, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2611.29036",
-          "cites": 0,
-          "pubdate": "2026-11-21",
-          "arxiv": "2611.29036",
-          "doi": null,
-          "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
-          "first_seen": "2026-12-12",
-          "nr": "na"
-        },
-        {
           "title": "HyperHarness: Learning to Generate Personalized Agent Harnesses from User Histories",
           "authors": "Z Tan, J Zhao, J Yang, et al.",
           "year": 2026,
@@ -558,6 +558,20 @@
           "cites": 0,
           "pubdate": "2026-11-21",
           "arxiv": "2611.29062",
+          "doi": null,
+          "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
+          "first_seen": "2026-12-12",
+          "nr": "na"
+        },
+        {
+          "title": "Grounding Collaborative Agents in Group Cognition",
+          "authors": "Z Tan, M Wan, J Yang, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.29036",
+          "cites": 0,
+          "pubdate": "2026-11-21",
+          "arxiv": "2611.29036",
           "doi": null,
           "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
           "first_seen": "2026-12-12",
@@ -689,23 +703,9 @@
           "first_seen": "2026-12-23",
           "fwci": 0.0,
           "crank": "A"
-        },
-        {
-          "title": "The Geometry of Simulated Perspectives: Dissociating Representation and Behaviour in a Multimodal Language Model",
-          "authors": "M Immertreu, F Abdullahu, T Kinfe, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2611.08262",
-          "cites": 1,
-          "pubdate": "2026-11-05",
-          "arxiv": "2611.08262",
-          "doi": null,
-          "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
-          "first_seen": "2026-12-23",
-          "nr": "na"
         }
       ],
-      "n_citing": 469,
+      "n_citing": 472,
       "query": "persona generation"
     },
     "gABM": {
@@ -1074,7 +1074,7 @@
           "doi": "10.3389/frai.2026.1892610",
           "cited_key": "Generative agent-based modeling with actions grounded in phy",
           "first_seen": "2026-12-19",
-          "fwci": 3.51,
+          "fwci": 3.47,
           "q": "Q1",
           "sjr": 1.01,
           "qcat": "Artificial Intelligence"
@@ -1345,7 +1345,7 @@
           "year": 2026,
           "venue": "arXiv",
           "url": "https://arxiv.org/abs/2611.31543",
-          "cites": 0,
+          "cites": 1,
           "pubdate": "2026-11-23",
           "arxiv": "2611.31543",
           "doi": null,
@@ -1359,7 +1359,7 @@
           "year": 2026,
           "venue": "arXiv",
           "url": "https://arxiv.org/abs/2611.29581",
-          "cites": 1,
+          "cites": 2,
           "pubdate": "2026-11-22",
           "arxiv": "2611.29581",
           "doi": null,
@@ -1565,7 +1565,7 @@
           "nr": "na"
         }
       ],
-      "n_citing": 569,
+      "n_citing": 529,
       "query": "agent-based modeling"
     }
   }
