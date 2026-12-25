@@ -30795,7 +30795,68 @@
         "crank": "A*"
       }
     ],
-    "ACL": [],
+    "ACL": [
+      {
+        "title": "Multimodal Language Analysis in the Wild: CMU-MOSEI Dataset and Interpretable Dynamic Fusion Graph",
+        "authors": "Bagherzadeh, A. A., Liang, P., Poria, S., Cambria, E., & Morency, L.",
+        "year": 2018,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "url": "https://doi.org/10.18653/v1/P18-1208",
+        "cites": 2051,
+        "topic": "ACL",
+        "crank": "A*"
+      },
+      {
+        "title": "LLM in a flash: Efficient Large Language Model Inference with Limited Memory",
+        "authors": "Alizadeh-Vahid, K., Mirzadeh, I., Belenko, D., Khatamifard, S., Cho, M., Mundo, C. C. D., et al.",
+        "year": 2023,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "url": "https://doi.org/10.48550/arXiv.2312.11514",
+        "cites": 397,
+        "topic": "ACL",
+        "crank": "A*"
+      },
+      {
+        "title": "SciMON: Scientific Inspiration Machines Optimized for Novelty",
+        "authors": "Wang, Q., Downey, D., Ji, H., & Hope, T.",
+        "year": 2023,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "url": "https://doi.org/10.18653/v1/2024.acl-long.18",
+        "cites": 292,
+        "topic": "ACL",
+        "crank": "A*"
+      },
+      {
+        "title": "Embeddings for Word Sense Disambiguation: An Evaluation Study",
+        "authors": "Iacobacci, I., Pilehvar, M. T., & Navigli, R.",
+        "year": 2016,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "url": "https://doi.org/10.18653/v1/P16-1085",
+        "cites": 278,
+        "topic": "ACL",
+        "crank": "A*"
+      },
+      {
+        "title": "GLUECoS: An Evaluation Benchmark for Code-Switched NLP",
+        "authors": "Khanuja, S., Dandapat, S., Srinivasan, A., Sitaram, S., & Choudhury, M.",
+        "year": 2020,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "url": "https://doi.org/10.48550/arXiv.2004.12376",
+        "cites": 249,
+        "topic": "ACL",
+        "crank": "A*"
+      },
+      {
+        "title": "Retrieval of the Best Counterargument without Prior Topic Knowledge",
+        "authors": "Wachsmuth, H., Syed, S., & Stein, B.",
+        "year": 2018,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "url": "https://doi.org/10.18653/v1/P18-1023",
+        "cites": 238,
+        "topic": "ACL",
+        "crank": "A*"
+      }
+    ],
     "EMNLP": [
       {
         "title": "EMNLP versus ACL: Analyzing NLP research over time",
@@ -30808,7 +30869,68 @@
         "crank": "A*"
       }
     ],
-    "ICCV": [],
+    "ICCV": [
+      {
+        "title": "The Many Faces of Robustness: A Critical Analysis of Out-of-Distribution Generalization",
+        "authors": "Hendrycks, D., Basart, S., Mu, N., Kadavath, S., Wang, F., Dorundo, E., et al.",
+        "year": 2020,
+        "venue": "IEEE International Conference on Computer Vision",
+        "url": "https://doi.org/10.1109/ICCV48922.2021.00823",
+        "cites": 2794,
+        "topic": "ICCV",
+        "crank": "A*"
+      },
+      {
+        "title": "Learning Background-Aware Correlation Filters for Visual Tracking",
+        "authors": "Galoogahi, H. K., Fagg, A., & Lucey, S.",
+        "year": 2017,
+        "venue": "IEEE International Conference on Computer Vision",
+        "url": "https://doi.org/10.1109/ICCV.2017.129",
+        "cites": 1168,
+        "topic": "ICCV",
+        "crank": "A*"
+      },
+      {
+        "title": "AI Choreographer: Music Conditioned 3D Dance Generation with AIST++",
+        "authors": "Li, R., Yang, S., Ross, D., & Kanazawa, A.",
+        "year": 2021,
+        "venue": "IEEE International Conference on Computer Vision",
+        "url": "https://doi.org/10.1109/ICCV48922.2021.01315",
+        "cites": 878,
+        "topic": "ICCV",
+        "crank": "A*"
+      },
+      {
+        "title": "Object Detection via a Multi-region and Semantic Segmentation-Aware CNN Model",
+        "authors": "Gidaris, S., & Komodakis, N.",
+        "year": 2015,
+        "venue": "IEEE International Conference on Computer Vision",
+        "url": "https://doi.org/10.1109/ICCV.2015.135",
+        "cites": 782,
+        "topic": "ICCV",
+        "crank": "A*"
+      },
+      {
+        "title": "Flow-Guided Feature Aggregation for Video Object Detection",
+        "authors": "Zhu, X., Wang, Y., Dai, J., Yuan, L., & Wei, Y.",
+        "year": 2017,
+        "venue": "IEEE International Conference on Computer Vision",
+        "url": "https://doi.org/10.1109/ICCV.2017.52",
+        "cites": 761,
+        "topic": "ICCV",
+        "crank": "A*"
+      },
+      {
+        "title": "Generating High-Quality Crowd Density Maps Using Contextual Pyramid CNNs",
+        "authors": "Sindagi, V. A., & Patel, V. M.",
+        "year": 2017,
+        "venue": "IEEE International Conference on Computer Vision",
+        "url": "https://doi.org/10.1109/ICCV.2017.206",
+        "cites": 692,
+        "topic": "ICCV",
+        "crank": "A*"
+      }
+    ],
     "ECCV": [
       {
         "title": "Computer Vision – ECCV 2026: 19th European Conference, Malmö, Sweden, September 8–12, 2026, Proceedings, Part XXXVIII",

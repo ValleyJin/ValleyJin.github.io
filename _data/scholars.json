@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "source": "Google Scholar",
   "scholars": [
     {
@@ -1617,7 +1617,7 @@
           "year": "2019",
           "venue": "Nature 566 (7744), 339-343, 2019",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:qwy9JoKyICEC",
-          "cites": 203,
+          "cites": 204,
           "q": "Q1",
           "sjr": 19.71,
           "qcat": "Multidisciplinary"
@@ -2092,6 +2092,17 @@
           "qcat": "Analytical Chemistry"
         },
         {
+          "title": "Model predictive control method for autonomous vehicles using time-varying and non-uniformly spaced horizon",
+          "authors": "M Kim, D Lee, J Ahn, M Kim, J Park",
+          "year": "2021",
+          "venue": "IEEE Access 9, 86475-86487, 2021",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:Vno172sVVMwC",
+          "cites": 38,
+          "q": "Q1",
+          "sjr": 0.88,
+          "qcat": "Computer Science (miscellaneous)"
+        },
+        {
           "title": "Effects of surface area of titanium dioxide precursors on the hydrothermal synthesis of barium titanate by dissolution–precipitation",
           "authors": "KH Ahn, YH Lee, M Kim, H Lee, YS Youn, J Kim, YW Lee",
           "year": "2013",
@@ -2101,17 +2112,6 @@
           "q": "Q1",
           "sjr": 0.76,
           "qcat": "Chemical Engineering (miscellaneous)"
-        },
-        {
-          "title": "Model predictive control method for autonomous vehicles using time-varying and non-uniformly spaced horizon",
-          "authors": "M Kim, D Lee, J Ahn, M Kim, J Park",
-          "year": "2021",
-          "venue": "IEEE Access 9, 86475-86487, 2021",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:Vno172sVVMwC",
-          "cites": 37,
-          "q": "Q1",
-          "sjr": 0.88,
-          "qcat": "Computer Science (miscellaneous)"
         },
         {
           "title": "Joins on encoded and partitioned data",
@@ -2196,6 +2196,15 @@
           "qcat": "Pharmaceutical Science"
         },
         {
+          "title": "Mobilerag: A fast, memory-efficient, and energy-efficient method for on-device rag",
+          "authors": "T Park, G Lee, MS Kim",
+          "year": "2025",
+          "venue": "arXiv preprint arXiv:2507.01079, 2025",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:nPTYJWkExTIC",
+          "cites": 33,
+          "nr": "na"
+        },
+        {
           "title": "Optimal location of brake pad for reduction of temperature deviation on brake disc during high-energy braking",
           "authors": "H Hong, G Kim, H Lee, J Kim, D Lee, M Kim, M Suh, J Lee",
           "year": "2021",
@@ -2229,13 +2238,15 @@
           "qcat": "Artificial Intelligence"
         },
         {
-          "title": "Mobilerag: A fast, memory-efficient, and energy-efficient method for on-device rag",
-          "authors": "T Park, G Lee, MS Kim",
-          "year": "2025",
-          "venue": "arXiv preprint arXiv:2507.01079, 2025",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:nPTYJWkExTIC",
+          "title": "Facing to latency of hyperledger fabric for blockchain-enabled IoT: Modeling and analysis",
+          "authors": "S Lee, M Kim, J Lee, RH Hsu, MS Kim, TQS Quek",
+          "year": "2023",
+          "venue": "IEEE Network 37 (6), 232-239, 2023",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:37UQlXuwjP4C",
           "cites": 31,
-          "nr": "na"
+          "q": "Q1",
+          "sjr": 2.58,
+          "qcat": "Computer Networks and Communications"
         },
         {
           "title": "Two-level n-gram index structure and methods of index building, query processing and index derivation",
@@ -2254,17 +2265,6 @@
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:tz746QTLzJkC",
           "cites": 30,
           "crank": "A*"
-        },
-        {
-          "title": "Facing to latency of hyperledger fabric for blockchain-enabled IoT: Modeling and analysis",
-          "authors": "S Lee, M Kim, J Lee, RH Hsu, MS Kim, TQS Quek",
-          "year": "2023",
-          "venue": "IEEE Network 37 (6), 232-239, 2023",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=100&citation_for_view=1wZVw8QAAAAJ:37UQlXuwjP4C",
-          "cites": 30,
-          "q": "Q1",
-          "sjr": 2.58,
-          "qcat": "Computer Networks and Communications"
         },
         {
           "title": "MRPrimerV: a database of PCR primers for RNA virus detection",
@@ -4873,7 +4873,7 @@
           "year": "2025",
           "venue": "arXiv preprint arXiv:2507.01079, 2025",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1wZVw8QAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=1wZVw8QAAAAJ:nPTYJWkExTIC",
-          "cites": 31,
+          "cites": 33,
           "nr": "na"
         },
         {
@@ -4967,7 +4967,7 @@
           "year": "2021",
           "venue": "arXiv preprint arXiv:2108.07258, 2021",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:LkGwnXOMwfcC",
-          "cites": 15338,
+          "cites": 15370,
           "nr": "na"
         },
         {
@@ -4976,7 +4976,7 @@
           "year": "2023",
           "venue": "Proceedings of the 36th Annual ACM Symposium on User Interface Software and …, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:Wp0gIr-vW9MC",
-          "cites": 10851,
+          "cites": 10893,
           "crank": "A*"
         },
         {
@@ -4985,7 +4985,7 @@
           "year": "2024",
           "venue": "arXiv preprint arXiv:2411.10109, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:YFjsv_pBGBYC",
-          "cites": 1041,
+          "cites": 1046,
           "nr": "na"
         },
         {
@@ -4994,7 +4994,7 @@
           "year": "2022",
           "venue": "Proceedings of the 35th Annual ACM Symposium on User Interface Software and …, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:YOwf2qJgpHMC",
-          "cites": 731,
+          "cites": 733,
           "crank": "A*"
         },
         {
@@ -5003,7 +5003,7 @@
           "year": "2022",
           "venue": "Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems …, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:Se3iqnhoufwC",
-          "cites": 415,
+          "cites": 417,
           "crank": "A*"
         },
         {
@@ -5023,7 +5023,7 @@
           "year": "2021",
           "venue": "Foundations and Trends® in Human–Computer Interaction 14 (4), 272-344, 2021",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:ufrVoPGSRksC",
-          "cites": 372,
+          "cites": 374,
           "q": "Q1",
           "sjr": 1.6,
           "qcat": "Computer Science Applications"
@@ -5034,7 +5034,7 @@
           "year": "2023",
           "venue": "Thirty-seventh Conference on Neural Information Processing Systems Datasets …, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:mB3voiENLucC",
-          "cites": 367,
+          "cites": 368,
           "crank": "A*"
         },
         {
@@ -5043,7 +5043,7 @@
           "year": "2023",
           "venue": "Transactions on Machine Learning Research (TMLR), 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:M3ejUd6NZC8C",
-          "cites": 263,
+          "cites": 264,
           "q": "Q2",
           "sjr": 0.74,
           "qcat": "Artificial Intelligence"
@@ -5065,7 +5065,7 @@
           "year": "2025",
           "venue": "Proceedings of the 38th Annual ACM Symposium on User Interface Software and …, 2025",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=100&citation_for_view=Y4Oc0cMAAAAJ:HoB7MX3m0LUC",
-          "cites": 116,
+          "cites": 117,
           "crank": "A*"
         },
         {
@@ -5266,7 +5266,7 @@
           "year": "2025",
           "venue": "Proceedings of the 38th Annual ACM Symposium on User Interface Software and …, 2025",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:HoB7MX3m0LUC",
-          "cites": 116,
+          "cites": 117,
           "crank": "A*"
         },
         {
@@ -5302,7 +5302,7 @@
           "year": "2024",
           "venue": "arXiv preprint arXiv:2411.10109, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:YFjsv_pBGBYC",
-          "cites": 1041,
+          "cites": 1046,
           "nr": "na"
         },
         {
@@ -5320,7 +5320,7 @@
           "year": "2023",
           "venue": "Thirty-seventh Conference on Neural Information Processing Systems Datasets …, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:mB3voiENLucC",
-          "cites": 367,
+          "cites": 368,
           "crank": "A*"
         },
         {
@@ -5338,7 +5338,7 @@
           "year": "2023",
           "venue": "Proceedings of the 36th Annual ACM Symposium on User Interface Software and …, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:Wp0gIr-vW9MC",
-          "cites": 10851,
+          "cites": 10893,
           "crank": "A*"
         },
         {
@@ -5378,7 +5378,7 @@
           "year": "2023",
           "venue": "Transactions on Machine Learning Research (TMLR), 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:M3ejUd6NZC8C",
-          "cites": 263,
+          "cites": 264,
           "q": "Q2",
           "sjr": 0.74,
           "qcat": "Artificial Intelligence"
@@ -5400,7 +5400,7 @@
           "year": "2022",
           "venue": "Proceedings of the 35th Annual ACM Symposium on User Interface Software and …, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:YOwf2qJgpHMC",
-          "cites": 731,
+          "cites": 733,
           "crank": "A*"
         },
         {
@@ -5409,7 +5409,7 @@
           "year": "2022",
           "venue": "Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems …, 2022",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:Se3iqnhoufwC",
-          "cites": 415,
+          "cites": 417,
           "crank": "A*"
         },
         {
@@ -5438,7 +5438,7 @@
           "year": "2021",
           "venue": "Foundations and Trends® in Human–Computer Interaction 14 (4), 272-344, 2021",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:ufrVoPGSRksC",
-          "cites": 372,
+          "cites": 374,
           "q": "Q1",
           "sjr": 1.6,
           "qcat": "Computer Science Applications"
@@ -5449,7 +5449,7 @@
           "year": "2021",
           "venue": "arXiv preprint arXiv:2108.07258, 2021",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Y4Oc0cMAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=Y4Oc0cMAAAAJ:LkGwnXOMwfcC",
-          "cites": 15338,
+          "cites": 15370,
           "nr": "na"
         },
         {
