@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "source": "Google Scholar",
   "scholars": [
     {
@@ -45,7 +45,7 @@
           "year": "2006",
           "venue": "Physica A: Statistical Mechanics and its Applications 361 (1), 263-271, 2006",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:u5HHmVD_uO8C",
-          "cites": 145,
+          "cites": 146,
           "q": "Q2",
           "sjr": 0.65,
           "qcat": "Condensed Matter Physics"
@@ -100,7 +100,7 @@
           "year": "2019",
           "venue": "Renewable and Sustainable Energy Reviews 115, 109370, 2019",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:37UQlXuwjP4C",
-          "cites": 98,
+          "cites": 99,
           "q": "Q1",
           "sjr": 4.0,
           "qcat": "Renewable Energy, Sustainability and the Environment"
@@ -164,7 +164,7 @@
           "year": "2024",
           "venue": "Futures 155, 103291, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:Ul_CLA4dPeMC",
-          "cites": 51,
+          "cites": 52,
           "q": "Q1",
           "sjr": 1.43,
           "qcat": "Business and International Management"
@@ -393,6 +393,17 @@
           "nr": "na"
         },
         {
+          "title": "The Dynamics of the Global Arms Trade Network: States’ Stability and Instability",
+          "authors": "Y Jang, JS Yang",
+          "year": "2023",
+          "venue": "Defence and Peace Economics 34 (7), 914–930, 2023",
+          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:tgTmbKTkO1IC",
+          "cites": 15,
+          "q": "Q1",
+          "sjr": 0.6,
+          "qcat": "Social Sciences (miscellaneous)"
+        },
+        {
           "title": "Why do some firms stop exporting?",
           "authors": "J Jeong, JS Yang",
           "year": "2023",
@@ -413,17 +424,6 @@
           "q": "Q2",
           "sjr": 0.65,
           "qcat": "Condensed Matter Physics"
-        },
-        {
-          "title": "The Dynamics of the Global Arms Trade Network: States’ Stability and Instability",
-          "authors": "Y Jang, JS Yang",
-          "year": "2023",
-          "venue": "Defence and Peace Economics 34 (7), 914–930, 2023",
-          "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=100&citation_for_view=gM0qYNUAAAAJ:tgTmbKTkO1IC",
-          "cites": 14,
-          "q": "Q1",
-          "sjr": 0.6,
-          "qcat": "Social Sciences (miscellaneous)"
         },
         {
           "title": "Strategic R&D budget allocation to achieve national energy policy targets: the case of Korea",
@@ -1405,7 +1405,7 @@
           "year": "2024",
           "venue": "Futures 155, 103291, 2024",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=gM0qYNUAAAAJ:Ul_CLA4dPeMC",
-          "cites": 51,
+          "cites": 52,
           "q": "Q1",
           "sjr": 1.43,
           "qcat": "Business and International Management"
@@ -1449,7 +1449,7 @@
           "year": "2023",
           "venue": "Defence and Peace Economics 34 (7), 914–930, 2023",
           "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gM0qYNUAAAAJ&pagesize=40&sortby=pubdate&citation_for_view=gM0qYNUAAAAJ:tgTmbKTkO1IC",
-          "cites": 14,
+          "cites": 15,
           "q": "Q1",
           "sjr": 0.6,
           "qcat": "Social Sciences (miscellaneous)"
