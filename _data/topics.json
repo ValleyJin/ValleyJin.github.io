@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "field": "Computer Science · AI & databases",
   "topics": [
     {
@@ -13,7 +13,7 @@
           "venue": "Applied Sciences",
           "url": "https://doi.org/10.3390/app14031014",
           "cites": 12,
-          "fwci": 1.99,
+          "fwci": 1.97,
           "q": "Q2",
           "sjr": 0.56,
           "qcat": "Computer Science Applications"
@@ -55,7 +55,7 @@
           "qcat": "Applied Mathematics"
         }
       ],
-      "count": 15990
+      "count": 16019
     },
     {
       "topic": "gABM",
@@ -68,7 +68,7 @@
           "venue": "System Dynamics Review",
           "url": "https://doi.org/10.1002/sdr.1761",
           "cites": 166,
-          "fwci": 12.21,
+          "fwci": 12.08,
           "pct": 1,
           "q": "Q1",
           "sjr": 1.1,
@@ -91,7 +91,7 @@
           "venue": "Engineering Applications of Artificial Intelligence",
           "url": "https://doi.org/10.1016/j.engappai.2025.111343",
           "cites": 30,
-          "fwci": 6.04,
+          "fwci": 5.99,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.78,
@@ -104,14 +104,14 @@
           "venue": "EPJ Data Science",
           "url": "https://doi.org/10.1140/epjds/s13688-025-00593-3",
           "cites": 8,
-          "fwci": 4.61,
+          "fwci": 4.56,
           "pct": 10,
           "q": "Q2",
           "sjr": 0.65,
           "qcat": "Computational Mathematics"
         }
       ],
-      "count": 87262
+      "count": 87515
     },
     {
       "topic": "Graph database",
@@ -152,17 +152,17 @@
           "nr": "na"
         },
         {
-          "title": "Testing Graph Databases with Synthesized Queries",
-          "authors": "Yin, Z., Liu, S., & Basin, D. A.",
-          "year": 2025,
-          "venue": "Proceedings of the ACM on Management of Data",
-          "url": "https://doi.org/10.1145/3749186",
-          "cites": 4,
-          "fwci": 1.58,
+          "title": "Baza grafowa w dydaktyce",
+          "authors": "Jaruga, D.",
+          "year": 2026,
+          "venue": "Studia Politologiczne",
+          "url": "https://doi.org/10.33896/spolit.2026.80.1",
+          "cites": 0,
+          "fwci": 0.0,
           "nr": "na"
         }
       ],
-      "count": 176476
+      "count": 176627
     },
     {
       "topic": "Memory in Agentic AI",
@@ -175,7 +175,7 @@
           "venue": "Proceedings of the VLDB Endowment",
           "url": "https://doi.org/10.14778/3827998.3828145",
           "cites": 5,
-          "fwci": 7.83,
+          "fwci": 7.74,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.77,
@@ -207,7 +207,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 111328
+      "count": 111502
     },
     {
       "topic": "LLM inference serving",
@@ -233,7 +233,7 @@
           "venue": "Proceedings of the ACM on Management of Data",
           "url": "https://doi.org/10.1145/3725394",
           "cites": 40,
-          "fwci": 11.52,
+          "fwci": 11.49,
           "pct": 1,
           "nr": "na"
         },
@@ -257,14 +257,14 @@
           "venue": "IEEE Transactions on Services Computing",
           "url": "https://doi.org/10.1109/tsc.2026.3732701",
           "cites": 4,
-          "fwci": 6.27,
+          "fwci": 6.19,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.6,
           "qcat": "Computer Networks and Communications"
         }
       ],
-      "count": 12990
+      "count": 13028
     },
     {
       "topic": "Ethereum Layer-2",
@@ -318,7 +318,7 @@
           "qcat": "Computer Networks and Communications"
         }
       ],
-      "count": 963
+      "count": 964
     },
     {
       "topic": "Zero-knowledge proofs (ZKP)",
@@ -343,8 +343,8 @@
           "year": 2024,
           "venue": "IEEE Transactions on Information Forensics and Security",
           "url": "https://doi.org/10.1109/tifs.2024.3520863",
-          "cites": 81,
-          "fwci": 7.91,
+          "cites": 82,
+          "fwci": 7.98,
           "pct": 10,
           "q": "Q1",
           "sjr": 2.19,
@@ -374,7 +374,7 @@
           "qcat": "Information Systems"
         }
       ],
-      "count": 82243
+      "count": 82285
     },
     {
       "topic": "Graph neural networks (GNN)",
@@ -400,7 +400,7 @@
           "venue": "Artificial Intelligence Review",
           "url": "https://doi.org/10.1007/s10462-024-10808-0",
           "cites": 145,
-          "fwci": 10.63,
+          "fwci": 10.53,
           "pct": 1,
           "q": "Q1",
           "sjr": 3.64,
@@ -413,7 +413,7 @@
           "venue": "IEEE Access",
           "url": "https://doi.org/10.1109/access.2024.3456913",
           "cites": 61,
-          "fwci": 4.54,
+          "fwci": 4.49,
           "pct": 10,
           "q": "Q1",
           "sjr": 0.88,
@@ -425,15 +425,15 @@
           "year": 2024,
           "venue": "ACM Computing Surveys",
           "url": "https://doi.org/10.1145/3661821",
-          "cites": 419,
-          "fwci": 67.37,
+          "cites": 421,
+          "fwci": 67.53,
           "pct": 1,
           "q": "Q1",
           "sjr": 5.99,
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 292164
+      "count": 292015
     },
     {
       "topic": "Ontology",
@@ -482,7 +482,7 @@
           "nr": "na"
         }
       ],
-      "count": 38365
+      "count": 38442
     },
     {
       "topic": "AI governance",
@@ -541,7 +541,7 @@
           "qcat": "Communication"
         }
       ],
-      "count": 159460
+      "count": 159950
     },
     {
       "topic": "NeurIPS",
@@ -721,7 +721,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 11465
+      "count": 11467
     },
     {
       "topic": "AAAI",
@@ -803,7 +803,7 @@
           "year": 2024,
           "venue": "International Joint Conference on Artificial Intelligence",
           "url": "https://doi.org/10.48550/arXiv.2502.09897",
-          "cites": 27,
+          "cites": 28,
           "crank": "A*"
         }
       ],
@@ -812,45 +812,7 @@
     {
       "topic": "ACL",
       "query": "s2:ACL",
-      "papers": [
-        {
-          "title": "From Information to Insight: Leveraging LLMs for Open Aspect-Based Educational Summarization",
-          "authors": "Zhong, Y., & Litman, D.",
-          "year": 2025,
-          "venue": "Annual Meeting of the Association for Computational Linguistics",
-          "url": "https://doi.org/10.18653/v1/2025.acl-long.95",
-          "cites": 3,
-          "crank": "A*"
-        },
-        {
-          "title": "QualiSpeech: A Speech Quality Assessment Dataset with Natural Language Reasoning and Descriptions",
-          "authors": "Wang, S., Yu, W., Chen, X., Tian, X., Zhang, J., Lu, L., et al.",
-          "year": 2025,
-          "venue": "Annual Meeting of the Association for Computational Linguistics",
-          "url": "https://doi.org/10.48550/arXiv.2503.20290",
-          "cites": 43,
-          "crank": "A*"
-        },
-        {
-          "title": "AlignMMBench: Evaluating Chinese Multimodal Alignment in Large Vision-Language Models",
-          "authors": "Wu, Y., Yu, W., Cheng, Y., Wang, Y., Zhang, X., Xu, J., et al.",
-          "year": 2024,
-          "venue": "Annual Meeting of the Association for Computational Linguistics",
-          "url": "https://doi.org/10.48550/arXiv.2406.09295",
-          "cites": 10,
-          "crank": "A*"
-        },
-        {
-          "title": "MedScore: Generalizable Factuality Evaluation of Open-ended Long-form Medical Answers by Domain-adapted Claim Decomposition and Verification",
-          "authors": "Huang, H., DeLucia, A., Tiyyala, V. M., & Dredze, M.",
-          "year": 2025,
-          "venue": "Annual Meeting of the Association for Computational Linguistics",
-          "url": "https://doi.org/10.18653/v1/2026.findings-acl.693",
-          "cites": 8,
-          "crank": "A*"
-        }
-      ],
-      "count": 11932
+      "papers": []
     },
     {
       "topic": "EMNLP",
