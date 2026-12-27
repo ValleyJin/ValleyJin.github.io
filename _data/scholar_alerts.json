@@ -1,7 +1,137 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "source": "Google Scholar alerts (email)",
   "items": [
+    {
+      "title": "Toward Valid Evaluation of Distributional Pluralism in Language Models",
+      "url": "https://xingchen-sha.com/files/pluralism_evaluation.pdf",
+      "authors": "X Sha, NT Thach, H Chan - Unpublished manuscript, 2026",
+      "snippet": "Abstract Language models are increasingly used to simulate survey respondents and are expected to exhibit distributional pluralism, ie, to faithfully reflect human answer distributions. Many benchmarks assess this property using token probabilities, which requires choosing the answer string, prompt format, and aggregation rule. We call these choices the scoring method and ask when it yields a valid measurement. Across 15 pairs of fine-tuned and base models and 2,038 items …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-28",
+      "nr": "na"
+    },
+    {
+      "title": "Guidelines for Using LLM-Based Personas in Automated Evaluation: Lessons from 27 Human-Centered Datasets",
+      "url": "https://arxiv.org/pdf/2612.39256",
+      "authors": "M Zhong, J Fogarty, JO Wobbrock - arXiv preprint arXiv:2612.39256, 2026",
+      "snippet": "LLM personas are increasingly used in human-centered evaluation tasks, including user experience and accessibility evaluation, yet their effectiveness across tasks remains under-explored. There is especially strong concern when LLMs are used to represent people with different needs and lived experiences. We surveyed and analyzed 27 open datasets to investigate:(1) when to use persona-based prompting,(2) how to utilize a person's history, and (3) how to estimate a group's …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-28",
+      "nr": "na"
+    },
+    {
+      "title": "Beyond Surface Alignment:: Exposing Cultural Homogenization in LLM‐Based Trust Simulation",
+      "url": "https://dl.acm.org/doi/abs/10.1002/pra2.70039",
+      "authors": "C Lin, Y Zhou, Z Jiang - Proceedings of the Association for Information Science …, 2026",
+      "snippet": "Surveys are a primary source of data across the social sciences, yet traditional fieldwork is costly and slow. Large language models (LLMs) have thus attracted growing interest as synthetic survey respondents. Supervised fine‐tuning (SFT) is widely adopted to align LLMs with real survey responses, and prior studies report substantial gains. But do these gains reflect genuine cross‐cultural alignment? We evaluate LLM‐simulated trust patterns across 65 countries using 13 trust variables …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-28",
+      "nr": "na"
+    },
+    {
+      "title": "CULTIVATING CULTURAL INTUITION: USING GENERATIVE AI TO SIMULATE REAL-WORLD SOCIOLINGUISTIC SCENARIOS",
+      "url": "http://elib.mitso.by/bitstream/edoc/7421/1/%D0%A3%D1%87%D0%B5%D0%BD%D1%8B%D0%B5%20%D0%B1%D1%83%D0%B4%D1%83%D1%89%D0%B5%D0%B3%D0%BE_2026_.pdf#page=1481",
+      "authors": "A Yerikkyzy, ST Alpysbayeva - … университета «МИТСО»(протокол от 09.10. 2026 № …",
+      "snippet": "One of the most persistent issues in language teaching is the disconnect between understanding a culture and navigating it in real life. Students can remember that English professional culture often values politeness and subtle communication, while French workplace feedback can be more direct and open to debate, yet still feel completely lost when these differences appear in a real conversation with native speakers. This article explores whether generative AI can help close that gap–not by …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-28",
+      "nr": "na"
+    },
+    {
+      "title": "Dual-Process Knowledge Evolution for large language model-driven task planning in multiple Unmanned Aerial Vehicle systems",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0952197626032884",
+      "authors": "H Yu, B Wang, Y Niu, K Miao, M Wang, C Wang - Engineering Applications of …, 2027",
+      "snippet": "Although large language models (LLMs) show potential for multiple Unmanned Aerial Vehicle (UAV) task planning, their direct deployment is constrained by the lack of physical feasibility in generated plans, high online reasoning latency, and limited reuse of constraints learned from historical failures. Safety-critical multi-UAV missions require planners that can respond quickly to dynamic environments, respect flight dynamics and energy limits, and reuse operational experience from …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-28",
+      "q": "Q1",
+      "sjr": 1.9,
+      "qcat": "Chemical Engineering (miscellaneous)"
+    },
+    {
+      "title": "Emotional “Noise” in AI-Attributed News Narratives: A Simulation-Based Study of Narrative Style, Source Disclosure, Credibility, and Public Trust",
+      "url": "https://gpijournal.com/index.php/bakato/article/download/967/817",
+      "authors": "C Liana, H Neladafa - Bridging Academic Knowledge and Transformative …, 2026",
+      "snippet": "Generative artificial intelligence (AI) is increasingly used to draft news, and such systems often add affective language that the reported facts do not warrant. This article conceptualises that surplus affect as emotional “noise” and examines whether it lowers news credibility and public trust, and whether AI source disclosure amplifies the effect. Because no human participants were recruited, the study is a simulation-based methodological demonstration. A synthetic dataset of 360 respondents was …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-28",
+      "nr": "na"
+    },
+    {
+      "title": "The predictability of human lives",
+      "url": "https://www.researchsquare.com/article/rs-11728055/latest.pdf",
+      "authors": "S Lehmann, M Odgaard, M Nielsen, L Mortensen… - 2026",
+      "snippet": "Whether events in a human life can be predicted, and how far ahead, is a question across the social and health sciences whose answer shapes how societies allocate care, support and opportunity. Attempts to predict life outcomes at scale have largely been disappointing. Beyond irreducible randomness, prediction fails because data and models fall short, and prediction error alone cannot tell what part of the remainder is randomness. Prior studies drew on a fraction of the data that exists …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-28",
+      "nr": "na"
+    },
+    {
+      "title": "The algorithmic mirror: Impact of Generative AI interventions and interactions on eating disorder and body dysmorphic disorder in adolescents–a scoping review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1740144526002238",
+      "authors": "L Veerakumar, S Vetrivelan, I Krug - Body Image, 2027",
+      "snippet": "Generative artificial intelligence (GenAI), including text-based chatbots and image filters, is increasingly embedded in adolescents' daily lives. Unlike traditional social media, these tools actively co-construct appearance ideals and deliver personalized interactions, introducing new clinical challenges relevant to eating disorders (EDs), body image concerns, body dysmorphic disorders (BDDs), and muscle dysmorphia (MD). This scoping review mapped current evidence on the impact of GenAI on ED …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-28",
+      "q": "Q1",
+      "sjr": 2.11,
+      "qcat": "Applied Psychology"
+    },
+    {
+      "title": "Five ethical obligations in social media content analysis: a reflexive case analysis of comment data from a Chinese short-video platform",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/10508422.2026.2784744",
+      "authors": "J Zhang, Y Zhou, L Wang, D Liu, MZAM Zaharim… - Ethics & Behavior, 2026",
+      "snippet": "Researchers routinely analyze comments posted in public online spaces, yet the ethical decisions such studies involve often go unexamined. We conducted a quantitative content analysis of 500 comments posted under health and science videos on a Chinese short video platform, without external ethics review. Reflecting on that study, we identify five obligations, concerning consent, excluded records, intercoder reliability, the platform's ordering of comments, and the choice between …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-28",
+      "q": "Q2",
+      "sjr": 0.64,
+      "qcat": "Psychology (miscellaneous)"
+    },
+    {
+      "title": "子どもの傷害予防のための科学的根拠に基づく研究および啓発活動",
+      "url": "https://www.jstage.jst.go.jp/article/jpeds/130/12/130_26-0303/_article/-char/ja/",
+      "authors": "山中龍宏 - 日本小児科学会雑誌, 2026",
+      "snippet": "抄録 子どもの傷害は予防可能であるが, 注意喚起だけでは十分に減らない. 筆者は約 40 年にわたり, 傷害サーベイランス, 工学的計測, 製品・環境改善, 制度化, 地域実装を通じて傷害予防に取り組んできた. 2016 年には, 傷害を 「変えたいもの」, 年齢・発達などの 「変えられないもの」, 製品・環境・運用などの 「変えられるもの」 に整理し, 操作可能な要因を変える 「変えられる化」 を提示した. 本稿では, その後の 10 年間の展開を, 概念化, データ化, 技術化, 個別化介入, 制度化, 地域実装化という 6 …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-28",
+      "nr": "na"
+    },
+    {
+      "title": "ActRAG: An action-driven iterative retrieval-augmented generation framework for question answering over building regulations",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1474034626013042",
+      "authors": "J Cheng, D Shi, J Aguilar, J Zurada, J Zhang - Advanced Engineering Informatics, 2027",
+      "snippet": "Question answering (QA) over building regulations is a typical knowledge-intensive task. Its core lies in accurately locating clause evidence, understanding regulatory constraint relationships, and generating traceable answers. Although existing retrieval-augmented generation (RAG) methods can partially mitigate the hallucination problem in large language models, they mostly assume that the initial retrieval results are sufficient to support the final answer. Regulatory cross …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-28",
+      "q": "Q1",
+      "sjr": 2.02,
+      "qcat": "Artificial Intelligence"
+    },
+    {
+      "title": "Fabrication route selection for hot-melt-extruded oral dosage forms",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0378517326012664",
+      "authors": "F Ebrahimi, H Xu, K Gong, I Major - International Journal of Pharmaceutics, 2026",
+      "snippet": "Hot-melt extrusion (HME) can produce drug-loaded thermoplastic intermediates for oral dosage-form fabrication, either as characterised amorphous solid dispersions (ASDs) or as other melt-processable matrices. The need to preserve an amorphous drug state, where intended, is only one of several constraints on downstream manufacture. This critical narrative review compares fused filament fabrication (FFF), screw-fed material extrusion (including droplet deposition modelling, DDM), injection …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-28",
+      "q": "Q1",
+      "sjr": 0.98,
+      "qcat": "Pharmaceutical Science"
+    },
     {
       "title": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
       "url": "https://arxiv.org/pdf/2612.36631",
@@ -299,136 +429,6 @@
       "scholar": "Joon Sung Park",
       "date": "2026-12-25",
       "nr": "na"
-    },
-    {
-      "title": "TutelaBench: Evaluating the Safety of LLM Planners for Care Robots Among Simulated Humans",
-      "url": "https://arxiv.org/pdf/2612.10698",
-      "authors": "M May, L Dargasz, J Hassibi, K Baum, P Schramowski… - arXiv preprint arXiv …, 2026",
-      "snippet": "Large language models are increasingly proposed as high-level planners for assistant robots, including in caregiving. Existing embodied safety benchmarks place the agent in a world without people, where safety is defined as``not doing dangerous …",
-      "kind": "Related",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-25",
-      "nr": "na"
-    },
-    {
-      "title": "Situation Twins",
-      "url": "https://www.ifo.de/DocDL/cesifo1_wp13247.pdf",
-      "authors": "T Graeber, C Roth - 2026",
-      "snippet": "An electronic version of the paper may be downloaded free of charge· from the CESifo website: www. ifo. de/en/cesifo/publications/cesifo-working-papers· from the SSRN website: www. ssrn. com/index. cfm/en/cesifo/· from the RePEc website: https://ideas. repec. org/s/ces/ceswps. html",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-24",
-      "nr": "na"
-    },
-    {
-      "title": "Does Composition Dilute Context? Context-Gated Multi-Role Self-Representation (CMSR) for Explainable Consumer Preference Models",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11826963/",
-      "authors": "Y Miyabe, Y Takahashi, A Uraki - 2026 International Conference on Applied Science …, 2026",
-      "snippet": "People live several social roles at once and foreground a different one as the situation changes, so that a judgement such as choosing a car follows from whichever role is in front at that moment. Reproducing this inside a system is still out of reach, and it is the obstacle that keeps simulated consumers from explaining themselves. AI personas built on survey data are widely used in marketing analytics, but they remain hypothesis-generating aids rather than decision inputs because they …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-24",
-      "nr": "na"
-    },
-    {
-      "title": "DEVA: Deep and Visual Reasoning with Multi-Agents for Complex Data Analysis",
-      "url": "https://www.sciopen.com/local/article_pdf/10.26599/TST.2026.9010108.pdf",
-      "authors": "Z Xu, Y Pan, X Ma, H Zhang, H Zhang, L Yang, X Jiang…",
-      "snippet": "Data analysis is central to data-driven decision making across science, business, and society. While large language models (LLMs) achieve strong performance on precise table question answering, they often fail under vague or openended instructions such as “analyze data to determine future procurement strategies”. This limitation arises from their relatively shallow reasoning over complex, multi-step analytical tasks and failure to integrate visual insights that can be derived from the …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-24",
-      "nr": "na"
-    },
-    {
-      "title": "Multi-Agent Orchestration, Handover Loss and Task Completion in Generative AI Workflows",
-      "url": "https://www.researchgate.net/profile/Daniel-Samson-4/publication/419528123_Multi-Agent_Orchestration_Handover_Loss_and_Task_Completion_in_Generative_AI_Workflows/links/6b252bce7de6bf071e3e61fd/Multi-Agent-Orchestration-Handover-Loss-and-Task-Completion-in-Generative-AI-Workflows.pdf",
-      "authors": "T Fitzgerald, W Tran",
-      "snippet": "This paper studies the link between multi-agent orchestration, handover loss and task completion in generative AI workflows and asks how task completion changes across four workflow stages as the number of handovers rises. The study treats task handovers, local context and model versions as conditions that shape the accuracy and accountability of deployed language agents. It joins earlier evidence on the same theme with a framework of three propositions that link the condition, the …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-24",
-      "nr": "na"
-    },
-    {
-      "title": "AI Orchestration Competency and Business Process Transformation: An Explanatory Case Study on n8n-Based LCNC Integrations",
-      "url": "https://yzib.com.tr/index.php/yzib/article/download/46/41",
-      "authors": "E Topal, B Gök - The Journal of Artificial Intelligence and Human …, 2026",
-      "snippet": "The proliferation of artificial intelligence (AI) and the maturation of low-code/no-code (LCNC) platforms have enabled the automation of business processes without requiring specialized software engineering expertise, a transformation conceptualized in the literature as the\" democratization of software\" and the emergence of\" citizen developers.\" However, there is limited research that simultaneously examines the impact of multi-tool systems, which integrate multiple …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-24",
-      "nr": "na"
-    },
-    {
-      "title": "Using Prompt Engineering to Constrain LLMs for Dynamic NPC Behavior",
-      "url": "https://jason-farnsworth.com/software/AI_for_NPCs.pdf",
-      "authors": "J Farnsworth - 2026",
-      "snippet": "We propose strategies for constraining Large Language Models to control dynamic Non-Player Character behavior by utilizing prompt engineering on top of the Generative Agents: Interactive Simulacra of Human Behavior codebase. We demonstrate the results of these strategies, showing a decrease of hallucinations in ChatGPT responses. However, since hallucinations were not completely eliminated, we discuss further strategies for terminating remaining hallucinations.",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-24",
-      "nr": "na"
-    },
-    {
-      "title": "From pixels to concepts: The evolution of embedding methods for image retrieval",
-      "url": "https://www.sciencedirect.com/science/article/pii/S1574013726002248",
-      "authors": "U Leonard, X Ding, MT Malemia - Computer Science Review, 2027",
-      "snippet": "The history of image embeddings is, in many ways, the history of what the field sought to preserve in the representation space. This survey asks: what kind of structure is a representation trained to preserve? We trace five eras—supervised, metric, self-supervised, multimodal, and emerging reasoning-oriented retrieval—whose methods target relationships earlier objectives left unresolved. We distinguish the structure that a training objective encourages, the information that an embedding …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-24",
-      "q": "Q1",
-      "sjr": 3.39,
-      "qcat": "Computer Science (miscellaneous)"
-    },
-    {
-      "title": "Industrial Foundation Model for Action Recognition in Manufacturing and Maintenance Processes",
-      "url": "https://www.mdpi.com/2227-7080/14/12/816",
-      "authors": "Y Vybornova, V Denisenkov, N Tikhonov, M Kazakov… - Technologies, 2026",
-      "snippet": "Deploying video analytics in industrial environments is hindered by the scarcity of labeled data, as adapting action recognition models to new workstations often requires additional data collection and annotation. This study presents an industrial foundation model (FIM) for recognizing worker actions in manufacturing and maintenance processes. The approach adapts VideoMAE V2 to the industrial domain through self-supervised pretraining on 3009 unlabeled industrial videos …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-24",
-      "q": "Q1",
-      "sjr": 0.79,
-      "qcat": "Computer Science (miscellaneous)"
-    },
-    {
-      "title": "Enhancing recommender systems through LLM-based item representation augmentation with latent narrative signals",
-      "url": "https://www.sciencedirect.com/science/article/pii/S1568494626025925",
-      "authors": "F Ferrero, AG Cossatin, L Ardissono, N Mauro - Applied Soft Computing, 2026",
-      "snippet": "For personalized recommendation, conventional systems underuse the knowledge embedded in items, relying mainly on explicit features and surface-level information extracted from descriptions and reviews. Yet item descriptions can convey far richer content, especially in narrative domains such as movies and books, where plots convey unstated information that has great potential to impact user preferences. To fully exploit this additional content, we introduce a novel LLM-driven augmentation …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-24",
-      "q": "Q1",
-      "sjr": 1.46,
-      "qcat": "Software"
-    },
-    {
-      "title": "From Silicon to Boardroom: A Multi-Layer Techno-Economic Framework for Generative AI Monetization",
-      "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1998977/pdf",
-      "authors": "V Singh, M Ahlawat, S Singh - Frontiers in Artificial Intelligence, 2026",
-      "snippet": "Between 2023 and 2024, flagship large language model (LLM) output prices fell sixfold while small distilled models cut routine token prices roughly a hundredfold, yet reasoning models have restored premium prices and vendors of autonomous agents are experimenting with charging per outcome rather than per token. Existing research treats these developments separately: technical work explains why inference costs fall, while pricing and contract theory explain how firms charge for …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-24",
-      "q": "Q1",
-      "sjr": 1.01,
-      "qcat": "Artificial Intelligence"
-    },
-    {
-      "title": "A Multimodal LLM Framework with Retrieval-Augmented Guideline Context for Web UI/UX Inspection: An Evaluation on Synthetic Testbeds",
-      "url": "https://www.mdpi.com/2076-3417/16/23/11951/pdf",
-      "authors": "J Lim, Y Lee, M Kim, S Lee, C Kang - Applied Sciences, 2026",
-      "snippet": "Rule-based web UI/UX inspection tools detect predefined accessibility and markup violations but cannot read unstructured guideline documents. We propose an inspection framework that combines a multimodal large language model (LLM) with …",
-      "kind": "Related",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-24",
-      "q": "Q4",
-      "sjr": 0.15,
-      "qcat": "Applied Mathematics"
     }
   ]
 }
