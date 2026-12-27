@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "field": "Computer Science · AI & databases",
   "topics": [
     {
@@ -111,7 +111,7 @@
           "qcat": "Computational Mathematics"
         }
       ],
-      "count": 87515
+      "count": 87642
     },
     {
       "topic": "Graph database",
@@ -162,7 +162,7 @@
           "nr": "na"
         }
       ],
-      "count": 176627
+      "count": 176685
     },
     {
       "topic": "Memory in Agentic AI",
@@ -175,7 +175,7 @@
           "venue": "Proceedings of the VLDB Endowment",
           "url": "https://doi.org/10.14778/3827998.3828145",
           "cites": 5,
-          "fwci": 7.74,
+          "fwci": 7.72,
           "pct": 10,
           "q": "Q1",
           "sjr": 1.77,
@@ -207,7 +207,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 111502
+      "count": 111577
     },
     {
       "topic": "LLM inference serving",
@@ -244,7 +244,7 @@
           "venue": "IEEE Transactions on Services Computing",
           "url": "https://doi.org/10.1109/tsc.2026.3670011",
           "cites": 18,
-          "fwci": 28.1,
+          "fwci": 27.81,
           "pct": 1,
           "q": "Q1",
           "sjr": 1.6,
@@ -264,7 +264,7 @@
           "qcat": "Computer Networks and Communications"
         }
       ],
-      "count": 13028
+      "count": 13050
     },
     {
       "topic": "Ethereum Layer-2",
@@ -318,7 +318,7 @@
           "qcat": "Computer Networks and Communications"
         }
       ],
-      "count": 964
+      "count": 966
     },
     {
       "topic": "Zero-knowledge proofs (ZKP)",
@@ -374,7 +374,7 @@
           "qcat": "Information Systems"
         }
       ],
-      "count": 82285
+      "count": 82345
     },
     {
       "topic": "Graph neural networks (GNN)",
@@ -433,7 +433,7 @@
           "qcat": "Computer Science (miscellaneous)"
         }
       ],
-      "count": 292015
+      "count": 292121
     },
     {
       "topic": "Ontology",
@@ -482,7 +482,7 @@
           "nr": "na"
         }
       ],
-      "count": 38442
+      "count": 38449
     },
     {
       "topic": "AI governance",
@@ -541,7 +541,7 @@
           "qcat": "Communication"
         }
       ],
-      "count": 159950
+      "count": 160183
     },
     {
       "topic": "NeurIPS",
@@ -764,7 +764,7 @@
           "crank": "A*"
         }
       ],
-      "count": 12345
+      "count": 12346
     },
     {
       "topic": "IJCAI",
@@ -803,7 +803,7 @@
           "year": 2024,
           "venue": "International Joint Conference on Artificial Intelligence",
           "url": "https://doi.org/10.48550/arXiv.2502.09897",
-          "cites": 28,
+          "cites": 29,
           "crank": "A*"
         }
       ],
@@ -981,7 +981,7 @@
           "year": 2024,
           "venue": "European Conference on Computer Vision",
           "url": "https://doi.org/10.48550/arXiv.2406.14556",
-          "cites": 74,
+          "cites": 75,
           "q": "Q4",
           "sjr": 0.1,
           "qcat": "Literature and Literary Theory"
