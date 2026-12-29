@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-29",
   "source": "arXiv + OpenAlex + Semantic Scholar",
   "topics": {
     "Deep persona": {
@@ -140,20 +140,6 @@
         }
       ],
       "citing": [
-        {
-          "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
-          "authors": "Y Chen, S Li, Q He, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2612.41259",
-          "cites": 0,
-          "pubdate": "2026-12-24",
-          "arxiv": "2612.41259",
-          "doi": null,
-          "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
-          "first_seen": "2026-12-25",
-          "nr": "na"
-        },
         {
           "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
           "authors": "H You, J Liu, H Li, et al.",
@@ -309,20 +295,6 @@
           "nr": "na"
         },
         {
-          "title": "Personalizing Synthetic Respondents through External Matching: Evidence from Cross-Topic Response Generation",
-          "authors": "K Lin, T Chen, Y Li",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2612.16281",
-          "cites": 0,
-          "pubdate": "2026-12-10",
-          "arxiv": "2612.16281",
-          "doi": null,
-          "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
-          "first_seen": "2026-12-23",
-          "nr": "na"
-        },
-        {
           "title": "OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision",
           "authors": "S Liu, N Luo, Y Chen, et al.",
           "year": 2026,
@@ -404,20 +376,6 @@
           "doi": null,
           "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
           "first_seen": "2026-12-17",
-          "nr": "na"
-        },
-        {
-          "title": "MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research",
-          "authors": "J Ye, S Choudhary, I Dasgupta, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2612.05544",
-          "cites": 0,
-          "pubdate": "2026-12-03",
-          "arxiv": "2612.05544",
-          "doi": null,
-          "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
-          "first_seen": "2026-12-23",
           "nr": "na"
         },
         {
@@ -547,20 +505,6 @@
           "doi": null,
           "cited_key": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
           "first_seen": "2026-12-06",
-          "nr": "na"
-        },
-        {
-          "title": "Latent-Predisposition Personas for Heterogeneous and Reliable LLM Survey Simulation",
-          "authors": "G Bang, D Kim, M Min",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2611.29805",
-          "cites": 0,
-          "pubdate": "2026-11-22",
-          "arxiv": "2611.29805",
-          "doi": null,
-          "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
-          "first_seen": "2026-12-23",
           "nr": "na"
         },
         {
@@ -702,9 +646,65 @@
           "cited_key": "Persona Features Control Emergent Misalignment",
           "first_seen": "2026-12-23",
           "nr": "na"
+        },
+        {
+          "title": "Persona Perspectives: Adopting Viewpoints Reorganizes Representations in LLMs",
+          "authors": "A Kozlowski, A Mintz, M Lee",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.06848",
+          "cites": 0,
+          "pubdate": "2026-11-04",
+          "arxiv": "2611.06848",
+          "doi": null,
+          "cited_key": "Persona Features Control Emergent Misalignment",
+          "first_seen": "2026-12-29",
+          "nr": "na"
+        },
+        {
+          "title": "One Assistant, Many Memories: Benchmarking Real-World Group Assistance When Recall Is Not Enough",
+          "authors": "Z Hu, L Zhang, Q Zhao, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.04867",
+          "cites": 2,
+          "pubdate": "2026-11-03",
+          "arxiv": "2611.04867",
+          "doi": null,
+          "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
+          "first_seen": "2026-12-29",
+          "nr": "na"
+        },
+        {
+          "title": "Suppressing Misaligned Behaviors in Language Models, Durably",
+          "authors": "L He, P Jiang, J Zhang, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.05358",
+          "cites": 2,
+          "pubdate": "2026-11-03",
+          "arxiv": "2611.05358",
+          "doi": null,
+          "cited_key": "Persona Features Control Emergent Misalignment",
+          "first_seen": "2026-12-29",
+          "nr": "na"
+        },
+        {
+          "title": "Knowingly Wrong: Training LLMs Against Their Own Beliefs can Induce Misalignment",
+          "authors": "A Villegas-Suarez, G Freire, S Venkatesh, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.05287",
+          "cites": 1,
+          "pubdate": "2026-11-03",
+          "arxiv": "2611.05287",
+          "doi": null,
+          "cited_key": "Persona Features Control Emergent Misalignment",
+          "first_seen": "2026-12-29",
+          "nr": "na"
         }
       ],
-      "n_citing": 476,
+      "n_citing": 441,
       "query": "persona generation"
     },
     "gABM": {
@@ -1011,7 +1011,7 @@
           "cites": 0,
           "pubdate": "2026-12-24",
           "arxiv": "2612.40131",
-          "doi": null,
+          "doi": "10.48550/arxiv.2612.40131",
           "cited_key": "Predicting the Impact of Generative AI Using an Agent-Based ",
           "first_seen": "2026-12-25",
           "nr": "na"
@@ -1565,8 +1565,8 @@
           "nr": "na"
         }
       ],
-      "n_citing": 572,
-      "query": "agent-based modeling"
+      "n_citing": 573,
+      "query": "social simulations"
     }
   }
 }
