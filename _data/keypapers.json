@@ -84,9 +84,9 @@
           "venue": "International Conference on Learning Representations",
           "topic": "Deep persona",
           "arxiv": "2506.19823",
-          "cites": 244,
+          "cites": 245,
           "key": true,
-          "fwci": 82.96,
+          "fwci": 83.16,
           "pct": 1,
           "crank": "A*"
         },
@@ -141,8 +141,36 @@
       ],
       "citing": [
         {
+          "title": "Narrow Neurons Mediate Broad Misalignments",
+          "authors": "Y Li, H Wu, K He, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.41736",
+          "cites": 0,
+          "pubdate": "2026-12-25",
+          "arxiv": "2612.41736",
+          "doi": null,
+          "cited_key": "Persona Features Control Emergent Misalignment",
+          "first_seen": "2026-12-29",
+          "nr": "na"
+        },
+        {
+          "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+          "authors": "Y Chen, S Li, Q He, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.41259",
+          "cites": 0,
+          "pubdate": "2026-12-24",
+          "arxiv": "2612.41259",
+          "doi": null,
+          "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
+          "first_seen": "2026-12-29",
+          "nr": "na"
+        },
+        {
           "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-          "authors": "H You, J Liu, H Li, et al.",
+          "authors": "M Team",
           "year": 2026,
           "venue": "arXiv",
           "url": "https://arxiv.org/abs/2612.37536",
@@ -295,6 +323,20 @@
           "nr": "na"
         },
         {
+          "title": "Personalizing Synthetic Respondents through External Matching: Evidence from Cross-Topic Response Generation",
+          "authors": "K Lin, T Chen, Y Li",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.16281",
+          "cites": 0,
+          "pubdate": "2026-12-10",
+          "arxiv": "2612.16281",
+          "doi": null,
+          "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
+          "first_seen": "2026-12-29",
+          "nr": "na"
+        },
+        {
           "title": "OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision",
           "authors": "S Liu, N Luo, Y Chen, et al.",
           "year": 2026,
@@ -376,6 +418,20 @@
           "doi": null,
           "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
           "first_seen": "2026-12-17",
+          "nr": "na"
+        },
+        {
+          "title": "MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research",
+          "authors": "J Ye, S Choudhary, I Dasgupta, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05544",
+          "cites": 0,
+          "pubdate": "2026-12-03",
+          "arxiv": "2612.05544",
+          "doi": null,
+          "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
+          "first_seen": "2026-12-29",
           "nr": "na"
         },
         {
@@ -508,6 +564,20 @@
           "nr": "na"
         },
         {
+          "title": "Latent-Predisposition Personas for Heterogeneous and Reliable LLM Survey Simulation",
+          "authors": "G Bang, D Kim, M Min",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.29805",
+          "cites": 1,
+          "pubdate": "2026-11-22",
+          "arxiv": "2611.29805",
+          "doi": null,
+          "cited_key": "Population-Aligned Persona Generation for LLM-based Social S",
+          "first_seen": "2026-12-29",
+          "nr": "na"
+        },
+        {
           "title": "HyperHarness: Learning to Generate Personalized Agent Harnesses from User Histories",
           "authors": "Z Tan, J Zhao, J Yang, et al.",
           "year": 2026,
@@ -632,79 +702,9 @@
           "cited_key": "PERSONA: A Reproducible Testbed for Pluralistic Alignment",
           "first_seen": "2026-12-06",
           "nr": "na"
-        },
-        {
-          "title": "Homeopathic Learning: Diluting poisoned fine-tuning data can strengthen its effect",
-          "authors": "M Clarke, J Dubinski, J Chua, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2611.10110",
-          "cites": 4,
-          "pubdate": "2026-11-06",
-          "arxiv": "2611.10110",
-          "doi": null,
-          "cited_key": "Persona Features Control Emergent Misalignment",
-          "first_seen": "2026-12-23",
-          "nr": "na"
-        },
-        {
-          "title": "Persona Perspectives: Adopting Viewpoints Reorganizes Representations in LLMs",
-          "authors": "A Kozlowski, A Mintz, M Lee",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2611.06848",
-          "cites": 0,
-          "pubdate": "2026-11-04",
-          "arxiv": "2611.06848",
-          "doi": null,
-          "cited_key": "Persona Features Control Emergent Misalignment",
-          "first_seen": "2026-12-29",
-          "nr": "na"
-        },
-        {
-          "title": "One Assistant, Many Memories: Benchmarking Real-World Group Assistance When Recall Is Not Enough",
-          "authors": "Z Hu, L Zhang, Q Zhao, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2611.04867",
-          "cites": 2,
-          "pubdate": "2026-11-03",
-          "arxiv": "2611.04867",
-          "doi": null,
-          "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
-          "first_seen": "2026-12-29",
-          "nr": "na"
-        },
-        {
-          "title": "Suppressing Misaligned Behaviors in Language Models, Durably",
-          "authors": "L He, P Jiang, J Zhang, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2611.05358",
-          "cites": 2,
-          "pubdate": "2026-11-03",
-          "arxiv": "2611.05358",
-          "doi": null,
-          "cited_key": "Persona Features Control Emergent Misalignment",
-          "first_seen": "2026-12-29",
-          "nr": "na"
-        },
-        {
-          "title": "Knowingly Wrong: Training LLMs Against Their Own Beliefs can Induce Misalignment",
-          "authors": "A Villegas-Suarez, G Freire, S Venkatesh, et al.",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2611.05287",
-          "cites": 1,
-          "pubdate": "2026-11-03",
-          "arxiv": "2611.05287",
-          "doi": null,
-          "cited_key": "Persona Features Control Emergent Misalignment",
-          "first_seen": "2026-12-29",
-          "nr": "na"
         }
       ],
-      "n_citing": 441,
+      "n_citing": 477,
       "query": "persona generation"
     },
     "gABM": {
@@ -729,7 +729,7 @@
           "venue": "arXiv",
           "topic": "gABM",
           "arxiv": "2312.03664",
-          "cites": 266,
+          "cites": 268,
           "key": true,
           "nr": "na"
         },
@@ -1003,6 +1003,34 @@
           "qcat": "Computer Science (miscellaneous)"
         },
         {
+          "title": "Enoch-Muse: A Testbed for Longitudinal Studies of Persistent Multi-Agent Interaction",
+          "authors": "Z Zhao, R Zhao",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44430",
+          "cites": 0,
+          "pubdate": "2026-12-28",
+          "arxiv": "2612.44430",
+          "doi": null,
+          "cited_key": "Generative agent-based modeling with actions grounded in phy",
+          "first_seen": "2026-12-29",
+          "nr": "na"
+        },
+        {
+          "title": "A language model for eliciting evidence and identifying core concerns in depression counselling",
+          "authors": "J Liu, D Zhang, M Jia, et al.",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.41898",
+          "cites": 0,
+          "pubdate": "2026-12-25",
+          "arxiv": "2612.41898",
+          "doi": null,
+          "cited_key": "Generative agent-based modeling with actions grounded in phy",
+          "first_seen": "2026-12-29",
+          "nr": "na"
+        },
+        {
           "title": "Agentic AI in Project Management",
           "authors": "C Costa",
           "year": 2026,
@@ -1087,7 +1115,7 @@
           "doi": "10.3389/frai.2026.1892610",
           "cited_key": "Generative agent-based modeling with actions grounded in phy",
           "first_seen": "2026-12-19",
-          "fwci": 3.43,
+          "fwci": 3.4,
           "q": "Q1",
           "sjr": 1.01,
           "qcat": "Artificial Intelligence"
@@ -1163,7 +1191,7 @@
           "doi": "10.1177/23998083261516167",
           "cited_key": "Scalable Population Synthesis with Deep Generative Modeling",
           "first_seen": "2026-12-17",
-          "fwci": 4.18,
+          "fwci": 4.12,
           "q": "Q1",
           "sjr": 1.02,
           "qcat": "Architecture"
@@ -1535,34 +1563,6 @@
           "q": "Q1",
           "sjr": 0.67,
           "qcat": "Architecture"
-        },
-        {
-          "title": "Cultural Adaptation within Repeated Social Interactions",
-          "authors": "C Liu, R Reichart, A Korhonen",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2611.08334",
-          "cites": 0,
-          "pubdate": "2026-11-05",
-          "arxiv": "2611.08334",
-          "doi": null,
-          "cited_key": "Generative agent-based modeling with actions grounded in phy",
-          "first_seen": "2026-12-08",
-          "nr": "na"
-        },
-        {
-          "title": "A Framework for Context Enrichment and Selective Robustness in LLM Social Agents",
-          "authors": "M Greiche, R Rabbany, M Touzel",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2611.06914",
-          "cites": 0,
-          "pubdate": "2026-11-04",
-          "arxiv": "2611.06914",
-          "doi": null,
-          "cited_key": "Generative agent-based modeling with actions grounded in phy",
-          "first_seen": "2026-12-08",
-          "nr": "na"
         }
       ],
       "n_citing": 573,
