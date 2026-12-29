@@ -1,7 +1,203 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-29",
   "source": "Google Scholar alerts (email)",
   "items": [
+    {
+      "title": "Hierarchical Semantic Distribution Adaptation for Cross-National Survey Response Prediction",
+      "url": "https://arxiv.org/pdf/2612.26457",
+      "authors": "J Gu, Z Meng, H Liu - arXiv preprint arXiv:2612.26457, 2026",
+      "snippet": "Large-scale value surveys inform research and policy but are costly and time-intensive. Advances in large language models (LLMs) enable efficient automatic prediction of group-level response distributions for preliminary testing. Prior work …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "The Median Has No Edge Cases: An Evidence Map for Synthetic Users in UX Research",
+      "url": "https://dl.gi.de/bitstreams/94785a81-77c6-41a1-9e7f-447a352b7ab0/download",
+      "authors": "A Hinderks - Mensch und Computer 2026-Tagungsband, 2026",
+      "snippet": "Large language models (LLMs) are marketed as “synthetic users”: simulated research participants that promise user insights without recruiting humans. The empirical literature on this idea looks contradictory. Some studies report close …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "Too Regular to Trust: Evaluating LLM-Generated Survey Microdata",
+      "url": "https://ipeirotis.org/papers/too-regular-to-trust-wits2026.pdf",
+      "authors": "I Triantafyllopoulos, P Ipeirotis - Workshop on Information Technology and Systems, 2026",
+      "snippet": "Survey data remain central to information systems (IS) research because constructs such as trust, technology acceptance, privacy concern, and perceived risk cannot be observed directly. Their validity depends on patterns across items and respondents …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "q": "Q2",
+      "sjr": 0.5,
+      "qcat": "Rehabilitation"
+    },
+    {
+      "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+      "url": "https://arxiv.org/pdf/2612.40457",
+      "authors": "L Nicholls, CL Carmichael - arXiv preprint arXiv:2612.40457, 2026",
+      "snippet": "Large language models (LLMs) represent an unprecedented extension of our social worlds, participating in domains of relationship and influence previously reserved for humans. Unlike earlier technologies, which could passively elicit social cognition …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams",
+      "url": "https://arxiv.org/pdf/2612.37485",
+      "authors": "R Zhang, XJ Yang, C Shi - arXiv preprint arXiv:2612.37485, 2026",
+      "snippet": "Recent studies suggest that leadership structures can improve coordination in teams of large language model (LLM) agents, but appointing the wrong leader can significantly degrade team performance. This raises a key organizational question …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "Thermal Management System Based on a Microporous Channel Integrated Hydrovoltaic Electricity Generator",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.80510",
+      "authors": "Y Gao, F Yu, Y Zhang, L Wang, X Yang, Y Yang, X Li… - Advanced Functional …, 2026",
+      "snippet": "Increasing electronic power densities intensify thermal‐management demands while generating substantial low‐grade waste heat. Here, we develop a compact waste‐heat‐recovery hydrovoltaic electricity generator (WHR‐HEG) that integrates microporous liquid cooling with electrical energy harvesting. The CF@ CuO@ Zn scaffold simultaneously serves as the heat‐transfer framework and negative electrode, while UA‐Gel maintains hydrated ion transport and CC@ MnO2 functions …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-29",
+      "q": "Q1",
+      "sjr": 5.02,
+      "qcat": "Biomaterials"
+    },
+    {
+      "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
+      "url": "https://arxiv.org/pdf/2612.39825",
+      "authors": "J Chen, G Wang - arXiv preprint arXiv:2612.39825, 2026",
+      "snippet": "AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and one battery with the model that answers. We present HandyMem, an on-device memory with no LLM calls on its write path: it stores raw turns, resolves relative dates with rules, reranks retrieved turns with a cross-encoder, and answers …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "Insight into unsaturated carbon-carbon bonds as active sites for energy storage in alkali metal-ion batteries",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0010854526013883",
+      "authors": "Y Wang, G Li, C Yao, L Han - Coordination Chemistry Reviews, 2027",
+      "snippet": "Alkali metal-organic batteries based on redox-active organic electrode materials (OEMs) represent a promising frontier for sustainable energy storage. However, the unsaturated carbon‑carbon bonds constituting the molecular skeleton of OEMs are largely electrochemically inert, making it difficult to achieve high energy density. This review fundamentally reveals the energy storage mechanism of unsaturated carbon‑carbon bonds from thermodynamic and kinetic perspectives, clarifying how stepwise …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-29",
+      "q": "Q1",
+      "sjr": 4.45,
+      "qcat": "Inorganic Chemistry"
+    },
+    {
+      "title": "Efficient and Robust Inverse Reinforcement Learning for Complex and Dynamic Environments",
+      "url": "https://search.proquest.com/openview/97a427619ec765927f2766ea44615054/1?pq-origsite=gscholar&cbl=18750&diss=y",
+      "authors": "Y Lin - 2025",
+      "snippet": "With the rapid progress of reinforcement learning (RL) and its applications in robotics, autonomous driving, and energy systems, learning reliable reward functions has become a central challenge. Traditional RL relies heavily on handcrafted reward functions, which are often infeasible to design in complex real-world environments. Inverse reinforcement learning (IRL) provides an alternative by recovering reward functions from expert demonstrations. However, existing IRL methods suffer from …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+      "url": "https://arxiv.org/pdf/2612.41259",
+      "authors": "Y Chen, S Li, Q He, X Li, HH Zhao, A Sun, S Hu, Z Lin… - arXiv preprint arXiv …, 2026",
+      "snippet": "Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual. We introduce SocietyFold, which preserves individual interactions while adapting the scale of prediction. We train a unified social world model using Cross-Scale Social Reasoning (CSSR), a bottom-up approach that aggregates …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "The Prior, Not the Person: Attributing Behavior in Digital-Twin Populations of Small Language Models",
+      "url": "https://openreview.net/pdf?id=RXpDCWyHSo",
+      "authors": "J Timbol, C Ye, A Ajai, A Endris, K Zhu, MF Ishmam - 2027",
+      "snippet": "Social simulations often start with digital twins, language-model agents conditioned on real people's survey answers. Prediction accuracy alone cannot tell whether a twin benefits from knowing its person or from knowing how people typically answer. We introduce an attribution protocol that combines a population-prior floor with identity counterfactuals to test whether matching the correct person improves prediction. We evaluate persona prompting, expert-reflection reasoning, and …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "Huzro World: Owner-Grounded Memory and Engine Revisions in a Persistent Agent Society",
+      "url": "https://alphaxivpub.org/2611.huzro-world-owner-grounded-memory/paper.pdf",
+      "authors": "R Kurniawan",
+      "snippet": "Huzro hosts a persistent world in which a person's digital representation lives alongside nine synthetic residents. We ask whether such a world remains diverse and solvent over a year without external steering, and whether the owner's own memories change how residents behave. Starting from the live world's state on day 14, we simulate to day 360 under the production engine (v1) and a revised engine (v2), and distribute six facets of one owner's history to residents under four …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "How Does Value-Aligned AI Writing Assistance Impact Conversational Outcomes on Divisive Topics?",
+      "url": "https://arxiv.org/pdf/2612.40174",
+      "authors": "F Shahid, M Dittgen, S Zhang, A Vashistha - arXiv preprint arXiv:2612.40174, 2026",
+      "snippet": "Online platforms are increasingly integrating LLM-based writing assistants to improve civil discourse. When improving arguments on divisive topics, these assistants often misrepresent users' values and stances. We conducted a two-phase study with 694 participants to examine the impacts of value-aligned writing assistance on online deliberation. In Phase 1, we explored strategies to make LLMs more value-aligned. In Phase 2, participants engaged in divisive discussions and …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents",
+      "url": "https://arxiv.org/pdf/2612.40017",
+      "authors": "E Martin, H Hasanbeig, AZ Henley - arXiv preprint arXiv:2612.40017, 2026",
+      "snippet": "Rubric-guided LLM graders now both score agents and define the objective that agents are hill-climbed against. When a rubric encodes the wrong notion of quality, optimization amplifies the error. We report on UXBench, a rubric-based UX evaluation of spreadsheet agents, and on an audit of its grader by five finance professionals in three probe scenarios (75 dimension-level judgments). Experts endorsed 24 of 25 verdicts when a criterion was explicit and its evidence visible …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "Living with Domestic Volumetric AI Companions: Feature and Role Expectations in Early-Adopter Communities",
+      "url": "https://arxiv.org/pdf/2612.39895",
+      "authors": "S Hong, S Hu, L Li, S Das, Z Lu - arXiv preprint arXiv:2612.39895, 2026",
+      "snippet": "Advances in large language models (LLMs), real-time character animation, and compact three-dimensional displays are enabling a new class of domestic volumetric AI companions: standalone multimodal devices that present persistent characters with an apparent three-dimensional presence in the home. Little is known about the features and domestic roles anticipated in these emerging products' early-adopter communities. We collected and analyzed 4,381 suggestion posts from two official …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "LLM Personas as Creative Partners: How Synthetic Stakeholder Roles Shape Video-Based Ideation",
+      "url": "https://arxiv.org/pdf/2612.40674",
+      "authors": "T He, Y Hu, R Jöres, E Niforatos, G Kortuem - arXiv preprint arXiv:2612.40674, 2026",
+      "snippet": "Large Language Models (LLMs) are increasingly used to support video-based ideation, yet little is known about how the conversational role an LLM adopts shapes that support. In a between-subjects experiment with 40 design practitioners, we compared three conditions: the Bus Driver role, representing a stakeholder persona, the Colleague role, representing a co-designer persona, and a generic Baseline. While the role-specific conditions generated more relevant and realistic ideas than …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "The Divided Companion",
+      "url": "https://steven.kleynenberg.com/papers/divided-companion-preprint-v3-1.pdf",
+      "authors": "S Kleynenberg - 2026",
+      "snippet": "A personal AI assistant presents as one continuing interlocutor across web, messaging, and device channels, yet its accessible state may be partitioned by surface. We examine a measured incident in which a daily WhatsApp countdown announced that its period had ended while continuing to recur, and a web session reported no scheduled items under any status. The contradiction is intelligible once the composite agent is decomposed into model, context, host, identity binding, tools …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "Satellite-Based Urban Feature Segmentation with an Urban Development Indicator",
+      "url": "https://www.mdpi.com/2071-1050/19/1/142",
+      "authors": "M Katby, M Alfarhood - Sustainability, 2027",
+      "snippet": "Keeping urban information up to date is particularly challenging in rapidly developing cities such as Riyadh. Information on green spaces, public facilities, undeveloped land, and active construction helps urban planners understand how different districts are evolving. Gathering these details through field surveys, however, takes considerable time and effort. In this study, we use high-resolution satellite imagery to segment four urban features in Riyadh: mosques, gardens, raw …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
+    {
+      "title": "Agentic Control Towers: Multi Agent LLM RL Orchestration for Autonomous and Resilient Supply Chains",
+      "url": "https://www.igi-global.com/chapter/agentic-control-towers/398456",
+      "authors": "A Awad, D Alahmari - Accelerating logistics through generative AI, digital …, 2026",
+      "snippet": "Supply chains exist today under chronic volatility, uncertainty, complexity, and ambiguity. Batch based planning and decision rights fragmentation render companies sluggish to detect disruption and costly to rebound. This paper develops an integrated concept—Agentic Control Towers (ACTs) which combines large language model (LLM) agents, multi agent reinforcement learning (MARL), and digital supply chain twins to provide closed loop, explainable autonomy for plan …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-29",
+      "nr": "na"
+    },
     {
       "title": "Toward Valid Evaluation of Distributional Pluralism in Language Models",
       "url": "https://xingchen-sha.com/files/pluralism_evaluation.pdf",
@@ -227,208 +423,6 @@
       "q": "Q1",
       "sjr": 1.01,
       "qcat": "Earth and Planetary Sciences (miscellaneous)"
-    },
-    {
-      "title": "A workflow-aware benchmark reveals stage-specific performance constraints of large language models in functional evidence interpretation",
-      "url": "https://www.nature.com/articles/s41525-026-00641-5_reference.pdf",
-      "authors": "C Liu, B Li, X Xia, X Mao, C Zhang, X Xiao, Y Hu, H Xu… - npj Genomic Medicine, 2026",
-      "snippet": "Interpreting functional evidence under ACMG/AMP remains a major bottleneck in clinical genomics, as experimental observations represent context-dependent perturbations along the variant–to–phenotype mechanistic chain rather than direct measures of pathogenicity. Here, we systematically benchmark large language models (LLMs) on PS3/BS3 evaluation by modeling the process as a workflow comprising variant identification, functional interpretation, and evidence …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-27",
-      "q": "Q1",
-      "sjr": 2.27,
-      "qcat": "Genetics"
-    },
-    {
-      "title": "Efficient On-Device Vector Retrieval with Matryoshka Adaptive Dimension",
-      "url": "https://arxiv.org/pdf/2612.36185",
-      "authors": "M Li, Z Guo, J Chen, H Zou, Z Zheng, C Xu, X Chen - arXiv preprint arXiv:2612.36185, 2026",
-      "snippet": "Personal on-device agents continuously accumulate embeddings that outgrow mobile DRAM, forcing approximate nearest neighbor search (ANNS) onto flash storage. Storage I/O dominates latency and exposes a fundamental tension between online adaptivity and flash efficiency: prior systems either lock reads to full vectors and static budgets, or use fine-grained pruning that fails to yield flash speedups. We observe that Matryoshka Representation Learning bridges this gap through …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-27",
-      "nr": "na"
-    },
-    {
-      "title": "PhD Forum: Beyond Predictive Maintenance to a Trustworthy Agentic Ecosystem for Automated Operational Certification",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11831930/",
-      "authors": "I Ficili - 2026 24th IEEE International Symposium on Network …, 2026",
-      "snippet": "Industrial equipment is increasingly maintained by software agents operated by organizations that do not fully trust one another. This paper presents TrustPdM, a permissioned-ledger accountability layer that records the cross-organizational hand-offs of an agentic predictive-maintenance (PdM) pipeline on a Byzantine-fault-tolerant Hyperledger Fabric network. Role-based authorization, commitments to private sensor evidence, and versioned policies make decisions attributable and …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-27",
-      "crank": "B"
-    },
-    {
-      "title": "Model Predictive Online Trajectory Planning for Transient-Aware Energy Management of Fuel Cell Plug-in Hybrid Electric Vehicles",
-      "url": "https://arxiv.org/pdf/2612.36601",
-      "authors": "H Hoshino, K Iwai, K Shigematsu, E Furutani - arXiv preprint arXiv:2612.36601, 2026",
-      "snippet": "Energy management of Fuel Cell (FC) plug-in hybrid electric vehicles involves long-term planning of battery utilization over a trip as well as short-term power allocation between the FC and the battery. At both time scales, existing approaches generally overlook the effects of fast FC air-supply dynamics on energy efficiency. Studies on dynamic FC control address these dynamics but typically treat the FC power demand as exogenous. To bridge this gap, this paper proposes a Nonlinear Model Predictive …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-27",
-      "nr": "na"
-    },
-    {
-      "title": "Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition",
-      "url": "https://arxiv.org/pdf/2612.37223",
-      "authors": "M Cipriano, H Gao, I Shenfeld, G de Melo, A Torralba… - arXiv preprint arXiv …, 2026",
-      "snippet": "Alongside language, drawing is a fundamental means by which humans communicate ideas and reason visually. Despite growing interest in giving AI systems this capability, what it means for a model to draw remains poorly defined …",
-      "kind": "Related",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-27",
-      "nr": "na"
-    },
-    {
-      "title": "Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review",
-      "url": "https://arxiv.org/pdf/2612.32959",
-      "authors": "Z Chen, D Mu - arXiv preprint arXiv:2612.32959, 2026",
-      "snippet": "When a large language model (LLM) gives a wrong answer, the usual fix is to ask it again. Self-consistency, voting and retries rest on repeated calls to one model, often in place of human review. Research on human-AI complementarity shows that a …",
-      "kind": "Related",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-27",
-      "nr": "na"
-    },
-    {
-      "title": "Parallax: Simulating Organizational AI Adoption Across Many Worlds",
-      "url": "https://arxiv.org/pdf/2612.30254",
-      "authors": "E Bitkivskij, B Jia, N Sengupta, S Katipomu, L Murray… - arXiv preprint arXiv …, 2026",
-      "snippet": "When leaders introduce an intervention, such as a new incentive, policy or tool, its effect on behaviour is difficult to predict. Large language model (LLM) agent simulations have been proposed as one way to explore such questions, yet it remains unclear how they can help decision makers design, observe and evaluate interventions and quantify the effects that emerge. We present Parallax, a framework for studying interventions through LLM agent simulations of hybrid social settings, in …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-25",
-      "nr": "na"
-    },
-    {
-      "title": "Remember Me, But Not Like That: Exploring User Expectations of Agent Memory in Design Collaboration Across Sessions",
-      "url": "https://arxiv.org/pdf/2612.31810",
-      "authors": "H Lim, S Lee, K Son, T Kim, H Hong - arXiv preprint arXiv:2612.31810, 2026",
-      "snippet": "As design collaboration with LLM-based agents continues across sessions, agent memory is increasingly important for carrying forward users' work practices and preferences. However, information accumulated in memory can be accurate without matching what users want remembered, which may hinder sustained collaboration. We developed Memento, a technology probe that lets users compare the memories the agent retained with what they wanted remembered and record how they want to …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-25",
-      "nr": "na"
-    },
-    {
-      "title": "When What to Model Is Unclear: Developing Social Simulations for Wicked Policy Problems",
-      "url": "https://arxiv.org/pdf/2612.30558",
-      "authors": "Y Li, K Monteiro, S Das, H Shirado - arXiv preprint arXiv:2612.30558, 2026",
-      "snippet": "Social simulations can help policy practitioners reason about wicked problems involving rare, high-stakes situations difficult to observe directly. Yet informing a concrete setting requires representing consequential context, which may not be fully known in advance. We study how contextualized social simulations can be developed through a 28-month collaboration with emergency preparedness professionals. Our analysis shows provisional simulations made assumptions and …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-25",
-      "nr": "na"
-    },
-    {
-      "title": "PPlug with Behavioral Vectors: Time-Aware Individual Simulation Beyond Static Personas",
-      "url": "https://arxiv.org/pdf/2612.32516",
-      "authors": "S Dhruv, A Das - arXiv preprint arXiv:2612.32516, 2026",
-      "snippet": "Predicting how people respond to a product, offer, or message is attempted with persona prompting, silicon sampling, synthetic populations, interview twins, fine-tuned LLMs, ensembles, and persona embeddings such as PPlug. We unify these paradigms by what the simulator holds about each person at request time and establish four information-theoretic limits: static descriptors pay excess log-loss of at least I (Y; H_t| X, Z) and cannot separate behaviorally distinct segments with …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-25",
-      "nr": "na"
-    },
-    {
-      "title": "El futuro del Consumer Research",
-      "url": "https://bysignals.com/blog/futuro-del-consumer-research",
-      "authors": "L Baccá",
-      "snippet": "Algo que con el tiempo aprendí a valorar muchísimo de mi formación en Sistemas y que, casi sin darme cuenta, termino aplicando en cada proyecto en el que estoy. Y más ahora, en esta nueva era agéntica.Dentro del mundo del Consumer Research, un hot topic que vengo escuchando muchísimo últimamente es el de las personas sintéticas y los gemelos digitales. Pero hay algo que me parece incluso más importante que empecemos a entender: cómo diseñar sistemas de agentes de IA …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-25",
-      "nr": "na"
-    },
-    {
-      "title": "Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials",
-      "url": "https://pubs.acs.org/chreay/article/doi/10.1021/acs.chemrev.6c00401/5497835",
-      "authors": "TW Ko, R Liu, AC Thakur, Z Yu, Y Lysogorskiy… - Chemical Reviews",
-      "snippet": "Abstract Machine learning interatomic potentials (MLIPs) have matured from narrow, system-specific models into general-purpose tools that combine near–ab initio accuracy with the scalability of classical IPs, enabling atomistic simulations of diverse materials at length and time scales previously inaccessible to electronic-structure methods. This review provides a comprehensive, practitioner-oriented survey of MLIPs, with an emphasis on architectures, data and training, benchmarking, and …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-25",
-      "q": "Q1",
-      "sjr": 16.92,
-      "qcat": "Chemistry (miscellaneous)"
-    },
-    {
-      "title": "From Urban Sensing to Mobility Decisions: A Survey of World Models for Intelligent Transportation Systems",
-      "url": "https://openaccess.thecvf.com/content/WACV2027W/UrbanState/papers/Rahat_From_Urban_Sensing_to_Mobility_Decisions_A_Survey_of_World_WACVW_2027_paper.pdf",
-      "authors": "F Rahat, MT Bin Zaman Chowdhury, S Gupta… - Proceedings of the IEEE …, 2027",
-      "snippet": "Urban environments are among the most richly instrumented settings for intelligent transportation systems (ITS), with data collected from vehicle cameras and lidar, intersection detectors, probe traces, fare and toll records. Most learned models built on these data are forecasters: they predict the future from past observations but do not directly answer what would happen under alternative actions. World models (WMs), learned predictors of how an environment evolves under actions, provide a …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-25",
-      "q": "Q1",
-      "sjr": 5.56,
-      "qcat": "Computer Science (miscellaneous)"
-    },
-    {
-      "title": "Adaptation depth varies across tasks in few-shot transfer from a frozen dermatology foundation model",
-      "url": "https://www.nature.com/articles/s41598-026-84440-z",
-      "authors": "Y Pang, Q Zheng - Scientific Reports, 2026",
-      "snippet": "Frozen foundation models are usually adapted to new skin-image tasks by using features from their last layer. We asked whether one layer suits every task. We tested all 24 blocks of the dermatology foundation model PanDerm, with four pooling methods, on ten skin-image datasets with to 16 labelled images per class. The best block on test data ranged from 2 to 24, and the last block scored 1.6 to 1.9 balanced-accuracy points lower on average, or 1.0 to 1.7 without PATCH16. The general …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-25",
-      "q": "Q1",
-      "sjr": 0.89,
-      "qcat": "Multidisciplinary"
-    },
-    {
-      "title": "Beyond the Generative Trilemma: Bias Amplification in Diffusion-GAN Hybrids",
-      "url": "https://openaccess.thecvf.com/content/WACV2027/papers/Perasso_Beyond_the_Generative_Trilemma_Bias_Amplification_in_Diffusion-GAN_Hybrids_WACV_2027_paper.pdf",
-      "authors": "B Perasso, M Ciranni, B Tokas, R Nair, H Kerner… - Proceedings of the IEEE …, 2027",
-      "snippet": "Diffusion Models are known to provide impressive image generation results, steadily replacing Generative Adversarial Networks (GANs) as the dominant model family. However, several studies have shown that Diffusion Models tend to amplify biases present in their training data, whereas prior work on GANs has shown less tendency to amplify biases in face generation tasks. Recent work proposed hybrid architectures that merge the generation quality of Diffusion Models with the faster …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-25",
-      "q": "Q1",
-      "sjr": 5.56,
-      "qcat": "Computer Science (miscellaneous)"
-    },
-    {
-      "title": "AI-Generated Loss Framing and Environmental Valuation: A Pilot Study of Psychological Ownership and the WTA–WTP Disparity",
-      "url": "https://tjmps.com/index.php/tjmps/article/download/23/13",
-      "authors": "R Das - The Journal of Mind & Psychological Science, 2026",
-      "snippet": "Stated-preference environmental valuation is persistently distorted by the endowment effect, whereby individuals demand substantially higher willingness-to-accept (WTA) compensation to permit resource loss than willingness-to-pay (WTP) to prevent it. As conservation communicators increasingly adopt generative artificial intelligence, this pilot study examined whether AI-generated loss framing inflates the WTA–WTP disparity for shared natural resources and whether psychological …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-25",
-      "nr": "na"
-    },
-    {
-      "title": "Something to decide, little gained: A prespecified, cost matched study of per question action selection in a frozen multi hop GraphRAG system",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0950705126022598",
-      "authors": "H Çiğ - Knowledge-Based Systems, 2027",
-      "snippet": "Adaptive retrieval decides, question by question, whether an extra step is worth its cost. Evaluations usually compare such controllers with the cheapest pipeline, not with fixed policies at equal cost, and read oracle gaps as attainable. On one frozen multi hop GraphRAG system we execute every action for each of 2400 MuSiQue and HotpotQA questions and score controllers against the upper convex hull of fixed policies, including reading more, at their own cost; the primary tests (n= 450) were …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-25",
-      "q": "Q1",
-      "sjr": 1.75,
-      "qcat": "Artificial Intelligence"
-    },
-    {
-      "title": "Advancing Ecotoxicological Assessment of Triclosan in Inland Waters: A Conceptual Review on the Role of Sulfur-Oxidizing Bacteria Biosensors Within Bioassay …",
-      "url": "https://ejournal.brin.go.id/limnotek/article/download/14931/13986",
-      "authors": "NH Sadi, IM Artika, L Ambarsari, PA Kurniatin, GP Yoga… - LIMNOTEK Perairan Darat …, 2026",
-      "snippet": "The presence of triclosan (TCS) as an emerging contaminant in inland waters poses a significant threat to aquatic ecosystems, necessitating a shift from conventional chemical-based monitoring toward more ecologically relevant, effect-based assessments. This conceptual review synthesizes the evolving ecotoxicological profile of TCS—encompassing its protonophore uncoupling activity, oxidative stress induction, and enzymatic inhibition—and evaluates the potential of sulfur-oxidizing …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-25",
-      "nr": "na"
-    },
-    {
-      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-      "url": "https://arxiv.org/pdf/2612.29581",
-      "authors": "K Chidambaram, M Jang, A Swaminathan, N Kallus - arXiv preprint arXiv:2612.29581, 2026",
-      "snippet": "Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict …",
-      "kind": "Related",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-25",
-      "nr": "na"
     }
   ]
 }
