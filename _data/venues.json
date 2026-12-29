@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-27",
-  "scimago_asof": "2026-12-27",
+  "generated": "2026-12-29",
+  "scimago_asof": "2026-12-29",
   "venues": {
     "NeurIPS": {
       "name": "neural information processing systems",
       "type": "conference",
       "link": "https://neurips.cc/",
       "h": 744,
-      "i10": 23185,
+      "i10": 23192,
       "if2": 27.2,
       "works": 31174,
       "domain": "Physical Sciences",
@@ -19,15 +19,14 @@
         "Advanced Neural Network Applications",
         "Multimodal Machine Learning Applications"
       ],
-      "crank": "A*",
       "group": "AI"
     },
     "ICML": {
       "name": "International Conference on Machine Learning",
       "type": "conference",
       "link": "https://icml.cc/",
-      "h": 588,
-      "i10": 12883,
+      "h": 589,
+      "i10": 12895,
       "if2": 23.9,
       "works": 21735,
       "domain": "Physical Sciences",
@@ -42,7 +41,6 @@
       "founded": 1980,
       "about": "The International Conference on Machine Learning (ICML) is an international academic conference in machine learning held annually since 1980. It is the oldest and, along with NeurIPS and ICLR, one of the three primary co",
       "wimg": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8e/ICML_logo_2026.svg/330px-ICML_logo_2026.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "crank": "A*",
       "group": "AI"
     },
     "ICLR": {
@@ -50,7 +48,7 @@
       "type": "conference",
       "link": "https://iclr.cc/",
       "h": 489,
-      "i10": 10267,
+      "i10": 10269,
       "if2": 42.7,
       "works": 15457,
       "domain": "Physical Sciences",
@@ -65,15 +63,14 @@
       "founded": 2013,
       "about": "The International Conference on Learning Representations (ICLR) is a machine learning conference typically held in late April or early May each year. Along with NeurIPS and ICML, it is one of the three primary conference",
       "wimg": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5a/International_Conference_on_Learning_Representations.svg/960px-International_Conference_on_Learning_Representations.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "crank": "A*",
       "group": "AI"
     },
     "CVPR": {
       "name": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
       "type": "conference",
       "link": "https://cvpr.thecvf.com/",
-      "h": 919,
-      "i10": 23590,
+      "h": 920,
+      "i10": 23595,
       "if2": 45.3,
       "works": 29159,
       "domain": "Physical Sciences",
@@ -85,7 +82,6 @@
         "Multimodal Machine Learning Applications",
         "3D Shape Modeling and Analysis"
       ],
-      "crank": "A*",
       "group": "AI"
     },
     "AAAI": {
@@ -93,7 +89,7 @@
       "type": "conference",
       "link": "https://aaai.org/conference/aaai/",
       "h": 386,
-      "i10": 14925,
+      "i10": 14931,
       "if2": 14.3,
       "works": 25108,
       "domain": "Physical Sciences",
@@ -105,7 +101,6 @@
         "Multimodal Machine Learning Applications",
         "Topic Modeling"
       ],
-      "crank": "A*",
       "group": "AI"
     },
     "IJCAI": {
@@ -113,7 +108,7 @@
       "type": "conference",
       "link": "https://www.ijcai.org/",
       "h": 275,
-      "i10": 7563,
+      "i10": 7564,
       "if2": 7.8,
       "works": 13473,
       "domain": "Physical Sciences",
@@ -127,7 +122,6 @@
       ],
       "founded": 1969,
       "about": "The International Joint Conference on Artificial Intelligence (IJCAI) is a conference in the field of artificial intelligence. The conference series has been organized by the nonprofit IJCAI Organization since 1969. It w",
-      "crank": "A*",
       "group": "AI"
     },
     "ACL": {
@@ -135,7 +129,7 @@
       "type": "conference",
       "link": "https://www.aclweb.org/",
       "h": 416,
-      "i10": 8583,
+      "i10": 8584,
       "if2": 27.3,
       "works": 12611,
       "domain": "Physical Sciences",
@@ -147,7 +141,6 @@
         "Multimodal Machine Learning Applications",
         "Domain Adaptation and Few-Shot Learning"
       ],
-      "crank": "A*",
       "group": "AI"
     },
     "EMNLP": {
@@ -155,7 +148,7 @@
       "type": "conference",
       "link": "https://aclanthology.org/venues/emnlp/",
       "h": 390,
-      "i10": 8501,
+      "i10": 8503,
       "if2": 22.6,
       "works": 13536,
       "domain": "Physical Sciences",
@@ -167,7 +160,6 @@
         "Multimodal Machine Learning Applications",
         "Information Retrieval and Search Behavior"
       ],
-      "crank": "A*",
       "group": "AI"
     },
     "ICCV": {
@@ -175,7 +167,7 @@
       "type": "conference",
       "link": "https://iccv.thecvf.com/",
       "h": 573,
-      "i10": 9930,
+      "i10": 9931,
       "if2": 40.2,
       "works": 11795,
       "domain": "Physical Sciences",
@@ -187,7 +179,6 @@
         "Multimodal Machine Learning Applications",
         "3D Shape Modeling and Analysis"
       ],
-      "crank": "A*",
       "group": "AI"
     },
     "ECCV": {
@@ -202,7 +193,6 @@
       "field": "Computer Science",
       "sub": "Computer Vision and Pattern Recognition",
       "about": "The European Conference on Computer Vision (ECCV) is a biennial research conference with the proceedings published by Springer Science+Business Media. Similar to ICCV in scope and quality, it is held those years which IC",
-      "crank": "A*",
       "group": "AI"
     },
     "KDD": {
@@ -216,7 +206,6 @@
       "domain": "Physical Sciences",
       "field": "Computer Science",
       "sub": "Information Systems",
-      "crank": "A*",
       "group": "AI"
     },
     "JMLR": {
@@ -265,7 +254,7 @@
       "type": "journal",
       "link": "https://www.computer.org/csdl/journal/tp",
       "h": 614,
-      "if2": 29.3,
+      "if2": 29.4,
       "works": 12733,
       "issn": "0162-8828",
       "domain": "Physical Sciences",
@@ -791,7 +780,7 @@
         "Innovation and Knowledge Management",
         "International Business and FDI",
         "Corporate Finance and Governance",
-        "Management and Organizational Studies"
+        "Digital Platforms and Economics"
       ],
       "group": "Strategy"
     },
@@ -844,7 +833,7 @@
       "link": "https://journals.sagepub.com/home/soq",
       "h": 118,
       "if2": 5.0,
-      "works": 696,
+      "works": 698,
       "issn": "1476-1270",
       "domain": "Social Sciences",
       "field": "Business, Management and Accounting",
@@ -964,7 +953,7 @@
       "type": "journal",
       "link": "https://journals.sagepub.com/home/jom",
       "h": 473,
-      "if2": 13.6,
+      "if2": 13.7,
       "works": 3012,
       "issn": "0149-2063",
       "domain": "Social Sciences",
@@ -1630,7 +1619,7 @@
       "name": "Accounting, Auditing & Accountability Journal",
       "type": "journal",
       "link": "https://www.emerald.com/insight/publication/issn/0951-3574",
-      "h": 223,
+      "h": 224,
       "if2": 5.0,
       "works": 2317,
       "issn": "0951-3574",
