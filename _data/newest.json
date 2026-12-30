@@ -30502,69 +30502,69 @@
         "crank": "A*"
       }
     ],
-    "ICML": [],
-    "ICLR": [
+    "ICML": [
       {
-        "title": "DAB-DETR: Dynamic Anchor Boxes are Better Queries for DETR",
-        "authors": "Liu, S., Li, F., Zhang, H., Yang, X., Qi, X., Su, H., et al.",
-        "year": 2022,
-        "venue": "International Conference on Learning Representations",
-        "url": "https://doi.org/10.48550/arXiv.2201.12329",
-        "cites": 1616,
-        "topic": "ICLR",
-        "crank": "A*"
-      },
-      {
-        "title": "A DIRT-T Approach to Unsupervised Domain Adaptation",
-        "authors": "Shu, R., Hung, H., Narui, H., & Ermon, S.",
-        "year": 2018,
-        "venue": "International Conference on Learning Representations",
-        "url": "https://doi.org/10.48550/arXiv.1802.08735",
-        "cites": 694,
-        "topic": "ICLR",
-        "crank": "A*"
-      },
-      {
-        "title": "NaturalSpeech 2: Latent Diffusion Models are Natural and Zero-Shot Speech and Singing Synthesizers",
-        "authors": "Shen, K., Ju, Z., Tan, X., Liu, E., Leng, Y., He, L., et al.",
-        "year": 2023,
-        "venue": "International Conference on Learning Representations",
-        "url": "https://doi.org/10.48550/arXiv.2304.09116",
-        "cites": 469,
-        "topic": "ICLR",
-        "crank": "A*"
-      },
-      {
-        "title": "Open-World Semi-Supervised Learning",
-        "authors": "Cao, K., Brbic, M., & Leskovec, J.",
+        "title": "Improving language models by retrieving from trillions of tokens",
+        "authors": "Borgeaud, S., Mensch, A., Hoffmann, J., Cai, T., Rutherford, E., Millican, K., et al.",
         "year": 2021,
-        "venue": "International Conference on Learning Representations",
-        "url": "https://doi.org/10.48550/arXiv.2102.03526",
-        "cites": 299,
-        "topic": "ICLR",
+        "venue": "International Conference on Machine Learning",
+        "url": "https://doi.org/10.48550/arXiv.2112.04426",
+        "cites": 2157,
+        "topic": "ICML",
         "crank": "A*"
       },
       {
-        "title": "An Exponential Learning Rate Schedule for Deep Learning",
-        "authors": "Li, Z., & Arora, S.",
-        "year": 2019,
-        "venue": "International Conference on Learning Representations",
-        "url": "https://doi.org/10.48550/arXiv.1910.07454",
-        "cites": 292,
-        "topic": "ICLR",
+        "title": "OptNet: Differentiable Optimization as a Layer in Neural Networks",
+        "authors": "Amos, B., & Kolter, J.",
+        "year": 2017,
+        "venue": "International Conference on Machine Learning",
+        "url": "https://doi.org/10.48550/arXiv.1703.00443",
+        "cites": 1540,
+        "topic": "ICML",
         "crank": "A*"
       },
       {
-        "title": "On the Reliability of Watermarks for Large Language Models",
-        "authors": "Kirchenbauer, J., Geiping, J., Wen, Y., Shu, M., Saifullah, K., Kong, K., et al.",
-        "year": 2023,
-        "venue": "International Conference on Learning Representations",
-        "url": "https://doi.org/10.48550/arXiv.2306.04634",
-        "cites": 277,
-        "topic": "ICLR",
+        "title": "Feature hashing for large scale multitask learning",
+        "authors": "Weinberger, K. Q., Dasgupta, A., Langford, J., Smola, A., & Attenberg, J.",
+        "year": 2009,
+        "venue": "International Conference on Machine Learning",
+        "url": "https://doi.org/10.1145/1553374.1553516",
+        "cites": 1185,
+        "topic": "ICML",
+        "crank": "A*"
+      },
+      {
+        "title": "Equivariant message passing for the prediction of tensorial properties and molecular spectra",
+        "authors": "Schütt, K. T., Unke, O., & Gastegger, M.",
+        "year": 2021,
+        "venue": "International Conference on Machine Learning",
+        "url": "https://doi.org/10.48550/arXiv.2102.03150",
+        "cites": 980,
+        "topic": "ICML",
+        "crank": "A*"
+      },
+      {
+        "title": "Parseval Networks: Improving Robustness to Adversarial Examples",
+        "authors": "Cissé, M., Bojanowski, P., Grave, E., Dauphin, Y., & Usunier, N.",
+        "year": 2017,
+        "venue": "International Conference on Machine Learning",
+        "url": "https://doi.org/10.48550/arXiv.1704.08847",
+        "cites": 954,
+        "topic": "ICML",
+        "crank": "A*"
+      },
+      {
+        "title": "Partially Supervised Classification of Text Documents",
+        "authors": "Liu, B., Lee, W. S., Yu, P. S., & Li, X.",
+        "year": 2002,
+        "venue": "International Conference on Machine Learning",
+        "url": "https://www.semanticscholar.org/paper/006b577653e0e91e1cfd37c32c6d1cfb198a730e",
+        "cites": 677,
+        "topic": "ICML",
         "crank": "A*"
       }
     ],
+    "ICLR": [],
     "CVPR": [
       {
         "title": "2017 IEEE Conference on Computer Vision and Pattern Recognition, CVPR 2017, Honolulu, HI, USA, July 21-26, 2017",
@@ -30591,158 +30591,12 @@
         "qcat": "Computer Science (miscellaneous)"
       }
     ],
-    "AAAI": [
-      {
-        "title": "Proceedings of the Twenty-Eighth AAAI Conference on Artificial Intelligence, July 27 -31, 2014, Québec City, Québec, Canada.",
-        "authors": "Muise, C., Belle, V., & McIlraith, S. A.",
-        "year": 2014,
-        "venue": "AAAI Conference on Artificial Intelligence",
-        "url": "https://www.semanticscholar.org/paper/00a885b63bbf98db8ccb5226928b91c23415c7cd",
-        "cites": 1,
-        "topic": "AAAI",
-        "crank": "A*"
-      }
-    ],
+    "AAAI": [],
     "IJCAI": [],
-    "ACL": [
-      {
-        "title": "Multimodal Language Analysis in the Wild: CMU-MOSEI Dataset and Interpretable Dynamic Fusion Graph",
-        "authors": "Bagherzadeh, A. A., Liang, P., Poria, S., Cambria, E., & Morency, L.",
-        "year": 2018,
-        "venue": "Annual Meeting of the Association for Computational Linguistics",
-        "url": "https://doi.org/10.18653/v1/P18-1208",
-        "cites": 2058,
-        "topic": "ACL",
-        "crank": "A*"
-      },
-      {
-        "title": "LLM in a flash: Efficient Large Language Model Inference with Limited Memory",
-        "authors": "Alizadeh-Vahid, K., Mirzadeh, I., Belenko, D., Khatamifard, S., Cho, M., Mundo, C. C. D., et al.",
-        "year": 2023,
-        "venue": "Annual Meeting of the Association for Computational Linguistics",
-        "url": "https://doi.org/10.48550/arXiv.2312.11514",
-        "cites": 399,
-        "topic": "ACL",
-        "crank": "A*"
-      },
-      {
-        "title": "SciMON: Scientific Inspiration Machines Optimized for Novelty",
-        "authors": "Wang, Q., Downey, D., Ji, H., & Hope, T.",
-        "year": 2023,
-        "venue": "Annual Meeting of the Association for Computational Linguistics",
-        "url": "https://doi.org/10.18653/v1/2024.acl-long.18",
-        "cites": 294,
-        "topic": "ACL",
-        "crank": "A*"
-      },
-      {
-        "title": "Embeddings for Word Sense Disambiguation: An Evaluation Study",
-        "authors": "Iacobacci, I., Pilehvar, M. T., & Navigli, R.",
-        "year": 2016,
-        "venue": "Annual Meeting of the Association for Computational Linguistics",
-        "url": "https://doi.org/10.18653/v1/P16-1085",
-        "cites": 279,
-        "topic": "ACL",
-        "crank": "A*"
-      },
-      {
-        "title": "GLUECoS: An Evaluation Benchmark for Code-Switched NLP",
-        "authors": "Khanuja, S., Dandapat, S., Srinivasan, A., Sitaram, S., & Choudhury, M.",
-        "year": 2020,
-        "venue": "Annual Meeting of the Association for Computational Linguistics",
-        "url": "https://doi.org/10.48550/arXiv.2004.12376",
-        "cites": 252,
-        "topic": "ACL",
-        "crank": "A*"
-      },
-      {
-        "title": "Retrieval of the Best Counterargument without Prior Topic Knowledge",
-        "authors": "Wachsmuth, H., Syed, S., & Stein, B.",
-        "year": 2018,
-        "venue": "Annual Meeting of the Association for Computational Linguistics",
-        "url": "https://doi.org/10.18653/v1/P18-1023",
-        "cites": 238,
-        "topic": "ACL",
-        "crank": "A*"
-      }
-    ],
+    "ACL": [],
     "EMNLP": [],
-    "ICCV": [
-      {
-        "title": "The Many Faces of Robustness: A Critical Analysis of Out-of-Distribution Generalization",
-        "authors": "Hendrycks, D., Basart, S., Mu, N., Kadavath, S., Wang, F., Dorundo, E., et al.",
-        "year": 2020,
-        "venue": "IEEE International Conference on Computer Vision",
-        "url": "https://doi.org/10.1109/ICCV48922.2021.00823",
-        "cites": 2795,
-        "topic": "ICCV",
-        "crank": "A*"
-      },
-      {
-        "title": "Learning Background-Aware Correlation Filters for Visual Tracking",
-        "authors": "Galoogahi, H. K., Fagg, A., & Lucey, S.",
-        "year": 2017,
-        "venue": "IEEE International Conference on Computer Vision",
-        "url": "https://doi.org/10.1109/ICCV.2017.129",
-        "cites": 1168,
-        "topic": "ICCV",
-        "crank": "A*"
-      },
-      {
-        "title": "AI Choreographer: Music Conditioned 3D Dance Generation with AIST++",
-        "authors": "Li, R., Yang, S., Ross, D., & Kanazawa, A.",
-        "year": 2021,
-        "venue": "IEEE International Conference on Computer Vision",
-        "url": "https://doi.org/10.1109/ICCV48922.2021.01315",
-        "cites": 881,
-        "topic": "ICCV",
-        "crank": "A*"
-      },
-      {
-        "title": "Object Detection via a Multi-region and Semantic Segmentation-Aware CNN Model",
-        "authors": "Gidaris, S., & Komodakis, N.",
-        "year": 2015,
-        "venue": "IEEE International Conference on Computer Vision",
-        "url": "https://doi.org/10.1109/ICCV.2015.135",
-        "cites": 782,
-        "topic": "ICCV",
-        "crank": "A*"
-      },
-      {
-        "title": "Flow-Guided Feature Aggregation for Video Object Detection",
-        "authors": "Zhu, X., Wang, Y., Dai, J., Yuan, L., & Wei, Y.",
-        "year": 2017,
-        "venue": "IEEE International Conference on Computer Vision",
-        "url": "https://doi.org/10.1109/ICCV.2017.52",
-        "cites": 761,
-        "topic": "ICCV",
-        "crank": "A*"
-      },
-      {
-        "title": "Generating High-Quality Crowd Density Maps Using Contextual Pyramid CNNs",
-        "authors": "Sindagi, V. A., & Patel, V. M.",
-        "year": 2017,
-        "venue": "IEEE International Conference on Computer Vision",
-        "url": "https://doi.org/10.1109/ICCV.2017.206",
-        "cites": 692,
-        "topic": "ICCV",
-        "crank": "A*"
-      }
-    ],
-    "ECCV": [
-      {
-        "title": "Computer Vision – ECCV 2026: 19th European Conference, Malmö, Sweden, September 8–12, 2026, Proceedings, Part XXXVIII",
-        "authors": "Anon.",
-        "year": 2026,
-        "venue": "European Conference on Computer Vision",
-        "url": "https://doi.org/10.1007/978-3-032-37447-9",
-        "cites": 0,
-        "topic": "ECCV",
-        "q": "Q4",
-        "sjr": 0.1,
-        "qcat": "Literature and Literary Theory"
-      }
-    ],
+    "ICCV": [],
+    "ECCV": [],
     "KDD": [
       {
         "title": "Constructing and mining web-scale knowledge graphs: KDD 2014 tutorial",
