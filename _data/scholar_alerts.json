@@ -1,7 +1,143 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "source": "Google Scholar alerts (email)",
   "items": [
+    {
+      "title": "Archival AURA: Grounding Metaverse Agents in Interpretable Behavioral Memory",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11841428/",
+      "authors": "R Nassif, JB Abdo, A Makhoul, J Demerjian - 2026 4th International Conference on …, 2026",
+      "snippet": "LLM-powered non-player characters (NPCs) in persistent virtual worlds are typically stateless: every encounter begins as if the NPC were meeting the user for the first time. Raw telemetry logging does not scale, latent embeddings cannot be explained, and neither supports user agency over how the platform models behavior. We present Archival AURA, a deployment infrastructure that turns the AURA archetypal-analysis profiling pipeline into a behavioral memory layer for metaverse agents …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-30",
+      "crank": "B"
+    },
+    {
+      "title": "HAI-Q: What Makes a “Good” Human-AI Interaction? Rethinking Constructs and Measures of Interaction Quality",
+      "url": "https://hai-quality.github.io/Evaluating_Human_AI_Interactions.pdf",
+      "authors": "H Kambhamettu, KX Mei, JY Bo, JW Vaughan… - 2027",
+      "snippet": "Developing and evaluating human-AI interactions has increasingly become an area of focal attention within CHI community. We have defined ways that human-AI interactions are “bad”(ie, cause harm to the user). However, what defines a “good” human-AI interaction is less obvious. We invite researchers, designers, and practitioners to explore what makes a good human-AI interaction, and how we can measure it. Aside from outcome-focused measures like task accuracy and subjective …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-30",
+      "nr": "na"
+    },
+    {
+      "title": "AI societies are utopian socialists: the more capable the model, the more it gives away",
+      "url": "https://drnamlabs.com/papers/ai-societies-utopian-socialists.pdf",
+      "authors": "NH Le",
+      "snippet": "Agents built on large language models (LLMs) increasingly negotiate and decide for people, and may soon help to choose economic rules. Whether societies of such agents follow material interest is unknown. Here we place LLM agents in an agent-based economy in which a minority owns the machines, let them deliberate and vote on its rules, and compare every vote with the voter's exactly computed material interest. Alone and informed, agents vote their interest. After public discussion …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-30",
+      "nr": "na"
+    },
+    {
+      "title": "El demos en descomposición: hacia un nuevo fundamento de lo común en tiempos de IA",
+      "url": "https://revistaethika.uchile.cl/index.php/ETK/article/view/85571",
+      "authors": "I Carbajal, P Ruiz-Osuna - Revista Ethika+, 2026",
+      "snippet": "Interrogamos un fundamento de lo común orientado a des-hacer el demos cuando la inteligencia artificial reorganiza las condiciones sensibles de la vida colectiva. Desde Esposito y Nancy, pensamos lo común no como sustancia compartida sino como exposición recíproca, de fundamento an-árquico, según el Spinoza de Lordon. Distinguimos la descomposición algorítmica del demos de la operación política de des-hacerlo, próxima al katargein agambeniano ya los «sin parte» de Rancière, que …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-30",
+      "nr": "na"
+    },
+    {
+      "title": "Random exposure reveals creator exposure concentration beyond audience appeal on a short-video platform",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0306457326008137",
+      "authors": "H Liu, X Zong, J Chen, J Xiong - Information Processing & Management, 2027",
+      "snippet": "Creator exposure on short-video platforms is highly unequal, but ordinary platform logs cannot show whether this inequality follows audience response or the way the recommender allocates exposure, because content that is rarely shown produces little feedback. We address this question with an allocation audit that uses randomized exploration traffic as its reference. Using the public KuaiRand data, we compare 1.19 million uniformly random feed insertions with the production …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-30",
+      "q": "Q1",
+      "sjr": 1.84,
+      "qcat": "Computer Science Applications"
+    },
+    {
+      "title": "SatWFM: A Compact Wireless Foundation Model for Reusable LEO SATCOM Telemetry",
+      "url": "https://ieeexplore.ieee.org/iel8/4200690/5418892/11868051.pdf",
+      "authors": "FMA Khan, FAP de Figueiredo, RAA de Souza… - IEEE Journal of Selected …, 2026",
+      "snippet": "Operational telemetry from low-Earth-orbit (LEO) satellite communication (SATCOM) systems varies across measurement settings, mobility conditions, network environments, and satellite operators, limiting the reuse of task-specific monitoring models under changing conditions. This paper proposes the satellite wireless foundation model (SatWFM) for learning reusable representations from heterogeneous real-world LEO SATCOM telemetry. Measurements from seven …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-30",
+      "q": "Q1",
+      "sjr": 1.45,
+      "qcat": "Atmospheric Science"
+    },
+    {
+      "title": "Opportunities and Risks of Generative AI for Construction Safety: A Responsible Innovation Perspective",
+      "url": "https://journal.uthm.edu.my/index.php/IJSCET/article/download/27546/8589",
+      "authors": "Q Nguyen, BN Nguyen, HN Le, DL Le - International Journal of Sustainable …, 2026",
+      "snippet": "Generative artificial intelligence (GenAI) may extend construction safety systems beyond task-specific detection towards multimodal interpretation, safety communication, documentation, training and decision support. Yet adoption in safety-critical settings raises reliability, workforce, governance and accountability concerns. This review develops a responsible deployment framework through a structured conceptual review of construction safety, GenAI, human-AI interaction and …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-30",
+      "q": "Q1",
+      "sjr": 1.3,
+      "qcat": "Geography, Planning and Development"
+    },
+    {
+      "title": "The Exploration of CHATGPT User's Perceived Truth and Information Verification in Controversial Topic",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11839213/",
+      "authors": "V Azzahra, A Luthfia - 2026 International Conference on Intelligent Education …, 2026",
+      "snippet": "With the increasing use of artificial intelligence, ChatGPT has become part of private university students in Jakarta daily information practices, particularly when engaging with sensitive issues. This study aims to explore experiences in using ChatGPT as a source of information, including how trust is formed and how information is evaluated. Using a qualitative approach through in-depth interviews, this study finds that ChatGPT is mainly used as an initial reference rather than a final authority. Trust …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-30",
+      "nr": "na"
+    },
+    {
+      "title": "Adoption of Artificial Intelligence as Support Systems for the Provision of Information Services by Librarians in Federal University Libraries in Northwestern Nigeria",
+      "url": "https://ljisr.net.ng/lis/article/download/135/108",
+      "authors": "U Ojo, S Ridwan, M Esew - Lokoja Journal of Information Science Research, 2026",
+      "snippet": "Artificial intelligence (AI) offers academic libraries opportunities to improve information discovery, reference assistance, research support, and user engagement. However, the availability and adoption of AI technologies vary across academic library environments, particularly in developing countries. This study examined the adoption of AI-based support systems for information service provision in federal university libraries in Northwestern Nigeria. Its objectives were to identify …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-30",
+      "nr": "na"
+    },
+    {
+      "title": "OO design do vício: Sistemas de Resposta Autônoma, engenharia do engajamento e saúde mental sob a ótica do Data Humanism",
+      "url": "https://awari.pro-metrics.org/index.php/a/article/view/157",
+      "authors": "C Manfroi, SFDE Azonnoudo - AWARI, 2026",
+      "snippet": "Objective. To examine how algorithmic design and engagement metrics may contribute to social media addiction and how Data Humanism might help mitigate digital vulnerability and intolerance. Design/Methodology/Approach. This narrative review brings together behavioral research on addiction, the deliberate engineering of “bliss points” in the food and gambling industries, critiques of platform business models, and research on dark patterns and attention capture. It relates these strands …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-30",
+      "nr": "na"
+    },
+    {
+      "title": "Social Deduction Games for LLM Social Skills Improvement",
+      "url": "https://arxiv.org/pdf/2612.36107",
+      "authors": "K Li, B Xu, N Lyu, Y Zhao, B Xie, R Chen, JT Luo… - arXiv preprint arXiv …, 2026",
+      "snippet": "Large language models are increasingly deployed as interactive agents, yet their social ability remains limited: they tend to be overly compliant and struggle with strategic interaction such as negotiation or balanced cooperation. Existing …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2026-12-30",
+      "nr": "na"
+    },
+    {
+      "title": "Hierarchical Trajectory Planning for Autonomous Parking Based on ESDF Map",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11839730/",
+      "authors": "J Chen, B An, F Li, Z Zhao, Q Fang, X Li - 2026 10th CAA International Conference on …, 2026",
+      "snippet": "To address trajectory planning in narrow and unstructured parking environments, this paper proposes an Euclidean Signed Distance Field (ESDF)-based hierarchical iterative planner for autonomous parking. Unlike corridor-based methods, the proposed approach directly formulates differentiable collision constraints from ESDF distance information using a nine-disk vehicle envelope, avoiding explicit corridor construction and enlarging the feasible optimization space. Hybrid A generates the …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-30",
+      "nr": "na"
+    },
+    {
+      "title": "신진연구자 소개",
+      "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE13049566",
+      "authors": "배재형， 소개글 - 고분자 과학과 기술, 2026",
+      "snippet": "배재형 교수는 경희대학교 화학공학과에서 기능성 소재 설계와 적층제조를 접목한 에너지· 환경· 바이오응용 기술을 연구하고 있다. 소재의 조성과 미세구조, 제조 공정을 함께 설계하여 원하는 구조와 기능을구현하는 데 주력한다. 에너지 분야에서는 액상 태양전지와 리튬금속전지를 활용한 에너지 변환· 저장기술을 개발한다. 적층제조를 활용한 연구는 에어로겔과 액체금속 기반의 단열· 방열 소재 개발부터기능성 고분자 소재를 이용한 식물공학 및 생물학적 탄소포집, 생체소재를 활용한 인공조직 …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2026-12-30",
+      "nr": "na"
+    },
     {
       "title": "Hierarchical Semantic Distribution Adaptation for Cross-National Survey Response Prediction",
       "url": "https://arxiv.org/pdf/2612.26457",
@@ -281,148 +417,6 @@
       "q": "Q1",
       "sjr": 2.11,
       "qcat": "Applied Psychology"
-    },
-    {
-      "title": "Five ethical obligations in social media content analysis: a reflexive case analysis of comment data from a Chinese short-video platform",
-      "url": "https://www.tandfonline.com/doi/abs/10.1080/10508422.2026.2784744",
-      "authors": "J Zhang, Y Zhou, L Wang, D Liu, MZAM Zaharim… - Ethics & Behavior, 2026",
-      "snippet": "Researchers routinely analyze comments posted in public online spaces, yet the ethical decisions such studies involve often go unexamined. We conducted a quantitative content analysis of 500 comments posted under health and science videos on a Chinese short video platform, without external ethics review. Reflecting on that study, we identify five obligations, concerning consent, excluded records, intercoder reliability, the platform's ordering of comments, and the choice between …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-28",
-      "q": "Q2",
-      "sjr": 0.64,
-      "qcat": "Psychology (miscellaneous)"
-    },
-    {
-      "title": "子どもの傷害予防のための科学的根拠に基づく研究および啓発活動",
-      "url": "https://www.jstage.jst.go.jp/article/jpeds/130/12/130_26-0303/_article/-char/ja/",
-      "authors": "山中龍宏 - 日本小児科学会雑誌, 2026",
-      "snippet": "抄録 子どもの傷害は予防可能であるが, 注意喚起だけでは十分に減らない. 筆者は約 40 年にわたり, 傷害サーベイランス, 工学的計測, 製品・環境改善, 制度化, 地域実装を通じて傷害予防に取り組んできた. 2016 年には, 傷害を 「変えたいもの」, 年齢・発達などの 「変えられないもの」, 製品・環境・運用などの 「変えられるもの」 に整理し, 操作可能な要因を変える 「変えられる化」 を提示した. 本稿では, その後の 10 年間の展開を, 概念化, データ化, 技術化, 個別化介入, 制度化, 地域実装化という 6 …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-28",
-      "nr": "na"
-    },
-    {
-      "title": "ActRAG: An action-driven iterative retrieval-augmented generation framework for question answering over building regulations",
-      "url": "https://www.sciencedirect.com/science/article/pii/S1474034626013042",
-      "authors": "J Cheng, D Shi, J Aguilar, J Zurada, J Zhang - Advanced Engineering Informatics, 2027",
-      "snippet": "Question answering (QA) over building regulations is a typical knowledge-intensive task. Its core lies in accurately locating clause evidence, understanding regulatory constraint relationships, and generating traceable answers. Although existing retrieval-augmented generation (RAG) methods can partially mitigate the hallucination problem in large language models, they mostly assume that the initial retrieval results are sufficient to support the final answer. Regulatory cross …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-28",
-      "q": "Q1",
-      "sjr": 2.02,
-      "qcat": "Artificial Intelligence"
-    },
-    {
-      "title": "Fabrication route selection for hot-melt-extruded oral dosage forms",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0378517326012664",
-      "authors": "F Ebrahimi, H Xu, K Gong, I Major - International Journal of Pharmaceutics, 2026",
-      "snippet": "Hot-melt extrusion (HME) can produce drug-loaded thermoplastic intermediates for oral dosage-form fabrication, either as characterised amorphous solid dispersions (ASDs) or as other melt-processable matrices. The need to preserve an amorphous drug state, where intended, is only one of several constraints on downstream manufacture. This critical narrative review compares fused filament fabrication (FFF), screw-fed material extrusion (including droplet deposition modelling, DDM), injection …",
-      "kind": "Citation",
-      "scholar": "Min-Soo Kim",
-      "date": "2026-12-28",
-      "q": "Q1",
-      "sjr": 0.98,
-      "qcat": "Pharmaceutical Science"
-    },
-    {
-      "title": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
-      "url": "https://arxiv.org/pdf/2612.36631",
-      "authors": "Z Li, J Liao, H Guo, C Wang, X Zhao - arXiv preprint arXiv:2612.36631, 2026",
-      "snippet": "LLM social simulators are used to anticipate how an online crowd reacts to a rumour. In real rumour events, the share of doubting comments can snowball from low to high, a rise often started by habitual skeptics (users who doubted in earlier events). Compared with the same real users, LLMs given a profile flatten the doubt gap between habitual skeptics and others, while those reading past comments caricature it. Simulated crowds doubt too early, damping the snowball or overshooting it once …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-27",
-      "nr": "na"
-    },
-    {
-      "title": "Evaluating, Isolating, and Calibrating Artificial Intelligence Roles in Psychological Research: A Practical Diagnostic Framework",
-      "url": "https://osf.io/preprints/psyarxiv/pze25",
-      "authors": "Z Wang - 2026",
-      "snippet": "Artificial intelligence (AI) tools, including generative large language models (LLMs), text-embedding models, and natural language inference (NLI) models, are increasingly used across psychological research. Researchers use these tools to generate test items and experimental stimuli, estimate pre-data item correlations, simulate participant responses, and grade open-ended text. Although recent tutorials explain how to implement these methods, researchers still need an accessible …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-27",
-      "nr": "na"
-    },
-    {
-      "title": "Position: Persistent AI Agents Require Representational Consent Beyond Memory Permission",
-      "url": "https://dl.acm.org/doi/pdf/10.1145/3798063.3837405",
-      "authors": "S Zhang, W Zhao, Y Gu, F Lei, W Zhou, X Xu, O Metatla - Companion of the 2026 …, 2026",
-      "snippet": "Persistent Artificial Intelligence (AI) agents combine long-term memory, multimodal sensing, personalization, and tool use. These capabilities can transform personal traces into user-attributable representations, from inferred traits and expressive styles to delegated actions. Existing controls mainly govern data collection, access, retention, and disclosure, but they say less about when personal traces may become AI-generated outputs or actions that stand in for a person. We refer to this …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-27",
-      "nr": "na"
-    },
-    {
-      "title": "Understanding the Correspondence Between Large Language Model Outputs and Human Responses: A Systematic Review",
-      "url": "https://etthosjournal.com/publications/vol-1-issue-1/10-correspondence-large-language-model-outputs-human-responses.pdf",
-      "authors": "G Ranga, V Anand - Psychology, 2026",
-      "snippet": "Large language models (LLMs) are proposed as low-cost stand-ins for human participants, but evidence on when their output corresponds to human data is dispersed and seldom organized by the level at which correspondence is claimed. This review aimed to synthesize empirical evaluations of LLMs as surrogate respondents in psychological and survey research by the level of correspondence tested (aggregate pattern, magnitude and distribution, individual-level and structural …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-27",
-      "q": "Q4",
-      "sjr": 0.17,
-      "qcat": "Psychology (miscellaneous)"
-    },
-    {
-      "title": "VA 평가에서 사용자와 관찰자 간 차이 연구",
-      "url": "https://s-space.snu.ac.kr/bitstream/10371/241913/1/000000198550.pdf",
-      "authors": "장현수 - 2026",
-      "snippet": "VA 의 사용자 경험을 평가하는 것은 에이전트의 설계와 개선을 위해 필수적이다. 사용자 경험 평가는 사용자가 자신의 경험을 토대로 직접 평가하는 사용자 평가와, 상호작용 로그를 바탕으로 외부 평가자가 그 경험의 질을 추론하는 관찰자 평가가 있다. 사용자 평가가 사용자 경험을 가장 직접적으로 포착하는 평가 방식이지만, 비용과 시간의 제약으로 로그 기반 관찰자 평가가 널리 활용되어 왔다. 그러나 사용자 평가와 관찰자 평가 간에는 불일치가 존재하기 때문에, 관찰자 평가는 사용자 평가와 언제나 같은 …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-27",
-      "nr": "na"
-    },
-    {
-      "title": "Knowledge-certainty diversity predicts human-human and human-AI open-ended discussion synergy and reveals pure-AI discussion shortfalls",
-      "url": "https://www.nature.com/articles/s44387-026-00185-0_reference.pdf",
-      "authors": "T Sheffer, A Miron, A Sklar, Y Dover, A Goldstein - npj Artificial Intelligence, 2026",
-      "snippet": "Conversations transform individual knowledge into collective insight, enabling collaborators to solve problems more accurately than they could alone. Whether dialogs among large language models (LLMs) can replicate the synergistic gains observed in human discussion remains unclear. We systematically compared four interaction settings, LLM–LLM pairs, LLM trios, human trios, and human–LLM pairs, using validated medical multiple‑choice questions. Agents answered individually …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-27",
-      "nr": "na"
-    },
-    {
-      "title": "The politics of HCI: Concepts from political science",
-      "url": "https://www.sciencedirect.com/science/article/pii/S1071581926002806",
-      "authors": "M Nelimarkka, B Brown - International Journal of Human-Computer Studies, 2026",
-      "snippet": "Human-computer interaction has become increasingly involved in political questions, from platform regulation and algorithmic accountability to the design of civic and governmental systems. Yet the field's engagement with politics has developed largely from within, drawing chiefly on sociology, science and technology studies, and critical theory, while political science itself has remained mostly absent. This paper argues that political science offers many conceptual resources that HCI can …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-27",
-      "q": "Q3",
-      "sjr": 0.26,
-      "qcat": "Political Science and International Relations"
-    },
-    {
-      "title": "De sorpresa a frustración: Emociones de estudiantes en la interacción diseño–IAGen",
-      "url": "https://revistas.udd.cl/index.php/BDI/en/article/view/1723",
-      "authors": "V Sattele, T Martínez, JC Ortiz - Base Diseño e Innovación, 2026",
-      "snippet": "El efecto del uso constante de la inteligencia artificial generativa (IAGen) en los procesos creativos de diseño es un campo de interés para la investigación. El presente artículo aborda el tema de la afectividad en torno a la interacción con estas herramientas, en particular las emociones experimentadas al usarlas y su influencia sobre el proceso creativo en un grupo de estudiantes de diseño industrial. Se realizó un estudio exploratorio con 22 alumnos de nivel licenciatura, documentando …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-27",
-      "nr": "na"
-    },
-    {
-      "title": "S12OpenBuilding: Global Building Mapping via Sen2DINOv3, a Parameter-Efficient Adaptation of DINOv3 to Sentinel-2 Imagery",
-      "url": "https://www.mdpi.com/2072-4292/19/1/4",
-      "authors": "M Golkar Amoli, M Hasanlou, M Panahi - Remote Sensing, 2027",
-      "snippet": "Large-scale mapping of building presence and spatial distribution is essential for urban planning, land-use monitoring, and environmental management. Freely available Sentinel-2 imagery provides an opportunity for frequent and large-area building mapping; however, its medium spatial resolution, mixed-pixel effects, and the scarcity of geographically diverse training data pose substantial challenges. Rather than recovering the precise geometries of individual buildings, this study …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-27",
-      "q": "Q1",
-      "sjr": 1.01,
-      "qcat": "Earth and Planetary Sciences (miscellaneous)"
     }
   ]
 }
