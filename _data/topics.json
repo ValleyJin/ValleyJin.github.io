@@ -543,7 +543,45 @@
     {
       "topic": "NeurIPS",
       "query": "s2:NeurIPS",
-      "papers": []
+      "papers": [
+        {
+          "title": "Inferring stochastic dynamics with growth from cross-sectional data",
+          "authors": "Zhang, S., Maddu, S., Qiu, X., & Chardès, V.",
+          "year": 2025,
+          "venue": "Neural Information Processing Systems",
+          "url": "https://doi.org/10.48550/arXiv.2505.13197",
+          "cites": 6,
+          "crank": "A*"
+        },
+        {
+          "title": "Information-theoretic Generalization Analysis for Expected Calibration Error",
+          "authors": "Futami, F., & Fujisawa, M.",
+          "year": 2024,
+          "venue": "Neural Information Processing Systems",
+          "url": "https://doi.org/10.48550/arXiv.2405.15709",
+          "cites": 29,
+          "crank": "A*"
+        },
+        {
+          "title": "LeMiCa: Lexicographic Minimax Path Caching for Efficient Diffusion-Based Video Generation",
+          "authors": "Gao, H., Chen, P., Shi, F., Tan, C., Liu, Z., Zhao, F., et al.",
+          "year": 2025,
+          "venue": "Neural Information Processing Systems",
+          "url": "https://doi.org/10.48550/arXiv.2511.00090",
+          "cites": 18,
+          "crank": "A*"
+        },
+        {
+          "title": "Let LRMs Break Free from Overthinking via Self-Braking Tuning",
+          "authors": "Zhao, H., Yan, Y., Shen, Y., Xu, H., Zhang, W., Song, K., et al.",
+          "year": 2025,
+          "venue": "Neural Information Processing Systems",
+          "url": "https://doi.org/10.52202/085713-0069",
+          "cites": 34,
+          "crank": "A*"
+        }
+      ],
+      "count": 10112
     },
     {
       "topic": "ICML",
@@ -685,45 +723,7 @@
     {
       "topic": "AAAI",
       "query": "s2:AAAI",
-      "papers": [
-        {
-          "title": "Designing Ambiguity Sets for Distributionally Robust Optimization Using Structural Causal Optimal Transport",
-          "authors": "Ehyaei, A., Farnadi, G., & Samadi, S.",
-          "year": 2025,
-          "venue": "AAAI Conference on Artificial Intelligence",
-          "url": "https://doi.org/10.1609/aaai.v39i16.33808",
-          "cites": 2,
-          "crank": "A*"
-        },
-        {
-          "title": "Automating the Expansion of Instrument Typicals in Piping and Instrumentation Diagrams (P&IDs)",
-          "authors": "Shteriyanov, V., Dzhusupova, R., Bosch, J., & Olsson, H.",
-          "year": 2025,
-          "venue": "AAAI Conference on Artificial Intelligence",
-          "url": "https://doi.org/10.1609/aaai.v39i28.35155",
-          "cites": 7,
-          "crank": "A*"
-        },
-        {
-          "title": "Restabilizing Diffusion Models with Predictive Noise Fusion Strategy for Image Super-Resolution",
-          "authors": "Jiang, L., Guo, Y., Xu, B., Pan, H., Cao, J., Li, W., et al.",
-          "year": 2025,
-          "venue": "AAAI Conference on Artificial Intelligence",
-          "url": "https://doi.org/10.1609/aaai.v39i4.32421",
-          "cites": 0,
-          "crank": "A*"
-        },
-        {
-          "title": "RENEW: Risk- and Energy-Aware Navigation in Dynamic Waterways",
-          "authors": "Jeong, M., & Li, A. Q.",
-          "year": 2026,
-          "venue": "AAAI Conference on Artificial Intelligence",
-          "url": "https://doi.org/10.48550/arXiv.2601.16424",
-          "cites": 0,
-          "crank": "A*"
-        }
-      ],
-      "count": 9881
+      "papers": []
     },
     {
       "topic": "IJCAI",
@@ -771,45 +771,7 @@
     {
       "topic": "ACL",
       "query": "s2:ACL",
-      "papers": [
-        {
-          "title": "From Information to Insight: Leveraging LLMs for Open Aspect-Based Educational Summarization",
-          "authors": "Zhong, Y., & Litman, D.",
-          "year": 2025,
-          "venue": "Annual Meeting of the Association for Computational Linguistics",
-          "url": "https://doi.org/10.18653/v1/2025.acl-long.95",
-          "cites": 3,
-          "crank": "A*"
-        },
-        {
-          "title": "QualiSpeech: A Speech Quality Assessment Dataset with Natural Language Reasoning and Descriptions",
-          "authors": "Wang, S., Yu, W., Chen, X., Tian, X., Zhang, J., Lu, L., et al.",
-          "year": 2025,
-          "venue": "Annual Meeting of the Association for Computational Linguistics",
-          "url": "https://doi.org/10.48550/arXiv.2503.20290",
-          "cites": 43,
-          "crank": "A*"
-        },
-        {
-          "title": "AlignMMBench: Evaluating Chinese Multimodal Alignment in Large Vision-Language Models",
-          "authors": "Wu, Y., Yu, W., Cheng, Y., Wang, Y., Zhang, X., Xu, J., et al.",
-          "year": 2024,
-          "venue": "Annual Meeting of the Association for Computational Linguistics",
-          "url": "https://doi.org/10.48550/arXiv.2406.09295",
-          "cites": 10,
-          "crank": "A*"
-        },
-        {
-          "title": "MedScore: Generalizable Factuality Evaluation of Open-ended Long-form Medical Answers by Domain-adapted Claim Decomposition and Verification",
-          "authors": "Huang, H., DeLucia, A., Tiyyala, V. M., & Dredze, M.",
-          "year": 2025,
-          "venue": "Annual Meeting of the Association for Computational Linguistics",
-          "url": "https://doi.org/10.18653/v1/2026.findings-acl.693",
-          "cites": 8,
-          "crank": "A*"
-        }
-      ],
-      "count": 9867
+      "papers": []
     },
     {
       "topic": "EMNLP",
