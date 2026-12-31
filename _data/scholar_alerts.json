@@ -1,7 +1,149 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "source": "Google Scholar alerts (email)",
   "items": [
+    {
+      "title": "LLM-powered data agents: A comprehensive survey on large language models for data mining and analytics",
+      "url": "https://www.sciopen.com/local/article_pdf/10.26599/BDMA.2026.9020044.pdf",
+      "authors": "Z Ma, F Zhang, H Su, Y Ao, Z Cao, Y Li, X Hu, Y Lin… - Big Data Mining and …, 2026",
+      "snippet": "Abstract Large Language Models (LLMs) increasingly support data management and analytics, yet “data agent” is often applied to ordinary models, retrievers, and query generators. We define an LLM-powered data agent as a goal-directed system that maintains state, plans data actions, invokes tools, observes grounded feedback, and can verify, revise, recover, or terminate. Using a search protocol with a July 31, 2026 cutoff, we analyze 205 retained research records separately from 25 pre-2020 …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2027-01-01",
+      "q": "Q1",
+      "sjr": 1.46,
+      "qcat": "Artificial Intelligence"
+    },
+    {
+      "title": "When a Source Changes: Correcting Agent Memory and Validating Delegated Results",
+      "url": "https://raw.githubusercontent.com/harshnagoriya/agent-memory-replay/d9c8883f973bd6bbde73ad458dd6415fdbae2a79/paper/source_changes-public.pdf",
+      "authors": "HS Nagoriya, SC Mallampati - manuscript submitted to Autonomous Agents and Multi …, 2026",
+      "snippet": "Correcting an observation in an agent's memory can leave an obsolete claim in a summary or in the hands of a worker preparing an action. We study both failures in an in-memory implementation that tracks dependencies at the level of source fields and derived units. When a worker returns, the receiver checks its input generations, current permissions, ownership token, and request key. In 480 scripted scenarios with complete dependencies, both item-level and unit-level tracking prevented stale …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2027-01-01",
+      "nr": "na"
+    },
+    {
+      "title": "From generative assistant to critical interlocutor: how the role of generative AI shapes critical thinking disposition in higher arts education–a randomized controlled trial",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1926078/full",
+      "authors": "X Wang, H Liu, W Zhen - Frontiers in Psychology, 2026",
+      "snippet": "Background Generative artificial intelligence (GenAI) is embedded in arts and design education, and studies report that it can support students' critical thinking. Tool-like use, however, encourages cognitive offloading and may erode it, whereas dialogic, inquiry-oriented use supports it. This study compared two GenAI role configurations within an authentic arts workshop. Methods Seventy-one undergraduate arts and design students were randomly assigned to a Generative-Assistant condition …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2027-01-01",
+      "q": "Q1",
+      "sjr": 0.94,
+      "qcat": "Psychology (miscellaneous)"
+    },
+    {
+      "title": "“I Do Say Things Much More Literally”: An Empirical Study of How LLMs Evaluate Autistic Communication Styles",
+      "url": "https://rukhshan23.github.io/chi27.pdf",
+      "authors": "H RUKHSHAN, H HAROON, W KRITZER - 2026",
+      "snippet": "Authors' Contact Information: Rukhshan Haroon, Computer Science, Tufts University, MA, United States, rukhshan. haroon@ tufts. edu; Haisum Haroon, Computer Science, Information Technology University, Lahore, Pakistan; Wren Kritzer, Psychology, Tufts University, MA, United States; Jaylin Herskovitz, Computer Science, Tufts University, MA, United States; Fahad Dogar, Computer Science, Tufts University, MA, United States.",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2027-01-01",
+      "nr": "na"
+    },
+    {
+      "title": "Social Intelligence: Definition, Clarification, Criteria, and Boundaries",
+      "url": "https://yuyuguilab.github.io/papers/social-intelligence/paper.pdf",
+      "authors": "Y Yu",
+      "snippet": "Social intelligence in large models is reported in two ways. In tests, five frontier models align with expert gold rankings better than human participants do, while on another benchmark the best model stays below 82% even when the relevant norm is supplied; in conversation, a model instructed to adopt a humanlike persona is judged human by most interrogators in a three-party Turing test. This paper argues that these are two different things: the first depends on how a test is scored, the second …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2027-01-01",
+      "nr": "na"
+    },
+    {
+      "title": "Нейро-байесовская архитектура в экономическом моделировании: преодоление ограничений агентных систем через интеграцию скрытых переменных",
+      "url": "https://romankurnovskii.com/articles/2026-10-neyro-bayesovskaya-arhitektura-v-ekonomicheskom-modelirovanii.pdf",
+      "authors": "РМ Курновский, ЕА Великородная - Journal of Monetary Economics and …, 2026",
+      "snippet": "Целью настоящего исследования является повышение точности прогнозирования страховых рисков на мультимодальных данных. В условиях современной цифровой экономики и экспоненциального роста объемов неструктурированных данных наблюдается парадокс автоматизации: несмотря на увеличение вычислительных мощностей, решения на базе агентного искусственного интеллекта (Agentic AI) демонстрируют снижение …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2027-01-01",
+      "q": "Q1",
+      "sjr": 6.26,
+      "qcat": "Economics and Econometrics"
+    },
+    {
+      "title": "Frontier Autolab",
+      "url": "https://cygnuxlabs.com/papers/frontier-autolab-v2-paper.pdf",
+      "authors": "B Ghosh",
+      "snippet": "AI agents can research and build for hours; the hard part is trusting what they hand back. Frontier Autolab is an open-source organization of AI agents, sixteen roles and two outside judges, that turns a goal into a researched, judged and built startup, or a checked answer to one question. Its design rule is that roles never record anything themselves. An engine runs every tool and is the only writer of the lab's hash-chained record, and every claim a role makes names its evidence",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2027-01-01",
+      "nr": "na"
+    },
+    {
+      "title": "Spatially Anchored Multimodal Large Language Models with Multi-Channel Inputs for Structured Traffic Semantic Understanding",
+      "url": "https://www.sciopen.com/local/article_pdf/10.26599/COMMTR.2026.9640079.pdf",
+      "authors": "S Liu, Z Pu, P Liu - Communications in Transportation Research, 2026",
+      "snippet": "Traffic semantic understanding includes not only identifying traffic participants but also recognizing their corresponding spatial relations and overall conditions of a scene. Benefiting from extensive vision-language pretraining as well as strong visual description capabilities, multimodal large language models (MLLMs) have been widely used in traffic semantic understanding. However, the outputs of existing traffic-oriented MLLMs often lack clearly defined semantic structure, while existing …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2027-01-01",
+      "q": "Q1",
+      "sjr": 1.97,
+      "qcat": "Control and Systems Engineering"
+    },
+    {
+      "title": "Governing the human context gap in intelligent social network analysis: a human-centered framework for AI-driven systems",
+      "url": "https://www.frontiersin.org/journals/sociology/articles/10.3389/fsoc.2026.2010920/pdf",
+      "authors": "R Abdallah, A Sno - Frontiers in Sociology, 2026",
+      "snippet": "Intelligent systems now sit at the analytical core of social network research and practice. Sentiment and sarcasm classifiers, misinformation and coordination detectors, recommender and moderation engines, community detection and centrality pipelines, multimodal graph reasoners, and large language model (LLM) workflows return interpretations rather than measurements, at volumes no manual procedure can reach. Analytical throughput, however, is not interpretive validity. This …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2027-01-01",
+      "q": "Q1",
+      "sjr": 0.75,
+      "qcat": "Social Sciences (miscellaneous)"
+    },
+    {
+      "title": "S12OpenBuilding: Global Building Mapping via Sen2DINOv3, a Parameter-Efficient Adaptation of DINOv3 to Sentinel-2 Imagery",
+      "url": "https://www.researchgate.net/profile/Mahdi-Hasanlou/publication/419879560_S12OpenBuilding_Global_Building_Mapping_via_Sen2DINOv3_a_Parameter-Efficient_Adaptation_of_DINOv3_to_Sentinel-2_Imagery/links/6b30d3708a46a74b20bb347f/S12OpenBuilding-Global-Building-Mapping-via-Sen2DINOv3-a-Parameter-Efficient-Adaptation-of-DINOv3-to-Sentinel-2-Imagery.pdf",
+      "authors": "MG Amoli, M Hasanlou, M Panahi - 2026",
+      "snippet": "Large-scale mapping of building presence and spatial distribution is essential for urban planning, land-use monitoring, and environmental management. Freely available Sentinel-2 imagery provides an opportunity for frequent and large-area building mapping; however, its medium spatial resolution, mixed-pixel effects, and the scarcity of geographically diverse training data pose substantial challenges. Rather than recovering the precise geometries of individual buildings, this study …",
+      "kind": "Citation",
+      "scholar": "Joon Sung Park",
+      "date": "2027-01-01",
+      "nr": "na"
+    },
+    {
+      "title": "The Median Has No Edge Cases: An Evidence Map for Synthetic Users in UX Research",
+      "url": "https://dl.gi.de/bitstreams/94785a81-77c6-41a1-9e7f-447a352b7ab0/download",
+      "authors": "A Hinderks - Mensch und Computer 2026-Tagungsband, 2026",
+      "snippet": "Large language models (LLMs) are marketed as “synthetic users”: simulated research participants that promise user insights without recruiting humans. The empirical literature on this idea looks contradictory. Some studies report close …",
+      "kind": "Related",
+      "scholar": "Joon Sung Park",
+      "date": "2027-01-01",
+      "nr": "na"
+    },
+    {
+      "title": "Ischemic stroke in the oldest old: pathophysiology, clinical characteristics, and treatment strategies",
+      "url": "https://www.e-jgn.org/upload/pdf/jgn-2026-00269.pdf",
+      "authors": "DE Jeong, SW Ha - 2026",
+      "snippet": "Patients aged 85 years or older represent the fastest-growing segment of Korea's acute ischemic stroke population, yet remain underrepresented in reperfusion trials. Cumulative vascular aging—endothelial dysfunction, arterial stiffening, cerebral small vessel disease, cellular senescence, blood-brain barrier leakage, and pial collateral rarefaction—along with atrial remodeling renders the oldest old brain vulnerable to rapid infarct growth, a narrower therapeutic window, and hemorrhagic …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2027-01-01",
+      "nr": "na"
+    },
+    {
+      "title": "Smoothed Boundary Distance Loss Function for Enhancing Character Extraction from High-Resolution Scans of Historical Documents",
+      "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE13015420",
+      "authors": "WS Lee, M Ahmed, KS Choi - IEIE Transactions on Smart Processing & Computing, 2026",
+      "snippet": "This paper introduces a novel loss function, the smoothed boundary distance loss, designed to enhance character segmentation in high-resolution scans of old printed documents. Our method calculates deviation between the boundary of predicted character strokes and the counterpart of the ground truth strokes. Diverging from traditional Euclidean distance metrics, our approach determines the deviation indirectly utilizing boundary pixel value difference over a Gaussian smoothed version …",
+      "kind": "Citation",
+      "scholar": "Min-Soo Kim",
+      "date": "2027-01-01",
+      "q": "Q3",
+      "sjr": 0.23,
+      "qcat": "Electrical and Electronic Engineering"
+    },
     {
       "title": "Archival AURA: Grounding Metaverse Agents in Interpretable Behavioral Memory",
       "url": "https://ieeexplore.ieee.org/abstract/document/11841428/",
@@ -149,16 +291,6 @@
       "nr": "na"
     },
     {
-      "title": "The Median Has No Edge Cases: An Evidence Map for Synthetic Users in UX Research",
-      "url": "https://dl.gi.de/bitstreams/94785a81-77c6-41a1-9e7f-447a352b7ab0/download",
-      "authors": "A Hinderks - Mensch und Computer 2026-Tagungsband, 2026",
-      "snippet": "Large language models (LLMs) are marketed as “synthetic users”: simulated research participants that promise user insights without recruiting humans. The empirical literature on this idea looks contradictory. Some studies report close …",
-      "kind": "Related",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-29",
-      "nr": "na"
-    },
-    {
       "title": "Too Regular to Trust: Evaluating LLM-Generated Survey Microdata",
       "url": "https://ipeirotis.org/papers/too-regular-to-trust-wits2026.pdf",
       "authors": "I Triantafyllopoulos, P Ipeirotis - Workshop on Information Technology and Systems, 2026",
@@ -293,130 +425,6 @@
       "scholar": "Joon Sung Park",
       "date": "2026-12-29",
       "nr": "na"
-    },
-    {
-      "title": "LLM Personas as Creative Partners: How Synthetic Stakeholder Roles Shape Video-Based Ideation",
-      "url": "https://arxiv.org/pdf/2612.40674",
-      "authors": "T He, Y Hu, R Jöres, E Niforatos, G Kortuem - arXiv preprint arXiv:2612.40674, 2026",
-      "snippet": "Large Language Models (LLMs) are increasingly used to support video-based ideation, yet little is known about how the conversational role an LLM adopts shapes that support. In a between-subjects experiment with 40 design practitioners, we compared three conditions: the Bus Driver role, representing a stakeholder persona, the Colleague role, representing a co-designer persona, and a generic Baseline. While the role-specific conditions generated more relevant and realistic ideas than …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-29",
-      "nr": "na"
-    },
-    {
-      "title": "The Divided Companion",
-      "url": "https://steven.kleynenberg.com/papers/divided-companion-preprint-v3-1.pdf",
-      "authors": "S Kleynenberg - 2026",
-      "snippet": "A personal AI assistant presents as one continuing interlocutor across web, messaging, and device channels, yet its accessible state may be partitioned by surface. We examine a measured incident in which a daily WhatsApp countdown announced that its period had ended while continuing to recur, and a web session reported no scheduled items under any status. The contradiction is intelligible once the composite agent is decomposed into model, context, host, identity binding, tools …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-29",
-      "nr": "na"
-    },
-    {
-      "title": "Satellite-Based Urban Feature Segmentation with an Urban Development Indicator",
-      "url": "https://www.mdpi.com/2071-1050/19/1/142",
-      "authors": "M Katby, M Alfarhood - Sustainability, 2027",
-      "snippet": "Keeping urban information up to date is particularly challenging in rapidly developing cities such as Riyadh. Information on green spaces, public facilities, undeveloped land, and active construction helps urban planners understand how different districts are evolving. Gathering these details through field surveys, however, takes considerable time and effort. In this study, we use high-resolution satellite imagery to segment four urban features in Riyadh: mosques, gardens, raw …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-29",
-      "nr": "na"
-    },
-    {
-      "title": "Agentic Control Towers: Multi Agent LLM RL Orchestration for Autonomous and Resilient Supply Chains",
-      "url": "https://www.igi-global.com/chapter/agentic-control-towers/398456",
-      "authors": "A Awad, D Alahmari - Accelerating logistics through generative AI, digital …, 2026",
-      "snippet": "Supply chains exist today under chronic volatility, uncertainty, complexity, and ambiguity. Batch based planning and decision rights fragmentation render companies sluggish to detect disruption and costly to rebound. This paper develops an integrated concept—Agentic Control Towers (ACTs) which combines large language model (LLM) agents, multi agent reinforcement learning (MARL), and digital supply chain twins to provide closed loop, explainable autonomy for plan …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-29",
-      "nr": "na"
-    },
-    {
-      "title": "Toward Valid Evaluation of Distributional Pluralism in Language Models",
-      "url": "https://xingchen-sha.com/files/pluralism_evaluation.pdf",
-      "authors": "X Sha, NT Thach, H Chan - Unpublished manuscript, 2026",
-      "snippet": "Abstract Language models are increasingly used to simulate survey respondents and are expected to exhibit distributional pluralism, ie, to faithfully reflect human answer distributions. Many benchmarks assess this property using token probabilities, which requires choosing the answer string, prompt format, and aggregation rule. We call these choices the scoring method and ask when it yields a valid measurement. Across 15 pairs of fine-tuned and base models and 2,038 items …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-28",
-      "nr": "na"
-    },
-    {
-      "title": "Guidelines for Using LLM-Based Personas in Automated Evaluation: Lessons from 27 Human-Centered Datasets",
-      "url": "https://arxiv.org/pdf/2612.39256",
-      "authors": "M Zhong, J Fogarty, JO Wobbrock - arXiv preprint arXiv:2612.39256, 2026",
-      "snippet": "LLM personas are increasingly used in human-centered evaluation tasks, including user experience and accessibility evaluation, yet their effectiveness across tasks remains under-explored. There is especially strong concern when LLMs are used to represent people with different needs and lived experiences. We surveyed and analyzed 27 open datasets to investigate:(1) when to use persona-based prompting,(2) how to utilize a person's history, and (3) how to estimate a group's …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-28",
-      "nr": "na"
-    },
-    {
-      "title": "Beyond Surface Alignment:: Exposing Cultural Homogenization in LLM‐Based Trust Simulation",
-      "url": "https://dl.acm.org/doi/abs/10.1002/pra2.70039",
-      "authors": "C Lin, Y Zhou, Z Jiang - Proceedings of the Association for Information Science …, 2026",
-      "snippet": "Surveys are a primary source of data across the social sciences, yet traditional fieldwork is costly and slow. Large language models (LLMs) have thus attracted growing interest as synthetic survey respondents. Supervised fine‐tuning (SFT) is widely adopted to align LLMs with real survey responses, and prior studies report substantial gains. But do these gains reflect genuine cross‐cultural alignment? We evaluate LLM‐simulated trust patterns across 65 countries using 13 trust variables …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-28",
-      "nr": "na"
-    },
-    {
-      "title": "CULTIVATING CULTURAL INTUITION: USING GENERATIVE AI TO SIMULATE REAL-WORLD SOCIOLINGUISTIC SCENARIOS",
-      "url": "http://elib.mitso.by/bitstream/edoc/7421/1/%D0%A3%D1%87%D0%B5%D0%BD%D1%8B%D0%B5%20%D0%B1%D1%83%D0%B4%D1%83%D1%89%D0%B5%D0%B3%D0%BE_2026_.pdf#page=1481",
-      "authors": "A Yerikkyzy, ST Alpysbayeva - … университета «МИТСО»(протокол от 09.10. 2026 № …",
-      "snippet": "One of the most persistent issues in language teaching is the disconnect between understanding a culture and navigating it in real life. Students can remember that English professional culture often values politeness and subtle communication, while French workplace feedback can be more direct and open to debate, yet still feel completely lost when these differences appear in a real conversation with native speakers. This article explores whether generative AI can help close that gap–not by …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-28",
-      "nr": "na"
-    },
-    {
-      "title": "Dual-Process Knowledge Evolution for large language model-driven task planning in multiple Unmanned Aerial Vehicle systems",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0952197626032884",
-      "authors": "H Yu, B Wang, Y Niu, K Miao, M Wang, C Wang - Engineering Applications of …, 2027",
-      "snippet": "Although large language models (LLMs) show potential for multiple Unmanned Aerial Vehicle (UAV) task planning, their direct deployment is constrained by the lack of physical feasibility in generated plans, high online reasoning latency, and limited reuse of constraints learned from historical failures. Safety-critical multi-UAV missions require planners that can respond quickly to dynamic environments, respect flight dynamics and energy limits, and reuse operational experience from …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-28",
-      "q": "Q1",
-      "sjr": 1.9,
-      "qcat": "Chemical Engineering (miscellaneous)"
-    },
-    {
-      "title": "Emotional “Noise” in AI-Attributed News Narratives: A Simulation-Based Study of Narrative Style, Source Disclosure, Credibility, and Public Trust",
-      "url": "https://gpijournal.com/index.php/bakato/article/download/967/817",
-      "authors": "C Liana, H Neladafa - Bridging Academic Knowledge and Transformative …, 2026",
-      "snippet": "Generative artificial intelligence (AI) is increasingly used to draft news, and such systems often add affective language that the reported facts do not warrant. This article conceptualises that surplus affect as emotional “noise” and examines whether it lowers news credibility and public trust, and whether AI source disclosure amplifies the effect. Because no human participants were recruited, the study is a simulation-based methodological demonstration. A synthetic dataset of 360 respondents was …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-28",
-      "nr": "na"
-    },
-    {
-      "title": "The predictability of human lives",
-      "url": "https://www.researchsquare.com/article/rs-11728055/latest.pdf",
-      "authors": "S Lehmann, M Odgaard, M Nielsen, L Mortensen… - 2026",
-      "snippet": "Whether events in a human life can be predicted, and how far ahead, is a question across the social and health sciences whose answer shapes how societies allocate care, support and opportunity. Attempts to predict life outcomes at scale have largely been disappointing. Beyond irreducible randomness, prediction fails because data and models fall short, and prediction error alone cannot tell what part of the remainder is randomness. Prior studies drew on a fraction of the data that exists …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-28",
-      "nr": "na"
-    },
-    {
-      "title": "The algorithmic mirror: Impact of Generative AI interventions and interactions on eating disorder and body dysmorphic disorder in adolescents–a scoping review",
-      "url": "https://www.sciencedirect.com/science/article/pii/S1740144526002238",
-      "authors": "L Veerakumar, S Vetrivelan, I Krug - Body Image, 2027",
-      "snippet": "Generative artificial intelligence (GenAI), including text-based chatbots and image filters, is increasingly embedded in adolescents' daily lives. Unlike traditional social media, these tools actively co-construct appearance ideals and deliver personalized interactions, introducing new clinical challenges relevant to eating disorders (EDs), body image concerns, body dysmorphic disorders (BDDs), and muscle dysmorphia (MD). This scoping review mapped current evidence on the impact of GenAI on ED …",
-      "kind": "Citation",
-      "scholar": "Joon Sung Park",
-      "date": "2026-12-28",
-      "q": "Q1",
-      "sjr": 2.11,
-      "qcat": "Applied Psychology"
     }
   ]
 }
