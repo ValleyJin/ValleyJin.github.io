@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "source": "arXiv + OpenAlex + Semantic Scholar",
   "topics": {
     "Deep persona": {
@@ -72,7 +72,7 @@
           "venue": "arXiv",
           "topic": "Deep persona",
           "arxiv": "2512.06688",
-          "cites": 158,
+          "cites": 159,
           "key": true,
           "nr": "na"
         },
@@ -122,7 +122,7 @@
           "venue": "arXiv",
           "topic": "Deep persona",
           "arxiv": "2504.10886",
-          "cites": 18,
+          "cites": 19,
           "key": true,
           "nr": "na"
         },
@@ -140,6 +140,20 @@
         }
       ],
       "citing": [
+        {
+          "title": "When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory",
+          "authors": "B Huang, Z Li, H Xie",
+          "year": 2026,
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.50226",
+          "cites": 0,
+          "pubdate": "2026-12-31",
+          "arxiv": "2612.50226",
+          "doi": null,
+          "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
+          "first_seen": "2027-01-01",
+          "nr": "na"
+        },
         {
           "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
           "authors": "W Watson, N Cho",
@@ -183,15 +197,15 @@
           "nr": "na"
         },
         {
-          "title": "Narrow Neurons Mediate Broad Misalignments",
+          "title": "Narrow Neurons Mediate Broad Misalignment",
           "authors": "Y Li, H Wu, K He, et al.",
           "year": 2026,
-          "venue": "arXiv",
+          "venue": "Research Square",
           "url": "https://arxiv.org/abs/2612.41736",
           "cites": 0,
           "pubdate": "2026-12-25",
           "arxiv": "2612.41736",
-          "doi": null,
+          "doi": "10.21203/rs.3.rs-12240813/v1",
           "cited_key": "Persona Features Control Emergent Misalignment",
           "first_seen": "2026-12-29",
           "nr": "na"
@@ -398,7 +412,7 @@
           "year": 2026,
           "venue": "arXiv",
           "url": "https://arxiv.org/abs/2612.10211",
-          "cites": 0,
+          "cites": 1,
           "pubdate": "2026-12-07",
           "arxiv": "2612.10211",
           "doi": null,
@@ -691,23 +705,9 @@
           "cited_key": "PersonaMem-v2: Towards Personalized Intelligence via Learnin",
           "first_seen": "2026-12-12",
           "nr": "na"
-        },
-        {
-          "title": "Worldviews in Large Language Models",
-          "authors": "E Sola, S Chandaria, R Laukkonen",
-          "year": 2026,
-          "venue": "arXiv",
-          "url": "https://arxiv.org/abs/2611.22670",
-          "cites": 2,
-          "pubdate": "2026-11-17",
-          "arxiv": "2611.22670",
-          "doi": null,
-          "cited_key": "Persona Features Control Emergent Misalignment",
-          "first_seen": "2026-12-23",
-          "nr": "na"
         }
       ],
-      "n_citing": 482,
+      "n_citing": 483,
       "query": "persona generation"
     },
     "gABM": {
@@ -732,7 +732,7 @@
           "venue": "arXiv",
           "topic": "gABM",
           "arxiv": "2312.03664",
-          "cites": 273,
+          "cites": 274,
           "key": true,
           "nr": "na"
         },
@@ -756,7 +756,7 @@
           "venue": "arXiv",
           "topic": "gABM",
           "arxiv": "2311.06957",
-          "cites": 56,
+          "cites": 57,
           "key": true,
           "nr": "na"
         },
@@ -900,7 +900,7 @@
           "venue": "arXiv",
           "topic": "gABM",
           "arxiv": "2408.17268",
-          "cites": 14,
+          "cites": 15,
           "key": true,
           "nr": "na"
         },
@@ -1166,7 +1166,7 @@
           "nr": "na"
         },
         {
-          "title": "cryptoSYMBA: modeling crypto markets by multi-agent reinforcement learning",
+          "title": "cryptoSYMBA: modeling crypto markets by multi-agent reinforcement learning.",
           "authors": "J Lussange, S Vrizzi, S Palminteri, et al.",
           "year": 2026,
           "venue": "Frontiers in Artificial Intelligence",
@@ -1177,7 +1177,7 @@
           "doi": "10.3389/frai.2026.1892610",
           "cited_key": "Generative agent-based modeling with actions grounded in phy",
           "first_seen": "2026-12-19",
-          "fwci": 3.34,
+          "fwci": 3.29,
           "q": "Q1",
           "sjr": 1.01,
           "qcat": "Artificial Intelligence"
@@ -1253,7 +1253,7 @@
           "doi": "10.1177/23998083261516167",
           "cited_key": "Scalable Population Synthesis with Deep Generative Modeling",
           "first_seen": "2026-12-17",
-          "fwci": 4.05,
+          "fwci": 4.0,
           "q": "Q1",
           "sjr": 1.02,
           "qcat": "Architecture"
@@ -1287,7 +1287,7 @@
           "doi": "10.1109/tsmc.2026.3735697",
           "cited_key": "Generative agent-based modeling with actions grounded in phy",
           "first_seen": "2026-12-11",
-          "fwci": 6.28,
+          "fwci": 6.2,
           "pct": 10,
           "q": "Q1",
           "sjr": 2.81,
