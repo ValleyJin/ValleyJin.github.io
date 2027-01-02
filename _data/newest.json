@@ -30409,7 +30409,68 @@
         "crank": "A*"
       }
     ],
-    "ICML": [],
+    "ICML": [
+      {
+        "title": "Improving language models by retrieving from trillions of tokens",
+        "authors": "Borgeaud, S., Mensch, A., Hoffmann, J., Cai, T., Rutherford, E., Millican, K., et al.",
+        "year": 2021,
+        "venue": "International Conference on Machine Learning",
+        "url": "https://doi.org/10.48550/arXiv.2112.04426",
+        "cites": 2167,
+        "topic": "ICML",
+        "crank": "A*"
+      },
+      {
+        "title": "OptNet: Differentiable Optimization as a Layer in Neural Networks",
+        "authors": "Amos, B., & Kolter, J.",
+        "year": 2017,
+        "venue": "International Conference on Machine Learning",
+        "url": "https://doi.org/10.48550/arXiv.1703.00443",
+        "cites": 1550,
+        "topic": "ICML",
+        "crank": "A*"
+      },
+      {
+        "title": "Feature hashing for large scale multitask learning",
+        "authors": "Weinberger, K. Q., Dasgupta, A., Langford, J., Smola, A., & Attenberg, J.",
+        "year": 2009,
+        "venue": "International Conference on Machine Learning",
+        "url": "https://doi.org/10.1145/1553374.1553516",
+        "cites": 1190,
+        "topic": "ICML",
+        "crank": "A*"
+      },
+      {
+        "title": "Equivariant message passing for the prediction of tensorial properties and molecular spectra",
+        "authors": "Schütt, K. T., Unke, O., & Gastegger, M.",
+        "year": 2021,
+        "venue": "International Conference on Machine Learning",
+        "url": "https://doi.org/10.48550/arXiv.2102.03150",
+        "cites": 995,
+        "topic": "ICML",
+        "crank": "A*"
+      },
+      {
+        "title": "Parseval Networks: Improving Robustness to Adversarial Examples",
+        "authors": "Cissé, M., Bojanowski, P., Grave, E., Dauphin, Y., & Usunier, N.",
+        "year": 2017,
+        "venue": "International Conference on Machine Learning",
+        "url": "https://doi.org/10.48550/arXiv.1704.08847",
+        "cites": 957,
+        "topic": "ICML",
+        "crank": "A*"
+      },
+      {
+        "title": "Partially Supervised Classification of Text Documents",
+        "authors": "Liu, B., Lee, W. S., Yu, P. S., & Li, X.",
+        "year": 2002,
+        "venue": "International Conference on Machine Learning",
+        "url": "https://www.semanticscholar.org/paper/006b577653e0e91e1cfd37c32c6d1cfb198a730e",
+        "cites": 678,
+        "topic": "ICML",
+        "crank": "A*"
+      }
+    ],
     "ICLR": [
       {
         "title": "DAB-DETR: Dynamic Anchor Boxes are Better Queries for DETR",
